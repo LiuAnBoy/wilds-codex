@@ -19,7 +19,7 @@ python3 -I .agents/skills/mhwilds-build/scripts/solve.py --skills 'Weakness Expl
 - `--skills`：目標技能與等級，套裝技能直接寫名稱。
 - `--weapon`：遊戲裡的武器名稱，帶入它的孔位與技能；自訂名稱要另外給 `--weapon-slots`。主武器與副武器共用一套防具時重複給（例如 `--weapon 武器甲 --weapon 武器乙`），合成一套印出。
 - `--charm`：加入一顆鑑定護石（匯入行由 `charms.py` 印出），可重複。
-- `--owned`：只用持有清單裡的護石與裝飾品。
+- `--owned`：裝飾品只用持有清單裡的種類，護石用清單裡的鑑定護石加上全部固定護石，一樣好時用有的那顆；只想用清單裡的護石時加 `--exclude 護石`。
 - `--fill`：空孔要補的技能，依優先順序。
 - `--exclude`：排除名稱符合的防具與固定護石。
 - `--reach now|farm`：只用存檔進度現在做得出來（`now`）或刷得到（`farm`）的防具與固定護石，僅限 Steam。
@@ -121,7 +121,7 @@ python3 -I .agents/skills/update/scripts/pull_data.py
 - [`install.md`](install.md)：安裝程式 `install.py` 的需求、提問（含平台與 Steam 存檔）、範圍、連結位置、個人資料與 `settings.json`、更新、解除安裝與參數。
 - [`solver.md`](solver.md)：求解器的指令、輸出與選項，包含 `--reach` 與缺少的素材。
 - [`monsters.md`](monsters.md)：魔物查詢列出什麼、配裝怎麼用它，以及資料來源與限制。
-- [`save-sync.md`](save-sync.md)：只用自己有的護石與裝飾品，持有清單、平台與存檔同步。
+- [`save-sync.md`](save-sync.md)：用自己有的護石與裝飾品配裝，持有清單、平台與存檔同步。
 - [`build-records.md`](build-records.md)：配裝記錄 `sets.json` 與 `sets.py` 的指令。
 - [`data.md`](data.md)：資料的限制與資料來源。
 - [`ai-tools.md`](ai-tools.md)：支援的 AI 工具、各工具讀取技能的位置、確認方式與 Windows 注意事項。
