@@ -35,7 +35,7 @@ $d = Join-Path $env:TEMP "wilds-codex-install-$([guid]::NewGuid())"; try { New-I
 
 不加 `--tools` 與 `--scope` 時，`install.py` 依序問兩件事：
 
-1. 安裝給哪些 AI 工具：Claude Code、Codex、Gemini CLI、Antigravity。方向鍵移動，空白鍵勾選或取消，Enter 確認，至少要勾一個。
+1. 安裝給哪些 AI 工具：Claude Code、Codex、Antigravity（App、IDE、agy CLI）。方向鍵移動，空白鍵勾選或取消，Enter 確認，至少要勾一個。
 2. 安裝範圍：全域（預設已選）或專案（目前所在的資料夾）。
 
 只給 `--tools` 時，這兩個問題都跳過，並安裝到全域；要裝到專案，同時加 `--scope project`。沒有終端機可以互動時（例如在腳本裡執行），必須給 `--tools`，詳見「參數」。
@@ -80,12 +80,13 @@ $d = Join-Path $env:TEMP "wilds-codex-install-$([guid]::NewGuid())"; try { New-I
 |---|---|---|
 | Claude Code | `~/.claude/skills/` | `.claude/skills/` |
 | Codex | `~/.agents/skills/` | `.agents/skills/` |
-| Gemini CLI | `~/.gemini/skills/` | `.agents/skills/` |
-| Antigravity | `~/.gemini/config/skills/` | `.agents/skills/` |
+| Antigravity（App、IDE、agy CLI） | `~/.gemini/config/skills/` | `.agents/skills/` |
 
-專案範圍裡，Codex、Gemini CLI 與 Antigravity 共用同一組 `.agents/skills/` 連結。Linux 與 macOS 用符號連結，Windows 用目錄連接點（junction），兩者都不需要系統管理員權限。
+專案範圍裡，Codex 與 Antigravity 共用同一組 `.agents/skills/` 連結。Linux 與 macOS 用符號連結，Windows 用目錄連接點（junction），兩者都不需要系統管理員權限。
 
 連結的路徑上如果已經有東西、而且不是 `install.py` 建立的，就不會動它，只在結尾回報為「略過」。
+
+Gemini CLI 已由 Antigravity CLI（`agy`）取代，安裝程式不再為它建立連結：`--tools gemini` 與 `--tools agy` 都當成 `antigravity`。舊版安裝記錄過 Gemini CLI 的話，重新安裝會改裝 Antigravity；全域安裝還會移除舊的 `~/.gemini/skills/` 連結（只移除指向安裝資料夾的），以免 agy CLI 把技能列兩次。
 
 ## 安裝資料夾與個人資料
 
@@ -158,14 +159,14 @@ py -I .wilds-codex\install.py uninstall --scope project
 ## 參數
 
 ```bash
-python3 install.py [install|uninstall] [--tools claude,codex,gemini,antigravity] \
+python3 install.py [install|uninstall] [--tools claude,codex,antigravity] \
   [--scope global|project] [--dir <專案資料夾>] [--source <clone>] \
   [--platform steam|ps5|other] [--read-save yes|no] [--save-dir <資料夾>] [--purge] [--yes]
 ```
 
 | 參數 | 作用 |
 |---|---|
-| `--tools` | 以逗號分隔的工具：`claude`、`codex`、`gemini`、`antigravity`。給了就前兩個問題都跳過，範圍預設為全域，除非同時給 `--scope project`。 |
+| `--tools` | 以逗號分隔的工具：`claude`、`codex`、`antigravity`（`gemini` 與 `agy` 也代表 `antigravity`）。給了就前兩個問題都跳過，範圍預設為全域，除非同時給 `--scope project`。 |
 | `--scope` | `global`（預設）或 `project`。給了就不再問第二個問題。 |
 | `--dir` | `--scope project` 的專案資料夾，預設是目前的資料夾。 |
 | `--source` | 從這個 clone 複製，不下載。 |

@@ -209,7 +209,7 @@ The file holds the account id, so it is written to a temporary file and moved in
 
 ```json
 {
-  "repo": "LiuAnBoy/wilds-codex", "branch": "main", "scope": "global",
+  "repo": "LiuAnBoy/wilds-codex", "branch": "master", "scope": "global",
   "tools": ["claude", "codex"],
   "links": ["<skills folder>/mhwilds-build"],
   "installed": "2026-12-11T04:00:00"
@@ -217,6 +217,6 @@ The file holds the account id, so it is written to a temporary file and moved in
 ```
 
 - `repo`, `branch`: the GitHub repository and branch the install came from; `update` downloads from them unless `--repo` or `--branch` is given.
-- `scope`: `global` or `project`. `tools`: the tools installed for (`claude`, `codex`, `gemini`, `antigravity`), accumulated over reinstalls.
+- `scope`: `global` or `project`. `tools`: the tools installed for (`claude`, `codex`, `antigravity`), accumulated over reinstalls. An older install may record `gemini`, the retired Gemini CLI key: the next install over it replaces it with `antigravity`, and in the global scope removes its links in `~/.gemini/skills/`.
 - `links`: every link path the installer created. Uninstall removes only these, and only while they still point into the home.
 - `installed`: local time of the latest install.

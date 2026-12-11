@@ -125,7 +125,7 @@ python3 -I .agents/skills/update/scripts/pull_data.py
 - [`build-records.md`](build-records.md)：配裝記錄 `sets.json` 與 `sets.py` 的指令。
 - [`data.md`](data.md)：資料的限制與資料來源。
 - [`ai-tools.md`](ai-tools.md)：支援的 AI 工具、各工具讀取技能的位置、確認方式與 Windows 注意事項。
-- [`AGENTS.md`](../AGENTS.md)：給 agent 的專案規則（目錄、隱私、工作規則、檢查、文件）；[`CLAUDE.md`](../CLAUDE.md)、[`GEMINI.md`](../GEMINI.md) 分別給 Claude Code 與 Gemini CLI，匯入 `AGENTS.md`。
+- [`AGENTS.md`](../AGENTS.md)：給 agent 的專案規則（目錄、隱私、工作規則、檢查、文件），Codex 與 Antigravity 直接讀它；[`CLAUDE.md`](../CLAUDE.md) 給 Claude Code，匯入 `AGENTS.md`。
 
 技能與參考資料：
 

@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
-"""Install the wilds-codex skills for Claude Code, Codex, Gemini CLI and Antigravity.
+"""Install the wilds-codex skills for Claude Code, Codex and Antigravity (App, IDE and agy CLI).
 
 Usage:
     python3 install.py
-    python3 install.py --tools claude,codex,gemini,antigravity --scope global
+    python3 install.py --tools claude,codex,antigravity --scope global
     python3 install.py --tools codex --scope project --dir PATH
     python3 install.py --platform steam [--read-save yes|no] [--save-dir PATH]
     python3 install.py --read-save yes|no
@@ -46,7 +46,11 @@ repository layout: ``~/.wilds-codex/`` for the global scope, or
 skill in its own skills folder. Run from a clone of the repository, it copies
 from the clone; run alone, it downloads the published repository. A rerun
 updates the skills and the data and never touches ``local/``, the user's own
-builds, inventory and save copies. ``uninstall`` removes only the links it made
+builds, inventory and save copies. ``gemini`` and ``agy`` in ``--tools`` mean
+``antigravity``: Gemini CLI was replaced by the Antigravity CLI, and a global
+rerun over an install that recorded ``gemini`` removes its links in
+``~/.gemini/skills/`` (only those leading into the home) and links Antigravity
+instead. ``uninstall`` removes only the links it made
 and the files it copied. It keeps ``local/``, and beside it the home's
 ``install.py`` and ``install.json`` so that ``uninstall --purge`` can still run
 later; ``--purge`` deletes the whole home.
@@ -91,9 +95,12 @@ WINDOWS = os.name == "nt"
 TOOLS = {
     "claude": ("Claude Code", ".claude/skills", ".claude/skills"),
     "codex": ("Codex", ".agents/skills", ".agents/skills"),
-    "gemini": ("Gemini CLI", ".gemini/skills", ".agents/skills"),
-    "antigravity": ("Antigravity", ".gemini/config/skills", ".agents/skills"),
+    "antigravity": ("Antigravity (App, IDE, agy CLI)", ".gemini/config/skills", ".agents/skills"),
 }
+# Other names --tools accepts for a tool key. Gemini CLI was replaced by the Antigravity CLI (agy).
+TOOL_ALIASES = {"gemini": "antigravity", "agy": "antigravity"}
+# The global skills folder of the retired Gemini CLI tool key, cleared on a rerun.
+LEGACY_GLOBAL_FOLDER = ".gemini/skills"
 
 
 class InstallError(Exception):
@@ -497,6 +504,21 @@ def install(tools: list[str], scope: str, project: Path, source: Path | None, pl
             raise InstallError(f"cannot copy into {home}: {exc}") from exc
 
     old = read_manifest(home)
+    retired = []
+    if "gemini" in old.get("tools", []):
+        # The install was made for the retired Gemini CLI: keep the skills reachable through Antigravity,
+        # and drop the old global links, which the agy CLI would otherwise list a second time.
+        if "antigravity" not in tools:
+            tools = [*tools, "antigravity"]
+        legacy_folder = Path.home() / LEGACY_GLOBAL_FOLDER
+        for raw in old.get("links", []):
+            path = Path(raw)
+            if scope == "global" and path.parent == legacy_folder and is_link(path) and points_into(path, home):
+                try:
+                    remove_link(path)
+                except OSError as exc:
+                    raise InstallError(f"cannot remove {path}: {exc}") from exc
+                retired.append(path)
     links = [p for p in old.get("links", []) if is_link(Path(p)) and points_into(Path(p), home)]
     made, skipped = [], []
     for path in link_paths(scope, project, tools):
@@ -521,7 +543,7 @@ def install(tools: list[str], scope: str, project: Path, source: Path | None, pl
         "repo": REPO,
         "branch": BRANCH,
         "scope": scope,
-        "tools": sorted(set(old.get("tools", [])) | set(tools)),
+        "tools": sorted((set(old.get("tools", [])) - set(TOOL_ALIASES)) | set(tools)),
         "links": links,
         "installed": time.strftime("%Y-%m-%dT%H:%M:%S"),
     }
@@ -532,6 +554,8 @@ def install(tools: list[str], scope: str, project: Path, source: Path | None, pl
 
     if platform:
         configure_platform(home, platform, save_dir, interactive, read_save)
+    for path in retired:
+        print(f"  移除 removed {path} (Gemini CLI 已由 Antigravity CLI 取代 / Gemini CLI was replaced by the Antigravity CLI)")
     for path in made:
         print(f"  連結 linked  {path}")
     for path in skipped:
@@ -816,7 +840,7 @@ def main(argv: list[str] | None = None) -> int:
         return 1
     ap = Parser(description=__doc__.splitlines()[0])
     ap.add_argument("action", nargs="?", choices=("install", "uninstall"), default="install")
-    ap.add_argument("--tools", help="comma-separated: " + ",".join(TOOLS))
+    ap.add_argument("--tools", help="comma-separated: " + ",".join(TOOLS) + " (gemini and agy mean antigravity)")
     ap.add_argument("--scope", choices=("global", "project"), help="default: global")
     ap.add_argument("--dir", default=".", help="project folder for --scope project (default: current folder)")
     ap.add_argument("--source", help="a clone of the repository to copy from")
@@ -845,7 +869,8 @@ def main(argv: list[str] | None = None) -> int:
             configure_platform(home, "steam", None, False, args.read_save == "yes")
             return 0
         if args.tools:
-            tools = [t.strip() for t in args.tools.split(",") if t.strip()]
+            named = [t.strip().lower() for t in args.tools.split(",") if t.strip()]
+            tools = list(dict.fromkeys(TOOL_ALIASES.get(t, t) for t in named))
             unknown = [t for t in tools if t not in TOOLS]
             if unknown or not tools:
                 raise UsageError(f"--tools takes {','.join(TOOLS)}, got {args.tools!r}")

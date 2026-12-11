@@ -3,7 +3,7 @@
 [繁體中文](README.md) | English | [日本語](README.ja.md)
 The Traditional Chinese version ([README.md](README.md)) is authoritative; this page is a translation of it.
 
-Armor-build skills for Monster Hunter Wilds, for Claude Code, Codex, Gemini CLI and Antigravity.
+Armor-build skills for Monster Hunter Wilds, for Claude Code, Codex and Antigravity (the App, the IDE and the `agy` CLI, which replaced Gemini CLI).
 
 - **Builds**: name the weapon or playstyle you want, and it builds the whole set from the game data, with decorations, skills, set bonus skills and a commentary, and can record it. Artian weapons also get crafting and Reinforcement Bonus targets, and the Hunting Horn gets a melody table.
 - **Talismans**: lists the best combinations an Appraised Talisman can roll.

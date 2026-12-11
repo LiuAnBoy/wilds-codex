@@ -36,7 +36,7 @@ $d = Join-Path $env:TEMP "wilds-codex-install-$([guid]::NewGuid())"; try { New-I
 
 `--tools` と `--scope` を付けないと、`install.py` は次の 2 つを順に尋ねます。
 
-1. どの AI ツール向けにインストールするか：Claude Code、Codex、Gemini CLI、Antigravity。矢印キーで移動し、スペースキーで選択を切り替え、Enter で確定します。少なくとも 1 つ選ぶ必要があります。
+1. どの AI ツール向けにインストールするか：Claude Code、Codex、Antigravity（App、IDE、agy CLI）。矢印キーで移動し、スペースキーで選択を切り替え、Enter で確定します。少なくとも 1 つ選ぶ必要があります。
 2. 範囲：グローバル（あらかじめ選択済み）またはプロジェクト（現在のフォルダー）。
 
 `--tools` だけを指定すると、この 2 つの質問は省略され、グローバルにインストールされます。プロジェクトにインストールするには `--scope project` も付けます。対話できる端末がない場合（スクリプト内での実行など）は、`--tools` を指定する必要があります。「オプション」を参照してください。
@@ -81,12 +81,13 @@ PS5 またはその他を選ぶと、プラットフォームだけを記録し�
 |---|---|---|
 | Claude Code | `~/.claude/skills/` | `.claude/skills/` |
 | Codex | `~/.agents/skills/` | `.agents/skills/` |
-| Gemini CLI | `~/.gemini/skills/` | `.agents/skills/` |
-| Antigravity | `~/.gemini/config/skills/` | `.agents/skills/` |
+| Antigravity（App、IDE、agy CLI） | `~/.gemini/config/skills/` | `.agents/skills/` |
 
-プロジェクトの範囲では、Codex、Gemini CLI、Antigravity は同じ 1 組の `.agents/skills/` リンクを共有します。Linux と macOS ではシンボリックリンク、Windows ではディレクトリジャンクションを使い、どちらも管理者権限は不要です。
+プロジェクトの範囲では、Codex と Antigravity は同じ 1 組の `.agents/skills/` リンクを共有します。Linux と macOS ではシンボリックリンク、Windows ではディレクトリジャンクションを使い、どちらも管理者権限は不要です。
 
 リンクのパスにすでに何かがあり、それが `install.py` の作ったものでない場合は、触れずに残し、最後に「スキップ」として報告します。
+
+Gemini CLI は Antigravity CLI（`agy`）に置き換えられたため、インストーラーはそのリンクを作らなくなりました。`--tools gemini` と `--tools agy` はどちらも `antigravity` として扱います。古いインストールが Gemini CLI を記録していれば、再インストールで代わりに Antigravity をインストールし、グローバルの場合は古い `~/.gemini/skills/` のリンク（インストール先フォルダーを指すものだけ）も削除して、agy CLI がスキルを二重に表示しないようにします。
 
 ## インストール先フォルダーと個人データ
 
@@ -159,14 +160,14 @@ py -I .wilds-codex\install.py uninstall --scope project
 ## オプション
 
 ```bash
-python3 install.py [install|uninstall] [--tools claude,codex,gemini,antigravity] \
+python3 install.py [install|uninstall] [--tools claude,codex,antigravity] \
   [--scope global|project] [--dir <プロジェクトのフォルダー>] [--source <clone>] \
   [--platform steam|ps5|other] [--read-save yes|no] [--save-dir <フォルダー>] [--purge] [--yes]
 ```
 
 | オプション | 働き |
 |---|---|
-| `--tools` | カンマ区切りのツール：`claude`、`codex`、`gemini`、`antigravity`。指定すると最初の 2 つの質問が省略され、`--scope project` も指定しない限り範囲はグローバルです。 |
+| `--tools` | カンマ区切りのツール：`claude`、`codex`、`antigravity`（`gemini` と `agy` も `antigravity` を意味します）。指定すると最初の 2 つの質問が省略され、`--scope project` も指定しない限り範囲はグローバルです。 |
 | `--scope` | `global`（既定）または `project`。指定すると 2 つ目の質問を省略します。 |
 | `--dir` | `--scope project` のプロジェクトのフォルダー。既定は現在のフォルダー。 |
 | `--source` | ダウンロードせず、この clone からコピーします。 |

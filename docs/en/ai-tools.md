@@ -11,8 +11,9 @@ The three public skills (`mhwilds-build`, `mhwilds-sync`, `update`) exist in one
 |---|---|---|---|
 | Claude Code | `~/.claude/skills/` | `.claude/skills/`: one relative symlink per skill, pointing to `.agents/skills/<name>` | `CLAUDE.md`, a single line `@AGENTS.md` that imports `AGENTS.md` |
 | Codex | `~/.agents/skills/` | `.agents/skills/` | `AGENTS.md` |
-| Gemini CLI | `~/.gemini/skills/` | `.agents/skills/` (an alias of `.gemini/skills/`); skills are switched with `/skills enable` and `/skills disable` | `GEMINI.md`, a single line `@AGENTS.md` that imports `AGENTS.md` |
-| Antigravity | `~/.gemini/config/skills/` | `.agents/skills/` | `AGENTS.md` |
+| Antigravity (App, IDE, `agy` CLI) | `~/.gemini/config/skills/` | `.agents/skills/` | `AGENTS.md` |
+
+All three Antigravity surfaces read `~/.gemini/config/skills/`, so one install covers the App, the IDE and the CLI. The `agy` CLI replaced Gemini CLI: Gemini CLI stopped serving personal accounts on 18 June 2026, `install.py` no longer makes links for it, and `--tools gemini` installs for `antigravity`.
 
 The links in the global locations point to `~/.wilds-codex/.agents/skills/<name>`, and the links of a project install point to the folder of the same name in the project's `.wilds-codex/`. They are symlinks on Linux and macOS and directory junctions on Windows.
 
@@ -20,8 +21,8 @@ For what each skill does and its trigger phrases see [`mhwilds-build/SKILL.md`](
 
 ## Checking that a tool reads the skills
 
-Open the tool at the root of this repository (or of a project where you installed) and ask it to list the available skills; the list should include `mhwilds-build`, `mhwilds-sync` and `update`. Gemini CLI can also manage skills with `/skills`: a disabled skill must first be turned on with `/skills enable`.
+Open the tool at the root of this repository (or of a project where you installed) and ask it to list the available skills; the list should include `mhwilds-build`, `mhwilds-sync` and `update`. After an install or a reinstall, restart the tool before it reads them.
 
 ## Windows
 
-Claude Code reads the skills through symlinks, so git must support symlinks before you clone: turn on Developer Mode in Windows and run `git config --global core.symlinks true`. If you clone without this setting, the links in `.claude/skills/` become plain text files and Claude Code sees no public skill. The other three tools read `.agents/skills/` directly and are not affected. Installing with `install.py` has no such limit: on Windows it creates directory junctions, which need no administrator rights.
+Claude Code reads the skills through symlinks, so git must support symlinks before you clone: turn on Developer Mode in Windows and run `git config --global core.symlinks true`. If you clone without this setting, the links in `.claude/skills/` become plain text files and Claude Code sees no public skill. Codex and Antigravity read `.agents/skills/` directly and are not affected. Installing with `install.py` has no such limit: on Windows it creates directory junctions, which need no administrator rights.

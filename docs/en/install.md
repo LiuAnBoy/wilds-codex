@@ -36,7 +36,7 @@ If you already cloned this repository, run `python3 install.py` inside the clone
 
 Without `--tools` and `--scope`, `install.py` asks two things in order:
 
-1. Which AI tools to install for: Claude Code, Codex, Gemini CLI, Antigravity. Arrow keys move, the space bar toggles, Enter confirms, and at least one must be chosen.
+1. Which AI tools to install for: Claude Code, Codex, Antigravity (App, IDE, agy CLI). Arrow keys move, the space bar toggles, Enter confirms, and at least one must be chosen.
 2. The scope: global (preselected) or project (the current folder).
 
 With `--tools` alone, these two prompts are skipped and the install is global; add `--scope project` to install into a project. When there is no terminal to ask on (for example in a script), `--tools` must be given; see "Flags".
@@ -81,12 +81,13 @@ A global install is shared by every project; a project install serves only the p
 |---|---|---|
 | Claude Code | `~/.claude/skills/` | `.claude/skills/` |
 | Codex | `~/.agents/skills/` | `.agents/skills/` |
-| Gemini CLI | `~/.gemini/skills/` | `.agents/skills/` |
-| Antigravity | `~/.gemini/config/skills/` | `.agents/skills/` |
+| Antigravity (App, IDE, agy CLI) | `~/.gemini/config/skills/` | `.agents/skills/` |
 
-In the project scope, Codex, Gemini CLI and Antigravity share one set of `.agents/skills/` links. Linux and macOS use symlinks and Windows uses directory junctions; neither needs administrator rights.
+In the project scope, Codex and Antigravity share one set of `.agents/skills/` links. Linux and macOS use symlinks and Windows uses directory junctions; neither needs administrator rights.
 
 If something already exists at a link path and `install.py` did not create it, it is left alone and reported as skipped at the end.
+
+Gemini CLI was replaced by the Antigravity CLI (`agy`), and the installer no longer makes links for it: `--tools gemini` and `--tools agy` both mean `antigravity`. When an older install recorded Gemini CLI, a reinstall installs Antigravity instead, and a global one also removes the old `~/.gemini/skills/` links (only those pointing into the home folder), so that the agy CLI does not list the skills twice.
 
 ## The home folder and personal data
 
@@ -159,14 +160,14 @@ It removes only the links `install.py` created (and only while they still point 
 ## Flags
 
 ```bash
-python3 install.py [install|uninstall] [--tools claude,codex,gemini,antigravity] \
+python3 install.py [install|uninstall] [--tools claude,codex,antigravity] \
   [--scope global|project] [--dir <project folder>] [--source <clone>] \
   [--platform steam|ps5|other] [--read-save yes|no] [--save-dir <folder>] [--purge] [--yes]
 ```
 
 | Flag | Effect |
 |---|---|
-| `--tools` | Comma-separated tools: `claude`, `codex`, `gemini`, `antigravity`. Given, the first two prompts are skipped and the scope is global unless `--scope project` is also given. |
+| `--tools` | Comma-separated tools: `claude`, `codex`, `antigravity` (`gemini` and `agy` also mean `antigravity`). Given, the first two prompts are skipped and the scope is global unless `--scope project` is also given. |
 | `--scope` | `global` (default) or `project`. Given, the second prompt is skipped. |
 | `--dir` | The project folder for `--scope project`; default is the current folder. |
 | `--source` | Copy from this clone instead of downloading. |
