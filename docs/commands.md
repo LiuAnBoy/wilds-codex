@@ -65,7 +65,7 @@ python3 -I .agents/skills/mhwilds-build/scripts/monster.py --monster 凍峰龍
 
 - `--monster`：魔物名稱，可重複；歷戰個體等變體名稱算它的原型魔物。
 - `--lang`：輸出語言，`zh-Hant`、`ja` 或 `en`。
-- `--json`：每隻魔物印成一個 JSON 物件。
+- `--json`：印成一個 JSON 陣列，每隻魔物一個物件。
 
 列出的內容與限制請看 [`monsters.md`](monsters.md)。
 
