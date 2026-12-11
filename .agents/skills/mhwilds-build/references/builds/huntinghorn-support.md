@@ -32,15 +32,15 @@ A horn's melodies come from its three notes (音色). `solve.py --weapon` prints
 ```bash
 python3 -I <skill-dir>/scripts/solve.py \
   --skills '體力回復量上升:3,回復速度:3,精靈加護:3,迴避距離上升:3,快吃:3,挑戰者:5,超回復力Ⅰ,廣域化:3,吹笛名人:2,毅力【果斷】' \
-  --weapon 母熊神護闢轟笛 --exclude 女王 \
+  --weapon 母熊神護闢轟笛 --weapon 鎖刃笛加拉哈德 --exclude 女王 \
   --fill '耐力急速回復:3,攻擊:5,迴避性能:3' --top 3
 ```
 
-For the support horn change the weapon to 鎖刃笛加拉哈德; the solver picks the same armor.
+The first `--weapon` drives the search and the second horn re-places only its own weapon slots on the same armor and talisman, so each set prints once: 主武器 and 副武器 rows above the armor, and both horns as columns of the 狩獵笛旋律 table.
 
 Best set (game data 2026-12-11), shared by both horns: 純潔龍冠α+ (早復珠【1】、友愛珠【1】) / 凍峰龍鎧甲γ+ (治癒珠【1】×2) / 煌雷龍腕甲γ+ (友愛珠【1】×2) / 純潔龍腰帶β+ (治癒珠【1】) / 獄焰鱆護腿γ+ (跳躍珠【2】) + 加護護石Ⅲ, defense 340（470）, or 340（430） without limit breaking, set bonuses 超回復力Ⅰ and 毅力【果斷】, with 怨恨2 on top. No free armor slot is left. Without 廣域化, three 早氣珠【2】 in the freed slots give 耐力急速回復3 instead.
 
-The solver's weapon slots overshoot a cap on both horns, so the table above gives other decorations. On the healing horn it picks 鼓笛・攻擊珠【3】、攻擊珠Ⅱ【2】、攻擊珠【1】, which brings 吹笛名人 to 3 of 2; the table's choice gives the same 攻擊4 and 吹笛名人2. On the support horn it adds 攻擊珠【1】 to 攻擊珠Ⅲ【3】、攻擊珠Ⅱ【2】, 攻擊 6 of 5, so that slot adds nothing.
+The solver fills each horn's weapon slots on its own. On the healing horn it picks 鼓笛・攻擊珠【3】、攻擊珠Ⅱ【2】、攻擊珠【1】, the same 攻擊4 and 吹笛名人2 as the table's choice, and the skill table marks the 攻擊 each horn reaches under its name. On the support horn it picks 攻擊珠Ⅲ【3】、攻擊珠Ⅱ【2】、攻擊珠【1】, 攻擊 6 of 5, so the level-1 slot adds nothing there.
 
 Without 毅力【果斷】 in the targets the top set (純潔龍冠α+ / 巨戟龍鎧甲α+ / 煌雷龍腕甲γ+ / 千刃龍腰甲β+ / 純潔龍靴β+ + 挑戰護石Ⅲ, 336（470）) drops it. A third set bonus on top of 超回復力Ⅰ also costs 毅力【果斷】: 龍都的庇護, 束縛反攻Ⅰ and 龍乳活性 are the trades worth a look; 宣戰呼應Ⅰ raises element, useless on these horns.
 

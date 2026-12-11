@@ -9,7 +9,8 @@ The build solver is `.agents/skills/mhwilds-build/scripts/solve.py`. It calculat
 
 ```bash
 python3 -I .agents/skills/mhwilds-build/scripts/solve.py --skills '<skill:level,...,set bonus>' \
-  --weapon '<weapon name>' [--weapon-slots 3-3-3] [--weapon-skills '<set bonus skill>,<group skill>'] \
+  --weapon '<weapon name>' [--weapon '<sub weapon name>'] \
+  [--weapon-slots 3-3-3] [--weapon-skills '<set bonus skill>,<group skill>'] \
   [--artian 'Fire:Attack,Attack,Affinity' --restore '<Reinforcement Bonus>' [--surge 'Element Focus']] \
   [--charm '<talisman import line>' ...] [--owned <inventory file>] \
   [--fill '<skill:cap,...>'] [--exclude '<regular expression>' ...] [--min-resist 'Fire:20'] \
@@ -21,6 +22,8 @@ python3 -I .agents/skills/mhwilds-build/scripts/solve.py --skills '<skill:level,
 - By default only the best set is printed; `--top N` prints N sets, where N is 1 to 5, and a number outside that range prints an error and stops. When you ask the AI for a build, it gives as many sets as you ask for, and one set when you do not say.
 - Defense is shown as "base (fully upgraded)" and sets are ranked by the fully upgraded total, which includes the defense that Lv3 of a resistance skill adds. A `+` at the end of a name marks the limit-broken version (after HR100).
 - When `--weapon` is a game weapon, its slots and weapon skills are filled in; `--weapon-skills` takes set bonus skills, group skills or both, in any order.
+- `--weapon` can be given more than once, for a main and a sub weapon that share one armor set (for example two Hunting Horns). The first weapon drives the search. Each later weapon keeps the same armor, armor decorations, talisman and the decorations in the talisman's weapon slot, and only re-places the decorations in its own weapon slots to reach the targets that are still unmet. A target it still misses prints one warning line naming the weapon and the skill. Every weapon must be a game weapon; the options that describe a single weapon (`--weapon-slots`, `--weapon-skills`, `--artian`, `--restore`, `--surge`) are refused with several weapons (exit code 1).
+- Several weapons print as one set, not one set per weapon: the part table lists the "Main weapon" and "Sub weapon" rows inside the table, above the armor rows, and the Hunting Horn melody table has one column per horn. The `--artian` options are refused with several weapons, so the solver's output has no "Weapon crafting" table; an Artian or Gogmazios weapon recorded in a build gets its own "Weapon crafting" table under the part table from `sets.py show`. A skill or set bonus row that is the same for every weapon prints once, and a row that differs carries the weapon's name; defense and resistances come from the armor and print once. Missing materials list the armor once and each weapon on its own line. `--save` records every weapon, as `<name>`, `<name>-2` and so on; with `--json`, each set gains a `weapons` list with one object for each weapon after the first.
 - `--artian`, `--restore` and `--surge` print the crafting and Reinforcement Bonus targets for Artian weapons and Gogmazios weapons under the table.
 - `--fill` puts the recommended decorations into the remaining empty slots; weapon slots are always filled up to the level of the slot.
 - `--exclude` removes armor and fixed talismans that cannot be made yet (for example `'γ$'`, `'\+$'`, `Charm`); `--min-resist` sets a lower bound for resistances and adds resistance decorations automatically when it is not met.
