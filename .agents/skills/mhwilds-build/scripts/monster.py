@@ -14,7 +14,7 @@ water, thunder, ice, dragon, each with its best value and part and the field gui
 (one row per part and state, nine values); the soft parts (grade 4 or more) and hard parts (grade 2 or less)
 for slash, blunt and shot from the normal state; the weak points; and every special attack or blight it
 inflicts with the counter skills and items. A monster whose hitzones the game files lack prints one line
-saying so, then the field-guide rows. ``--json`` prints one object per monster instead: ``id``, ``name``,
+saying so, then the field-guide rows. ``--json`` prints one JSON array instead, one object per monster: ``id``, ``name``,
 ``recommended``, ``elements`` (``[{element, best, part, mean}]``), ``parts``, ``soft`` and ``hard``
 (``{slash|blunt|shot: [part keys]}``), ``weak_points`` and ``inflicts`` (``[{attack, name, skills, items}]``,
 skills and items by display name).
@@ -196,7 +196,7 @@ def main(argv: list[str] | None = None) -> int:
     ap.add_argument("--monster", action="append", default=[], required=True,
                     help="monster name in any language (repeatable); a variant name resolves to its base monster")
     ap.add_argument("--lang", help="display language: " + ", ".join(LANGS))
-    ap.add_argument("--json", action="store_true", help="print one JSON object per monster")
+    ap.add_argument("--json", action="store_true", help="print one JSON array, one object per monster")
     ap.add_argument("--root", default=str(ROOT), help="repository root")
     args = ap.parse_args(argv)
     try:
