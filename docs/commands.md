@@ -50,6 +50,7 @@ python3 -I .agents/skills/mhwilds-build/scripts/progress.py --item 雌火龍的�
 python3 -I .agents/skills/mhwilds-build/scripts/progress.py --quest 擊退護鎖刃龍
 python3 -I .agents/skills/mhwilds-build/scripts/progress.py --quests --star 9
 python3 -I .agents/skills/mhwilds-build/scripts/progress.py --reach
+python3 -I .agents/skills/mhwilds-build/scripts/monster.py --monster 凍峰龍
 ```
 
 - `--gear`：裝備的解鎖條件、製作素材與素材來源。
@@ -59,6 +60,14 @@ python3 -I .agents/skills/mhwilds-build/scripts/progress.py --reach
 - `--reach`：讀存檔，列出 HR、開放的任務、可狩獵的魔物，以及現在做得出來、刷得到與還沒解鎖的裝備，僅限 Steam。
 
 用法與遊戲檔沒有的資訊請看 [`progression.md`](../.agents/skills/mhwilds-build/references/progression.md)。
+
+`monster.py` 查大型魔物的弱點，不需要存檔：
+
+- `--monster`：魔物名稱，可重複；歷戰個體等變體名稱算它的原型魔物。
+- `--lang`：輸出語言，`zh-Hant`、`ja` 或 `en`。
+- `--json`：印成一個 JSON 陣列，每隻魔物一個物件。
+
+列出的內容與限制請看 [`monsters.md`](monsters.md)。
 
 ## 配裝記錄
 
@@ -102,7 +111,7 @@ python3 -I .agents/skills/update/scripts/pull_data.py
 
 這個 repo 有三個公開技能，只有一份，放在 `.agents/skills/`：
 
-- `mhwilds-build`：配裝技能，查配裝、排護石、本機求解、輸出與評語、記錄；在 Steam 上依存檔進度限制可用的裝備，並列出缺少的素材。
+- `mhwilds-build`：配裝技能，查配裝、排護石、本機求解、輸出與評語、記錄、查魔物弱點；在 Steam 上依存檔進度限制可用的裝備，並列出缺少的素材。
 - `mhwilds-sync`：存檔同步技能，從 Steam 版存檔的副本讀出持有的護石與裝飾品，並提供讀取存檔（物品箱、持有的裝備、已完成的任務、遇過的魔物、HR）的共用程式。
 - `update`：更新技能，從這個 repo 下載最新的 `data/` 與 `i18n/`。
 
@@ -111,6 +120,7 @@ python3 -I .agents/skills/update/scripts/pull_data.py
 - [`README.md`](../README.md)：用途、安裝與怎麼跟 AI 說；[`README.en.md`](../README.en.md)、[`README.ja.md`](../README.ja.md) 是英文與日文版。`docs/` 的每一頁在 [`docs/en/`](en/) 與 [`docs/ja/`](ja/) 各有英文與日文版，一律以繁體中文為準。
 - [`install.md`](install.md)：安裝程式 `install.py` 的需求、提問（含平台與 Steam 存檔）、範圍、連結位置、個人資料與 `settings.json`、更新、解除安裝與參數。
 - [`solver.md`](solver.md)：求解器的指令、輸出與選項，包含 `--reach` 與缺少的素材。
+- [`monsters.md`](monsters.md)：魔物查詢列出什麼、配裝怎麼用它，以及資料來源與限制。
 - [`save-sync.md`](save-sync.md)：只用自己有的護石與裝飾品，持有清單、平台與存檔同步。
 - [`build-records.md`](build-records.md)：配裝記錄 `sets.json` 與 `sets.py` 的指令。
 - [`data.md`](data.md)：資料的限制與資料來源。
@@ -131,7 +141,7 @@ python3 -I .agents/skills/update/scripts/pull_data.py
 資料與程式：
 
 - [`install.py`](../install.py)：安裝程式。
-- [`data/`](../data/)：遊戲資料表（以遊戲 ID 為鍵）：防具、強化規則、裝飾品、護石、技能、武器（含狩獵笛旋律）、鑑定護石規則、機械武器規則、製作素材、魔物掉落表、任務、裝備解鎖條件、獵人等級表（`hunter_rank.json`，獵人點數對應 HR）、存檔編號對照。
+- [`data/`](../data/)：遊戲資料表（以遊戲 ID 為鍵）：防具、強化規則、裝飾品、護石、技能、武器（含狩獵笛旋律）、鑑定護石規則、機械武器規則、製作素材、魔物掉落表、魔物肉質與圖鑑（`monsters.json`，大型魔物的肉質、弱點、會造成的異常與推薦屬性）、任務、裝備解鎖條件、獵人等級表（`hunter_rank.json`，獵人點數對應 HR）、存檔編號對照。
 - [`i18n/`](../i18n/)：`zh-Hant`、`ja`、`en` 各語言的名稱、技能效果文字與介面用語。
-- [`mhwilds-build/scripts/`](../.agents/skills/mhwilds-build/scripts/)：`solve.py` 配裝求解器、`sets.py` 配裝記錄、`charms.py` 鑑定護石排名、`progress.py` 解鎖條件、素材來源、任務與進度查詢、`reach.py` 依存檔算出可到達的任務、魔物與裝備（`progress.py`、`solve.py`、`sets.py` 共用）、`gamedata.py` 讀取 `data/` 與 `i18n/`。
+- [`mhwilds-build/scripts/`](../.agents/skills/mhwilds-build/scripts/)：`solve.py` 配裝求解器、`sets.py` 配裝記錄、`charms.py` 鑑定護石排名、`progress.py` 解鎖條件、素材來源、任務與進度查詢、`monster.py` 魔物弱點查詢、`reach.py` 依存檔算出可到達的任務、魔物與裝備（`progress.py`、`solve.py`、`sets.py` 共用）、`gamedata.py` 讀取 `data/` 與 `i18n/`。
 - [`mhwilds-sync/scripts/`](../.agents/skills/mhwilds-sync/scripts/)：`sync.py` 存檔同步、`savefile.py` 讀存檔與設定檔的共用程式（同步與配裝都從這裡讀存檔）。

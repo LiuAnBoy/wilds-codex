@@ -1,11 +1,11 @@
 ---
 name: mhwilds-build
-description: Build a Monster Hunter Wilds armor set for the weapon or playstyle the user names - research the current endgame build, rank the appraised talismans (鑑定護石) that are legal under the talisman rule table, and solve the sets locally from the game tables in data/ and i18n/, printing each set as a weapon-to-talisman table with defense, recommended decorations in the free slots, its skills and set bonuses, then a closing assessment, in the user's language. Also looks up what unlocks a piece of gear, the materials it is made from, which monsters drop a material and which quests reward it, and a quest's targets, prerequisites and rewards. Use when the user says 配裝, 幫我配, 我要玩, 終局裝備, 護石, 鑑定護石, 盾斧, 電鋸流, 狩獵笛, 素材, 掉落, 哪裡拿, 怎麼製作, 解鎖, 任務獎勵, or names an MH Wilds weapon, build, material or quest.
+description: Build a Monster Hunter Wilds armor set for the weapon or playstyle the user names - plan the build from the local templates and game tables, rank the appraised talismans (鑑定護石) that are legal under the talisman rule table, and solve the sets locally from the game tables in data/ and i18n/, printing each set as a weapon-to-talisman table with defense, recommended decorations in the free slots, its skills and set bonuses, then a closing assessment, in the user's language. Also looks up what unlocks a piece of gear, the materials it is made from, which monsters drop a material and which quests reward it, and a quest's targets, prerequisites and rewards, and looks up a large monster's weaknesses (the elements and parts that work, the blights and special attacks it inflicts and what counters them) from the game's hitzone tables. Use when the user says 配裝, 幫我配, 我要玩, 終局裝備, 護石, 鑑定護石, 盾斧, 電鋸流, 狩獵笛, 素材, 掉落, 哪裡拿, 怎麼製作, 解鎖, 任務獎勵, 弱點, 肉質, 弱什麼屬性, or names an MH Wilds weapon, build, material, quest or monster.
 ---
 
 # MH Wilds build
 
-Every set is solved on this machine by `scripts/solve.py` from the game tables in `data/` and `i18n/`; no armor-set website is used to search. The web is only for researching what a playstyle wants.
+Every set is solved on this machine by `scripts/solve.py` from the game tables in `data/` and `i18n/`, and nothing in the build contacts a website: what a playstyle wants comes from the templates in `references/` and the local tables, and what a monster demands from `scripts/monster.py`.
 
 ## When to use
 
@@ -15,6 +15,7 @@ Every set is solved on this machine by `scripts/solve.py` from the game tables i
 - The user asks what unlocks a piece of gear or which quest gives it (「γ 裝要打什麼」「這個護石怎麼解鎖」): answer with `scripts/progress.py --gear` and `references/progression.md`.
 - The user asks what a piece of gear is made from or where a material comes from (「合金充能斧要什麼素材」「雌火龍的紅玉哪裡拿」): answer with `scripts/progress.py --gear` for the recipe and `--item` for one material.
 - The user asks about a quest: its targets, what to clear first, what it opens or what it rewards (「擊退護鎖刃龍有什麼獎勵」): answer with `scripts/progress.py --quest`.
+- The user asks about a monster: what it is weak to, which parts are soft or hard, what it inflicts and what counters it (「凍峰龍弱什麼屬性」「凍峰龍哪裡比較軟」「打凍峰龍要帶什麼耐性」): answer with `scripts/monster.py`.
 - The user asks about, saves or changes a build recorded for them: `scripts/sets.py` and `local/sets.json`.
 - The user asks for a build from their own talismans (用我的存檔配, 用我現有的護石, 看我現在的護石能配出什麼): the Workflow with the talisman answer set to their own; the `mhwilds-sync` skill syncs first.
 - The user asks how far they are: `progress.py --reach` (Steam only). Builds already follow the save's progress by default (Workflow step 1).
@@ -22,7 +23,7 @@ Every set is solved on this machine by `scripts/solve.py` from the game tables i
 
 ## Language
 
-Output follows the display language: Traditional Chinese (`zh-Hant`) by default, or Japanese (`ja`) or English (`en`). The setting is changeable: when the user asks for another language (「改成英文」, "switch to Japanese"), set the `lang` key of `local/settings.json` to the code, keeping every other key of the file (the platform, save folder and account live there too; format in `references/data-format.md`), and answer in that language from then on; `--lang` overrides it for one run. Skill, armor, weapon, element, monster and talisman names may be typed in any of the three languages; the scripts print them, and the Artian crafting and horn melody rows, in the display language. Your own prose (the 評語, the research summary) follows the same language. `references/` stays in English with Traditional Chinese game names.
+Output follows the display language: Traditional Chinese (`zh-Hant`) by default, or Japanese (`ja`) or English (`en`). The setting is changeable: when the user asks for another language (「改成英文」, "switch to Japanese"), set the `lang` key of `local/settings.json` to the code, keeping every other key of the file (the platform, save folder and account live there too; format in `references/data-format.md`), and answer in that language from then on; `--lang` overrides it for one run. Skill, armor, weapon, element, monster and talisman names may be typed in any of the three languages; the scripts print them, and the Artian crafting and horn melody rows, in the display language. Your own prose (the 評語) follows the same language. `references/` stays in English with Traditional Chinese game names.
 
 ## Workflow
 
@@ -38,15 +39,13 @@ Everything the user reads, the questions, the sets and the 評語, is in plain w
    - **Talismans**: 「護石要用最好的，還是只用你身上有的？」 Default, the best: the fixed talismans plus the top appraised talismans of step 4 (appraised ones only from HR100). Their own: run `mhwilds-sync` first, then solve on the talismans and decorations their save holds; this needs Steam with reading the save allowed, and without it say so in one line and use the best.
    - **Progress**: on Steam with a configured save the default is only the armor and fixed talismans the save can craft now. Ask only when the request points past that (終局, 最強, 畢業), with two choices: 「要照目前階段做得出來的配，還是不管進度、直接配終局？」. The answer picks one; a user who volunteers 「刷得到的也算」 gets gear craftable now or farmable. Without a save, ask 「HR 到 100 了嗎？打過歷戰王了嗎？」 when the answer changes the gear, and exclude what they cannot make yet (step 3).
 2. **Data and recorded builds.** `data/` and `i18n/` hold the game tables (`references/data-format.md`). When they are missing, or the user says the game updated, run the `update` skill first. When `local/sets.json` exists, read the builds recorded for the user with `sets.py show`.
-3. **Research the build.** Search the web for the current endgame build of what the user named, newest sources first (Game8 game8.jp/mhwilds, chasgamers, the links in `references/builds/`). Game8 and Altema refuse plain fetches; read them with `agent-browser open <url>` then `agent-browser get text body`. A video the user names is read from its burned-in subtitles: ffmpeg cuts the asked range into one-frame-per-second subtitle strips tiled into sheets, which are read as images. Where a source and the game tables in `data/` disagree, the tables win. Turn the research into:
+3. **Plan the build.** Plan it from `references/builds/<style>.md` when a template covers the style, the game tables in `data/` and, for a build against a target monster, the lookup in Monster lookup. A style no template covers is built from the tables and the user's words, and the new template is written back to `references/builds/`. Turn the plan into:
    - target skills with levels (names from `i18n/<lang>/names.json`; series and group bonuses by bonus name, such as `黑蝕一體Ⅰ`);
    - the weapon: its game name, and its series and group skill when it has them (巨戟 weapons do). A game weapon brings its own slots and weapon skills; a custom name needs `--weapon-slots`. A Hunting Horn's melodies come from its three notes, and `solve.py --weapon` prints them for any game horn; pick horns by the melodies the build needs;
    - for an Artian (機械) or 巨戟 weapon, how to craft and upgrade it, following `references/artian.md`: the weapon type's three parts with each one's 性能類型 and 基礎攻擊力增強 or 會心率增強, the five 復原加成 to aim for, and on a 巨戟 weapon the 激化 type and the series and group skills to reroll for. Give only which bonuses to aim for, not how the random 復元強化 works; when the user shows a weapon's bonuses, grade them against the table there;
-   - for a build against one monster, what that monster demands: resistance floors (巨戟龍: fire 20), counter skills (耐震, 心眼) and the elements it is weak to;
+   - for a build against one monster, what that monster demands, read from `monster.py`: the element is the top of its ranking (the one the field guide recommends, when it agrees); the counter skills of the blights and special attacks it inflicts become target skills or, for a resistance, `--min-resist` floors; and 心眼 is a target when the parts the weapon hits most are on the hard list;
    - the fill list: the comfort and survival skills worth putting in free slots for this style, in priority order (damage first where a free weapon slot allows it, then survival such as 精靈加護, then comfort);
    - the player's progress, per the step 1 answer. On Steam with a configured save, `progress.py --reach` shows the HR, the open quests and which gear is craftable now, farmable or locked; the solve takes `--reach now` for the current stage, `--reach farm` for 刷得到的也算, and neither for no limit. Without a save, when the user is below a stage (for example before HR100), check what unlocks each candidate piece and which quests supply it with `progress.py --gear`, and exclude what they cannot craft yet with `--exclude`. `references/progression.md` gives the exclusions and what the game files leave out.
-
-   Name the sources and their dates. Start from `references/builds/<style>.md` when it covers the style, and write a new or changed template back there.
 4. **Rank talismans.** Skip this step when appraised talismans are not unlocked yet (before HR100), or when the user chose their own talismans.
 
    ```bash
@@ -137,6 +136,26 @@ python3 -I <skill-dir>/scripts/progress.py --reach [--lang en]
 
 Online quests carry no name in the game files and the drop methods are unnamed codes; `references/progression.md` fills in what the game files leave out from other sources.
 
+## Monster lookup
+
+```bash
+python3 -I <skill-dir>/scripts/monster.py --monster '<monster>' [--monster ...] [--lang en] [--json]
+```
+
+`--monster` takes a large monster's name in any language and is repeatable; a variant name (凍峰龍（歷戰個體）) resolves to its base monster, because the game files hold one set of hitzones per enemy id. The lookup covers the 34 monsters of the game's field guide, from `data/monsters.json`. For each monster it prints, in the display language:
+
+- the elements the field guide recommends;
+- the five elements ranked by their highest normal-state value on any part, then by their mean over all parts, each row with its best value, its part and the field guide's mark;
+- the hitzone table, one row per part and state (the game names no state besides normal and break, so the others print as 狀態 1 …), with the nine values 斬擊, 打擊, 射擊, the five elements and 暈眩;
+- the soft parts (grade 4 or more, a value of 60 or more) and the hard parts (grade 2 or less, a value below 40) for 斬擊, 打擊 and 射擊 in the normal state. The grade is the number of the field guide's thresholds a value reaches (physical 1, 20, 40, 60, 80; element 1, 15, 20, 30, 80), and the hard cut at grade 2 is that table's step, not a confirmed threshold of 心眼, whose skill text says only 堅硬部位;
+- the weak points, each with its part (未連結部位 when the game links none) and its 斬擊, 打擊 and 射擊 values;
+- every special attack and blight it inflicts (咆哮, 風壓, the 屬性異常, 凍結狀態, …) with the counter skills and counter items the field guide gives each;
+- for 護鎖刃龍, whose hitzones the game files lack, one line saying so, then the field-guide rows.
+
+The field guide does not name a few attack types (遊星歐米茄 inflicts one of them), so the list shows the named ones only. The game files give no star counts, so the lookup prints values and the recommended mark, never stars. `--json` prints a list with one object per monster: `id`, `name`, `recommended`, `elements`, `parts`, `soft`, `hard`, `weak_points` and `inflicts`.
+
+Exit codes: 0 done, 1 an unknown name, a name that is not a monster, a monster outside `data/monsters.json`, or missing data.
+
 ## Files
 
 - `scripts/solve.py`: the local solver. It prunes pieces that cannot matter, searches the parts depth-first with skill, set and slot-value bounds, places decorations (armor decorations in armor slots, weapon decorations in the weapon's slots and the talisman's weapon slot), fills free slots with `--fill`, fills every weapon slot to its own level, prints the Artian crafting and horn melody tables, keeps only gear the save's progress allows with `--reach`, and lists each set's missing materials on Steam. Exit codes: 0 sets found, 1 bad input, missing data or an account that disagrees with the save folder, 3 no set fits.
@@ -144,6 +163,7 @@ Online quests carry no name in the game files and the drop methods are unnamed c
 - `scripts/reach.py`: the reachable scope, shared by `progress.py --reach`, `solve.py --reach` and the missing materials, so the three never disagree. `compute` turns one save snapshot into the open quests, the rank, the huntable monsters, the obtainable materials and a group (`now`, `farm`, `locked`) for every armor piece, `+` row, fixed talisman and weapon; `shortfall` lists the materials the item box lacks for the rows of a set; `configured_save` and `read_snapshot` open the configured Steam save through `savefile.py`. It reads `data/quests.json`, `unlocks.json`, `recipes.json`, `drops.json` and `hunter_rank.json`.
 - `scripts/charms.py`: enumerates every legal appraised talisman, scores it in equivalent slots, and prints the import line `solve.py --charm` takes: `skill,lv,skill,lv,skill,lv,a1,a2,a3,w1,w2,w3` (three skill pairs, three armor slot levels, three weapon slot levels; empty name and 0 for none).
 - `scripts/progress.py`: what unlocks a piece of gear, what it is made from, which monsters drop a material and which quests reward it, a quest's targets, prerequisites and rewards, the quest list, and the reachable scope of a Steam save, from `data/unlocks.json`, `data/recipes.json`, `data/drops.json` and `data/quests.json`. Exit codes: 0 done, 1 bad input, missing data or an unreadable save.
+- `scripts/monster.py`: what a large monster is weak to, from `data/monsters.json`: the element ranking, the soft and hard parts, the hitzone table, the weak points, and the blights and special attacks it inflicts with their counters. Exit codes: 0 done, 1 unknown monster or missing data.
 - `scripts/gamedata.py`: loads `data/` and `i18n/` into name-keyed tables in the display language, keeping each row's game id, maps names typed in any language, names the 巨戟 rows by 激化 type, tells series skills from group skills, holds the UI strings, the item names, the limit-break slot rule (points per rarity from `data/upgrade.json`) and the resistance skill numbers (from `data/skills.json`). The UI strings are the scripts' own phrases; the game words in them (頭部防具, 裝飾品, 組合技能, …) are filled from the `terms` in `i18n/<lang>/names.json`, and only the words the game has no text for, such as the horn note colors and the missing-materials line, are written in the script.
 - `../mhwilds-sync/scripts/savefile.py`: the one save reader the build, the sync and the installer share, reached by that sibling path (the three skills always sit side by side, in a clone and in an install home). It reads `local/settings.json`, runs the account check, copies the save (never the original), decrypts it and turns one hunter into a snapshot of game ids.
 - `references/data-format.md`: the files in `data/` and `i18n/`, `local/settings.json`, `local/sets.json`, and the `--owned` inventory file (`local/owned.json`).
@@ -166,6 +186,7 @@ With the game data of 2026-12-11:
 - `progress.py --gear 合金充能斧` lists 鎖刃龍 with four quests, the weapon it is made from (鍛鐵充能斧Ⅲ), and 歷戰狩獵之證Ⅰ ×5 with three quests and a count of 3 more.
 - `progress.py --item 雌火龍的紅玉` lists three sources, all 雌火龍 at high rank: `RW004` with ×1 100%、×1 7%、×1 3%、×1 3%, `RW001` with ×1 7% and `RW000` with ×1 5%, and no quest that rewards it.
 - `progress.py --quest 擊退護鎖刃龍` prints the target 護鎖刃龍, the three free quests it opens (怨嘆的白色夜叉, 不滅之王應否存在, 願你展開白羽雙翅) and a 基本報酬 table that starts with 上鎧玉 ×1 22%.
+- `monster.py --monster 凍峰龍` recommends 火屬性; its ranking has 火屬性 first with a best value of 20 on 頭部 and a mean of 7.7, and the next four elements best at 5 or 0; the 頭部 normal row reads 斬擊 65、打擊 65、射擊 45; 軀幹 is a hard part for 斬擊 and 打擊; and it inflicts 咆哮【大】 (耳塞), 冰屬性異常 (冰耐性、屬性異常耐性; item 打消果實) and 凍結狀態 (束縛耐性; item 消散劑).
 - A set saved with `solve.py --save` prints the same parts, decorations, defense and free slot levels with `sets.py show`.
 - On a Steam machine the solver and `sets.py show` add the missing-materials lines under each set and nothing else changes; the numbers above are the same with or without a save.
 

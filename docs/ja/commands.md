@@ -51,6 +51,7 @@ python3 -I .agents/skills/mhwilds-build/scripts/progress.py --item 雌火龍的�
 python3 -I .agents/skills/mhwilds-build/scripts/progress.py --quest 擊退護鎖刃龍
 python3 -I .agents/skills/mhwilds-build/scripts/progress.py --quests --star 9
 python3 -I .agents/skills/mhwilds-build/scripts/progress.py --reach
+python3 -I .agents/skills/mhwilds-build/scripts/monster.py --monster 凍峰龍
 ```
 
 - `--gear`：装備の解放条件、生産素材、素材の入手元。
@@ -60,6 +61,14 @@ python3 -I .agents/skills/mhwilds-build/scripts/progress.py --reach
 - `--reach`：セーブデータを読み、HR、開放済みのクエスト、狩猟できるモンスター、そして今作れる装備、素材を集めれば作れる装備、未開放の装備を表示します。Steam のみ。
 
 使い方とゲームファイルにない情報は [`progression.md`](../../.agents/skills/mhwilds-build/references/progression.md) を参照してください。
+
+`monster.py` は大型モンスターの弱点を調べます。セーブデータは不要です。
+
+- `--monster`：モンスター名。複数回指定できます。歴戦の個体などの変種の名前は、その原型のモンスターとして扱います。
+- `--lang`：出力の言語。`zh-Hant`、`ja`、`en`。
+- `--json`：モンスターごとに 1 つのオブジェクトを持つ、1 つの JSON 配列として出力します。
+
+表示する内容と制限は [`monsters.md`](monsters.md) を参照してください。
 
 ## 装備構成の記録
 
@@ -103,7 +112,7 @@ python3 -I .agents/skills/update/scripts/pull_data.py
 
 このリポジトリには公開スキルが 3 つあり、コピーは 1 つだけで `.agents/skills/` にあります。
 
-- `mhwilds-build`：装備構成スキル。構成の検索、護石の順位付け、ローカルでの求解、出力と講評、記録を行います。Steam ではセーブデータの進行度で使える装備を絞り、不足素材を表示します。
+- `mhwilds-build`：装備構成スキル。構成の検索、護石の順位付け、ローカルでの求解、出力と講評、記録、モンスターの弱点の検索を行います。Steam ではセーブデータの進行度で使える装備を絞り、不足素材を表示します。
 - `mhwilds-sync`：セーブ同期スキル。Steam 版セーブデータのコピーから、所持している護石と装飾品を読み取り、セーブデータの共用の読み取りプログラム（アイテムボックス、所持している装備、クリア済みのクエスト、出会ったモンスター、HR）も提供します。
 - `update`：更新スキル。このリポジトリから最新の `data/` と `i18n/` をダウンロードします。
 
@@ -112,6 +121,7 @@ python3 -I .agents/skills/update/scripts/pull_data.py
 - [`README.md`](../../README.md)：用途、インストール、AI への話しかけ方。[`README.en.md`](../../README.en.md)、[`README.ja.md`](../../README.ja.md) は英語版と日本語版です。`docs/` の各ページには [`docs/en/`](../en/) に英語版、[`docs/ja/`](./) に日本語版があります。いずれも繁體中文版が正本です。
 - [`install.md`](install.md)：インストーラー `install.py` の必要条件、質問（プラットフォームと Steam のセーブデータを含む）、範囲、リンクの場所、個人データと `settings.json`、更新、アンインストール、オプション。
 - [`solver.md`](solver.md)：ソルバーのコマンド、出力、オプション。`--reach` と不足素材を含みます。
+- [`monsters.md`](monsters.md)：モンスター検索が表示するもの、装備構成での使い方、出典と制限。
 - [`save-sync.md`](save-sync.md)：自分が持っている護石と装飾品だけで組む方法。所持リスト、プラットフォーム、セーブ同期。
 - [`build-records.md`](build-records.md)：装備構成の記録 `sets.json` と `sets.py` のコマンド。
 - [`data.md`](data.md)：データの制限とデータの出典。
@@ -132,7 +142,7 @@ python3 -I .agents/skills/update/scripts/pull_data.py
 データとプログラム：
 
 - [`install.py`](../../install.py)：インストーラー。
-- [`data/`](../../data/)：ゲームのデータテーブル（ゲーム ID をキーとする）：防具、強化ルール、装飾品、護石、スキル、武器（狩猟笛の旋律を含む）、鑑定護石のルール、アーティア武器のルール、生産素材、モンスターのドロップテーブル、クエスト、装備の解放条件、ハンターランクの表（`hunter_rank.json`、ハンターポイントと HR の対応）、セーブデータ ID の対応表。
+- [`data/`](../../data/)：ゲームのデータテーブル（ゲーム ID をキーとする）：防具、強化ルール、装飾品、護石、スキル、武器（狩猟笛の旋律を含む）、鑑定護石のルール、アーティア武器のルール、生産素材、モンスターのドロップテーブル、モンスターの肉質と図鑑（`monsters.json`、大型モンスターの肉質、弱点、与える状態異常、おすすめ属性）、クエスト、装備の解放条件、ハンターランクの表（`hunter_rank.json`、ハンターポイントと HR の対応）、セーブデータ ID の対応表。
 - [`i18n/`](../../i18n/)：`zh-Hant`、`ja`、`en` の各言語の名前、スキル効果の文章、UI 用語。
-- [`mhwilds-build/scripts/`](../../.agents/skills/mhwilds-build/scripts/)：`solve.py` 装備構成ソルバー、`sets.py` 装備構成の記録、`charms.py` 鑑定護石のランキング、`progress.py` 解放条件、素材の入手元、クエスト、進行度の検索、`reach.py` セーブデータから到達できるクエスト、モンスター、装備を割り出す（`progress.py`、`solve.py`、`sets.py` が共用）、`gamedata.py` が `data/` と `i18n/` を読み込みます。
+- [`mhwilds-build/scripts/`](../../.agents/skills/mhwilds-build/scripts/)：`solve.py` 装備構成ソルバー、`sets.py` 装備構成の記録、`charms.py` 鑑定護石のランキング、`progress.py` 解放条件、素材の入手元、クエスト、進行度の検索、`monster.py` モンスターの弱点の検索、`reach.py` セーブデータから到達できるクエスト、モンスター、装備を割り出す（`progress.py`、`solve.py`、`sets.py` が共用）、`gamedata.py` が `data/` と `i18n/` を読み込みます。
 - [`mhwilds-sync/scripts/`](../../.agents/skills/mhwilds-sync/scripts/)：`sync.py` セーブ同期、`savefile.py` セーブデータと設定ファイルの共用の読み取りプログラム（同期も装備構成もここからセーブデータを読みます）。

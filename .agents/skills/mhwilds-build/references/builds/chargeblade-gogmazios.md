@@ -1,10 +1,10 @@
 # 盾斧 對巨戟龍 (Charge Blade against Gogmazios)
 
-Element Charge Blade pair for the 巨戟龍 fight, for a hunter just past HR100 (no γ, `+` or appraised talisman yet). Refresh it from current sources before each build (step 3 of the skill).
+Element Charge Blade pair for the 巨戟龍 fight, for a hunter just past HR100 (no γ, `+` or appraised talisman yet). Refresh it from the local tables before each build, and for the monster's demands from the monster lookup (step 3 of the skill).
 
 ## What the fight demands
 
-From the YGtech video 【魔物獵人荒野】聊聊對巨戟龍的看法 (3:06–6:03, read from its subtitles) and Game8's Gogmazios page (<https://game8.jp/mhwilds/722650>):
+The game files give the element ranking (火屬性 first, with 龍屬性 also recommended by the field guide), the hard parts and the special attacks it inflicts (咆哮【大】, 震動【小】, 火屬性異常) with their counter skills: read them with the monster lookup. What the files do not give comes from the YGtech video 【魔物獵人荒野】聊聊對巨戟龍的看法 (3:06–6:03, read from its subtitles) and Game8's Gogmazios page (<https://game8.jp/mhwilds/722650>), which are the sources of the points below:
 
 - Fire resistance above 20 from the gear: its explosions carry fire blight, which can kill after 大毅力 triggers.
 - 耐震 Lv2: slam attacks cause small tremors.

@@ -27,13 +27,14 @@ from pathlib import Path
 
 LANGS = ["zh-Hant", "ja", "en"]
 FILES = ([f"data/{n}.json" for n in ("armor", "decorations", "skills", "talismans", "weapons", "upgrade",
-                                     "charm_rules", "artian", "recipes", "drops", "quests", "unlocks", "save_ids",
-                                     "hunter_rank")]
+                                     "charm_rules", "artian", "recipes", "drops", "monsters", "quests", "unlocks",
+                                     "save_ids", "hunter_rank")]
          + [f"i18n/{lang}/{n}.json" for lang in LANGS for n in ("names", "effects")])
 # Every name kind of i18n/<lang>/names.json (references/data-format.md); the scripts index them directly.
 NAME_KINDS = {"skills", "bonuses", "series", "armor", "decorations", "talismans", "weapons", "weapon_types", "elements",
               "surges", "items", "artian_parts", "artian_performances", "artian_bonuses", "quests", "quest_categories",
-              "enemies", "melodies", "horn_echoes", "horn_waves", "terms", "enemy_parts"}
+              "enemies", "melodies", "horn_echoes", "horn_waves", "terms", "enemy_parts", "special_attacks",
+              "weapon_attributes"}
 GITHUB = re.compile(r"github\.com[:/]([\w.-]+)/([\w.-]+?)(?:\.git)?/?$")
 
 
@@ -100,6 +101,52 @@ def source(root: Path, repo: str | None, branch: str | None) -> tuple[str, str]:
     return repo, branch
 
 
+HITZONE_KEYS = ("slash", "blunt", "shot", "fire", "water", "thunder", "ice", "dragon", "stun")
+GRADE_KEYS = HITZONE_KEYS[:-1]
+STATES = {"normal", "break", "custom1", "custom2", "custom3", "custom4", "custom5"}
+
+
+def numbers(value: object, keys: tuple[str, ...]) -> bool:
+    """Tell whether a value is a dict of whole numbers with exactly the given keys.
+
+    Args:
+        value: Parsed JSON.
+        keys: The keys the dict must have, no more and no fewer.
+
+    Returns:
+        True for a dict with exactly ``keys`` whose values are ints.
+    """
+    return isinstance(value, dict) and value.keys() == set(keys) and all(type(v) is int for v in value.values())
+
+
+def monster_ok(m: object) -> bool:
+    """Tell whether one ``monsters.json`` entry has the shape the monster lookup reads.
+
+    Args:
+        m: One entry of the table.
+
+    Returns:
+        True when every part, state, weak point, inflicted attack and recommended element has its keys and types.
+    """
+    if not isinstance(m, dict):
+        return False
+    parts, weak, inflicts, reco = (m.get(k) for k in ("parts", "weak_points", "inflicts", "recommended"))
+    return (isinstance(parts, list) and all(
+                isinstance(p, dict) and isinstance(p.get("part"), str) and isinstance(p.get("states"), dict)
+                and p["states"].keys() <= STATES
+                and all(isinstance(s, dict) and numbers(s.get("values"), HITZONE_KEYS)
+                        and numbers(s.get("grades"), GRADE_KEYS) for s in p["states"].values()) for p in parts)
+            and (not parts or any("normal" in p["states"] for p in parts))
+            and isinstance(weak, list) and all(
+                isinstance(w, dict) and numbers(w.get("values"), HITZONE_KEYS) and isinstance(w.get("part", ""), str)
+                for w in weak)
+            and isinstance(inflicts, list) and all(
+                isinstance(a, dict) and isinstance(a.get("attack"), str)
+                and all(isinstance(a.get(k), list) and all(isinstance(x, str) for x in a[k])
+                        for k in ("skills", "items")) for a in inflicts)
+            and isinstance(reco, list) and all(isinstance(r, str) for r in reco))
+
+
 def check(path: str, value: object) -> None:
     """Reject a downloaded table whose shape is not what the scripts read.
 
@@ -129,6 +176,8 @@ def check(path: str, value: object) -> None:
                                               and isinstance(e["method"], str)
                                               and re.fullmatch(r"RW[0-9]{3}", e["method"])
                                               for e in entries) for entries in value.values())
+    elif name == "monsters.json":
+        ok = isinstance(value, dict) and len(value) > 0 and all(monster_ok(m) for m in value.values())
     elif name == "charm_rules.json":
         ok = isinstance(value, dict) and {"items", "default_item", "pools", "templates"} <= value.keys()
     elif name == "upgrade.json":

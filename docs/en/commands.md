@@ -51,6 +51,7 @@ python3 -I .agents/skills/mhwilds-build/scripts/progress.py --item 雌火龍的�
 python3 -I .agents/skills/mhwilds-build/scripts/progress.py --quest 擊退護鎖刃龍
 python3 -I .agents/skills/mhwilds-build/scripts/progress.py --quests --star 9
 python3 -I .agents/skills/mhwilds-build/scripts/progress.py --reach
+python3 -I .agents/skills/mhwilds-build/scripts/monster.py --monster 凍峰龍
 ```
 
 - `--gear`: a piece of gear's unlock conditions, crafting materials and where the materials come from.
@@ -60,6 +61,14 @@ python3 -I .agents/skills/mhwilds-build/scripts/progress.py --reach
 - `--reach`: reads the save and lists the HR, the open quests, the monsters you can hunt, and the gear you can make now, can farm or have not unlocked; Steam only.
 
 For how to use it and what the game files leave out, see [`progression.md`](../../.agents/skills/mhwilds-build/references/progression.md).
+
+`monster.py` looks up a Large Monster's weak points and needs no save:
+
+- `--monster`: the monster's name; repeatable. The name of a variant such as a Tempered monster counts as its base monster.
+- `--lang`: the output language, `zh-Hant`, `ja` or `en`.
+- `--json`: prints one JSON array with one object per monster.
+
+For what it lists and its limits, see [`monsters.md`](monsters.md).
 
 ## Build records
 
@@ -103,7 +112,7 @@ For the flags of `install.py`, see "Flags" in [`install.md`](install.md).
 
 This repository holds three public skills, one copy only, in `.agents/skills/`:
 
-- `mhwilds-build`: the build skill. It looks up builds, ranks talismans, solves locally, writes the output and commentary, and records builds; on Steam it limits the gear to what the save's progress allows and lists the missing materials.
+- `mhwilds-build`: the build skill. It looks up builds, ranks talismans, solves locally, writes the output and commentary, records builds, and looks up monster weak points; on Steam it limits the gear to what the save's progress allows and lists the missing materials.
 - `mhwilds-sync`: the save sync skill. It reads the talismans and decorations you own from a copy of a Steam save, and provides the shared reader of the save (item box, owned gear, cleared quests, met monsters, HR).
 - `update`: the update skill. It downloads the latest `data/` and `i18n/` from this repository.
 
@@ -112,6 +121,7 @@ Documents:
 - [`README.md`](../../README.md): what it does, how to install it and what to say to the AI; [`README.en.md`](../../README.en.md) and [`README.ja.md`](../../README.ja.md) are the English and Japanese copies. Every page of `docs/` has an English copy in [`docs/en/`](./) and a Japanese copy in [`docs/ja/`](../ja/); the Traditional Chinese version is authoritative.
 - [`install.md`](install.md): the installer `install.py`: requirement, prompts (the platform and the Steam save included), scopes, link locations, personal data and `settings.json`, update, uninstall and flags.
 - [`solver.md`](solver.md): the solver's command, output and options, including `--reach` and the missing materials.
+- [`monsters.md`](monsters.md): what the monster lookup lists, how a build uses it, and its sources and limits.
 - [`save-sync.md`](save-sync.md): building from only the talismans and decorations you own: the owned list, the platform and the save sync.
 - [`build-records.md`](build-records.md): the build record `sets.json` and the commands of `sets.py`.
 - [`data.md`](data.md): the limits of the data and its sources.
@@ -132,7 +142,7 @@ Skills and references:
 Data and code:
 
 - [`install.py`](../../install.py): the installer.
-- [`data/`](../../data/): the game data tables (keyed by game id): armor, reinforcement rules, decorations, talismans, skills, weapons (with Hunting Horn melodies), Appraised Talisman rules, Artian weapon rules, crafting materials, monster drop tables, quests, gear unlock conditions, the Hunter Rank table (`hunter_rank.json`, hunter points to HR), the save id mapping.
+- [`data/`](../../data/): the game data tables (keyed by game id): armor, reinforcement rules, decorations, talismans, skills, weapons (with Hunting Horn melodies), Appraised Talisman rules, Artian weapon rules, crafting materials, monster drop tables, monster hitzones and field guide (`monsters.json`: a Large Monster's hitzones, weak points, the blights it inflicts and its recommended element), quests, gear unlock conditions, the Hunter Rank table (`hunter_rank.json`, hunter points to HR), the save id mapping.
 - [`i18n/`](../../i18n/): the names, skill effect texts and UI terms in `zh-Hant`, `ja` and `en`.
-- [`mhwilds-build/scripts/`](../../.agents/skills/mhwilds-build/scripts/): `solve.py` the build solver, `sets.py` the build records, `charms.py` the Appraised Talisman ranking, `progress.py` the lookup of unlock conditions, material sources, quests and progress, `reach.py` which works out from the save the quests, monsters and gear within reach (shared by `progress.py`, `solve.py` and `sets.py`), `gamedata.py` which reads `data/` and `i18n/`.
+- [`mhwilds-build/scripts/`](../../.agents/skills/mhwilds-build/scripts/): `solve.py` the build solver, `sets.py` the build records, `charms.py` the Appraised Talisman ranking, `progress.py` the lookup of unlock conditions, material sources, quests and progress, `monster.py` the monster weak point lookup, `reach.py` which works out from the save the quests, monsters and gear within reach (shared by `progress.py`, `solve.py` and `sets.py`), `gamedata.py` which reads `data/` and `i18n/`.
 - [`mhwilds-sync/scripts/`](../../.agents/skills/mhwilds-sync/scripts/): `sync.py` the save sync, `savefile.py` the shared reader of the save and the settings file (the sync and the build both read the save through it).

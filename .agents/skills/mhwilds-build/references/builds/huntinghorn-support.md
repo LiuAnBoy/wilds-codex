@@ -1,6 +1,6 @@
 # 狩獵笛 回血輔助 (Hunting Horn, healing and support)
 
-Two horns on one armor set, built 2026-12-11: one horn heals, the other buffs. It assumes HR100 without 女王 gear and without an appraised talisman. Refresh it from current sources before each build (step 3 of the skill).
+Two horns on one armor set, built 2026-12-11: one horn heals, the other buffs. It assumes HR100 without 女王 gear and without an appraised talisman. Refresh it from the local tables before each build, and for a target monster from the monster lookup (step 3 of the skill).
 
 ## Horns
 
