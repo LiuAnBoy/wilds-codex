@@ -91,12 +91,12 @@ Everything the user reads, the questions, the sets and the 評語, is in plain w
    Missing materials, Steam only: under each set, one line per row that lacks something, from the weapon to the talisman, as `part name: material ×count`. The item box is drawn down row by row, so a material two pieces share counts once; a piece the save already holds needs nothing; a weapon also lists the materials of the weapons it is upgraded from, back to the first one the save holds. Pieces with no recipe in the game files (Artian and 巨戟 weapons, a custom weapon name, appraised talismans) and the limit-break step of a `+` piece add nothing; armor upgrade materials and zenny are not in the data. Only counts are printed; where to get a material is asked for separately with `progress.py --item`. An account that disagrees with the save folder stops the run with an `error:` line (exit 1); any other read failure prints one `warning:` line on stderr, the sets print without the missing materials and the exit code is unchanged.
 
    To find which extra series or group bonus a set can still take, solve once per bonus with it added to the targets (bonus names are under `bonuses` in `i18n/<lang>/names.json`), and compare defense and the bonuses lost.
-6. **Present.** Show the set in full as printed: the part table, the horn or Artian table, every activated skill with its effect, the （附帶） and （補珠） skills included, every series and group bonus with its effect, and on Steam the missing materials. Never shorten it to a summary. Then end with a `## 評語` section (in the display language) written by you, in plain words:
-   - one or two lines on the set: what it is strong at, what it gives up, and what its （補） decorations bought;
-   - the talisman it needs, whether the player has it or must make or appraise it, and whether the build works without an appraised talisman;
-   - with several sets the user asked for, which one you recommend and why;
-   - on Steam, what the set still lacks: the missing materials as the script printed them, counts only. Name where a material drops only when the user asks, and then look it up with `progress.py --item`; say nothing about materials on another platform;
-   - what to change for a different priority (for example more damage from free slots, or more survival).
+6. **Present.** The answer is the gear and nothing else. Show the set in full as printed: the part table, the horn or Artian table, every activated skill with its effect, the （附帶） and （補珠） skills included, every series and group bonus with its effect, and on Steam the missing materials. Never shorten it to a summary. Then end with a `## 評語` section (in the display language) of at most three short lines in plain words:
+   - what the set is strong at and what it gives up;
+   - the talisman it needs, and whether the player has it or must make or appraise it;
+   - with several sets the user asked for, which one you recommend.
+
+   Nothing else goes in the answer: no monster weaknesses, no where to hunt it, no where a material drops, no alternatives for another priority, no notes on what changed. Answer those only when the user asks, from `monster.py`, `progress.py --quests --enemy` or `progress.py --item`. Say nothing about materials on a platform other than Steam.
 
    To compare talismans, solve again with one more skill on top: the talisman that still finds sets is the better one.
 7. **Record the build.** When the user keeps a build made for them, wears or changes it, or reports a weapon roll or their progress, write it to `local/sets.json` as described in Recorded builds, run `sets.py check`, and show the set with `sets.py show <key>`. Nothing about the user's gear goes in a tracked file.
