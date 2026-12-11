@@ -1,0 +1,10072 @@
+{
+ "-1560088960": {
+  "category": "story",
+  "no": "001030",
+  "star": 1,
+  "hr": 1,
+  "targets": [
+   {
+    "enemy": "33"
+   }
+  ],
+  "after": [],
+  "rewards": [
+   {
+    "table": "common",
+    "items": [
+     {
+      "item": "26",
+      "num": 2,
+      "chance": 22
+     },
+     {
+      "item": "67",
+      "num": 2,
+      "chance": 22
+     },
+     {
+      "item": "57",
+      "num": 1,
+      "chance": 22
+     },
+     {
+      "item": "58",
+      "num": 1,
+      "chance": 22
+     },
+     {
+      "item": "13",
+      "num": 1,
+      "chance": 12
+     }
+    ]
+   }
+  ]
+ },
+ "1905630464": {
+  "category": "story",
+  "no": "001050",
+  "star": 1,
+  "hr": 1,
+  "targets": [
+   {
+    "enemy": "-34937520"
+   }
+  ],
+  "after": [],
+  "rewards": [
+   {
+    "table": "common",
+    "items": [
+     {
+      "item": "28",
+      "num": 1,
+      "chance": 22
+     },
+     {
+      "item": "67",
+      "num": 2,
+      "chance": 15
+     },
+     {
+      "item": "26",
+      "num": 2,
+      "chance": 15
+     },
+     {
+      "item": "53",
+      "num": 1,
+      "chance": 17
+     },
+     {
+      "item": "58",
+      "num": 1,
+      "chance": 17
+     },
+     {
+      "item": "13",
+      "num": 1,
+      "chance": 14
+     }
+    ]
+   }
+  ]
+ },
+ "551616896": {
+  "category": "story",
+  "no": "001080",
+  "star": 1,
+  "hr": 2,
+  "targets": [
+   {
+    "enemy": "-1528962176"
+   }
+  ],
+  "after": [],
+  "rewards": [
+   {
+    "table": "common",
+    "items": [
+     {
+      "item": "28",
+      "num": 1,
+      "chance": 22
+     },
+     {
+      "item": "67",
+      "num": 2,
+      "chance": 15
+     },
+     {
+      "item": "26",
+      "num": 2,
+      "chance": 15
+     },
+     {
+      "item": "53",
+      "num": 1,
+      "chance": 17
+     },
+     {
+      "item": "58",
+      "num": 1,
+      "chance": 17
+     },
+     {
+      "item": "13",
+      "num": 1,
+      "chance": 14
+     }
+    ]
+   }
+  ]
+ },
+ "1093289600": {
+  "category": "story",
+  "no": "001100",
+  "star": 1,
+  "hr": 2,
+  "targets": [
+   {
+    "enemy": "-1440201088"
+   }
+  ],
+  "after": [],
+  "rewards": [
+   {
+    "table": "common",
+    "items": [
+     {
+      "item": "28",
+      "num": 1,
+      "chance": 22
+     },
+     {
+      "item": "67",
+      "num": 2,
+      "chance": 15
+     },
+     {
+      "item": "26",
+      "num": 2,
+      "chance": 15
+     },
+     {
+      "item": "53",
+      "num": 1,
+      "chance": 17
+     },
+     {
+      "item": "58",
+      "num": 1,
+      "chance": 17
+     },
+     {
+      "item": "13",
+      "num": 1,
+      "chance": 14
+     }
+    ]
+   }
+  ]
+ },
+ "-839564480": {
+  "category": "story",
+  "no": "001130",
+  "star": 1,
+  "hr": 2,
+  "targets": [
+   {
+    "enemy": "16"
+   }
+  ],
+  "after": [],
+  "rewards": [
+   {
+    "table": "common",
+    "items": [
+     {
+      "item": "28",
+      "num": 1,
+      "chance": 22
+     },
+     {
+      "item": "67",
+      "num": 2,
+      "chance": 15
+     },
+     {
+      "item": "26",
+      "num": 2,
+      "chance": 15
+     },
+     {
+      "item": "53",
+      "num": 1,
+      "chance": 17
+     },
+     {
+      "item": "58",
+      "num": 1,
+      "chance": 17
+     },
+     {
+      "item": "13",
+      "num": 1,
+      "chance": 14
+     }
+    ]
+   }
+  ]
+ },
+ "-522450368": {
+  "category": "story",
+  "no": "001135",
+  "star": 1,
+  "hr": 2,
+  "targets": [
+   {
+    "enemy": "15:extra"
+   }
+  ],
+  "after": [],
+  "rewards": [
+   {
+    "table": "common",
+    "items": [
+     {
+      "item": "28",
+      "num": 1,
+      "chance": 22
+     },
+     {
+      "item": "67",
+      "num": 2,
+      "chance": 15
+     },
+     {
+      "item": "26",
+      "num": 2,
+      "chance": 15
+     },
+     {
+      "item": "53",
+      "num": 1,
+      "chance": 17
+     },
+     {
+      "item": "58",
+      "num": 1,
+      "chance": 17
+     },
+     {
+      "item": "13",
+      "num": 1,
+      "chance": 14
+     }
+    ]
+   }
+  ]
+ },
+ "-1747176448": {
+  "category": "story",
+  "no": "002150",
+  "star": 2,
+  "hr": 3,
+  "targets": [
+   {
+    "enemy": "1467998976"
+   }
+  ],
+  "after": [],
+  "rewards": [
+   {
+    "table": "common",
+    "items": [
+     {
+      "item": "622",
+      "num": 1,
+      "chance": 22
+     },
+     {
+      "item": "67",
+      "num": 2,
+      "chance": 15
+     },
+     {
+      "item": "26",
+      "num": 2,
+      "chance": 15
+     },
+     {
+      "item": "54",
+      "num": 1,
+      "chance": 17
+     },
+     {
+      "item": "59",
+      "num": 1,
+      "chance": 17
+     },
+     {
+      "item": "28",
+      "num": 2,
+      "chance": 14
+     }
+    ]
+   }
+  ]
+ },
+ "1854088320": {
+  "category": "story",
+  "no": "002190",
+  "star": 2,
+  "hr": 3,
+  "targets": [
+   {
+    "enemy": "567628288"
+   }
+  ],
+  "after": [],
+  "rewards": [
+   {
+    "table": "common",
+    "items": [
+     {
+      "item": "622",
+      "num": 1,
+      "chance": 22
+     },
+     {
+      "item": "67",
+      "num": 2,
+      "chance": 15
+     },
+     {
+      "item": "26",
+      "num": 2,
+      "chance": 15
+     },
+     {
+      "item": "54",
+      "num": 1,
+      "chance": 17
+     },
+     {
+      "item": "59",
+      "num": 1,
+      "chance": 17
+     },
+     {
+      "item": "28",
+      "num": 2,
+      "chance": 14
+     }
+    ]
+   }
+  ]
+ },
+ "-2085359872": {
+  "category": "story",
+  "no": "003210",
+  "star": 2,
+  "hr": 3,
+  "targets": [
+   {
+    "enemy": "-1547364608"
+   }
+  ],
+  "after": [],
+  "rewards": [
+   {
+    "table": "common",
+    "items": [
+     {
+      "item": "622",
+      "num": 1,
+      "chance": 22
+     },
+     {
+      "item": "67",
+      "num": 2,
+      "chance": 15
+     },
+     {
+      "item": "26",
+      "num": 2,
+      "chance": 15
+     },
+     {
+      "item": "54",
+      "num": 1,
+      "chance": 17
+     },
+     {
+      "item": "59",
+      "num": 1,
+      "chance": 17
+     },
+     {
+      "item": "28",
+      "num": 2,
+      "chance": 14
+     }
+    ]
+   }
+  ]
+ },
+ "-325310016": {
+  "category": "story",
+  "no": "003230",
+  "star": 2,
+  "hr": 4,
+  "targets": [
+   {
+    "enemy": "-1363370496"
+   }
+  ],
+  "after": [],
+  "rewards": [
+   {
+    "table": "common",
+    "items": [
+     {
+      "item": "622",
+      "num": 1,
+      "chance": 22
+     },
+     {
+      "item": "67",
+      "num": 2,
+      "chance": 15
+     },
+     {
+      "item": "26",
+      "num": 2,
+      "chance": 15
+     },
+     {
+      "item": "54",
+      "num": 1,
+      "chance": 17
+     },
+     {
+      "item": "59",
+      "num": 1,
+      "chance": 17
+     },
+     {
+      "item": "28",
+      "num": 2,
+      "chance": 14
+     }
+    ]
+   }
+  ]
+ },
+ "268897600": {
+  "category": "story",
+  "no": "003240",
+  "star": 2,
+  "hr": 4,
+  "targets": [
+   {
+    "enemy": "222933952"
+   }
+  ],
+  "after": [],
+  "rewards": [
+   {
+    "table": "common",
+    "items": [
+     {
+      "item": "622",
+      "num": 1,
+      "chance": 22
+     },
+     {
+      "item": "67",
+      "num": 2,
+      "chance": 15
+     },
+     {
+      "item": "26",
+      "num": 2,
+      "chance": 15
+     },
+     {
+      "item": "54",
+      "num": 1,
+      "chance": 17
+     },
+     {
+      "item": "59",
+      "num": 1,
+      "chance": 17
+     },
+     {
+      "item": "28",
+      "num": 2,
+      "chance": 14
+     }
+    ]
+   }
+  ]
+ },
+ "-270805888": {
+  "category": "story",
+  "no": "003250",
+  "star": 2,
+  "hr": 4,
+  "targets": [
+   {
+    "enemy": "777460864"
+   }
+  ],
+  "after": [],
+  "rewards": [
+   {
+    "table": "common",
+    "items": [
+     {
+      "item": "622",
+      "num": 1,
+      "chance": 22
+     },
+     {
+      "item": "67",
+      "num": 2,
+      "chance": 15
+     },
+     {
+      "item": "26",
+      "num": 2,
+      "chance": 15
+     },
+     {
+      "item": "54",
+      "num": 1,
+      "chance": 17
+     },
+     {
+      "item": "59",
+      "num": 1,
+      "chance": 17
+     },
+     {
+      "item": "28",
+      "num": 2,
+      "chance": 14
+     }
+    ]
+   }
+  ]
+ },
+ "335987328": {
+  "category": "story",
+  "no": "003260",
+  "star": 3,
+  "hr": 4,
+  "targets": [
+   {
+    "enemy": "1657778432"
+   }
+  ],
+  "after": [],
+  "rewards": [
+   {
+    "table": "common",
+    "items": [
+     {
+      "item": "156",
+      "num": 1,
+      "chance": 15
+     },
+     {
+      "item": "619",
+      "num": 1,
+      "chance": 15
+     },
+     {
+      "item": "623",
+      "num": 1,
+      "chance": 22
+     },
+     {
+      "item": "54",
+      "num": 1,
+      "chance": 14
+     },
+     {
+      "item": "55",
+      "num": 1,
+      "chance": 8
+     },
+     {
+      "item": "59",
+      "num": 1,
+      "chance": 13
+     },
+     {
+      "item": "28",
+      "num": 2,
+      "chance": 13
+     }
+    ]
+   }
+  ]
+ },
+ "-1197594880": {
+  "category": "story",
+  "no": "004270",
+  "star": 3,
+  "hr": 5,
+  "targets": [
+   {
+    "enemy": "-1916429696"
+   }
+  ],
+  "after": [],
+  "rewards": [
+   {
+    "table": "common",
+    "items": [
+     {
+      "item": "156",
+      "num": 1,
+      "chance": 15
+     },
+     {
+      "item": "619",
+      "num": 1,
+      "chance": 15
+     },
+     {
+      "item": "623",
+      "num": 1,
+      "chance": 22
+     },
+     {
+      "item": "664",
+      "num": 1,
+      "chance": 23
+     },
+     {
+      "item": "607",
+      "num": 1,
+      "chance": 15
+     },
+     {
+      "item": "439",
+      "num": 1,
+      "chance": 10
+     }
+    ]
+   }
+  ]
+ },
+ "-1579644544": {
+  "category": "story",
+  "no": "004290",
+  "star": 3,
+  "hr": 5,
+  "targets": [
+   {
+    "enemy": "1411933184"
+   }
+  ],
+  "after": [],
+  "rewards": [
+   {
+    "table": "common",
+    "items": [
+     {
+      "item": "156",
+      "num": 1,
+      "chance": 15
+     },
+     {
+      "item": "619",
+      "num": 1,
+      "chance": 15
+     },
+     {
+      "item": "623",
+      "num": 1,
+      "chance": 22
+     },
+     {
+      "item": "454",
+      "num": 1,
+      "chance": 23
+     },
+     {
+      "item": "607",
+      "num": 1,
+      "chance": 15
+     },
+     {
+      "item": "439",
+      "num": 1,
+      "chance": 10
+     }
+    ]
+   }
+  ]
+ },
+ "-641604416": {
+  "category": "story",
+  "no": "004310",
+  "star": 3,
+  "hr": 5,
+  "targets": [
+   {
+    "enemy": "-283654400"
+   }
+  ],
+  "after": [],
+  "rewards": [
+   {
+    "table": "common",
+    "items": [
+     {
+      "item": "623",
+      "num": 1,
+      "chance": 22
+     },
+     {
+      "item": "619",
+      "num": 1,
+      "chance": 15
+     },
+     {
+      "item": "156",
+      "num": 1,
+      "chance": 15
+     },
+     {
+      "item": "454",
+      "num": 1,
+      "chance": 15
+     },
+     {
+      "item": "664",
+      "num": 1,
+      "chance": 15
+     },
+     {
+      "item": "607",
+      "num": 1,
+      "chance": 18
+     }
+    ]
+   }
+  ]
+ },
+ "-1780491904": {
+  "category": "story",
+  "no": "004320",
+  "star": 3,
+  "hr": 5,
+  "targets": [
+   {
+    "enemy": "1553456768"
+   }
+  ],
+  "after": [],
+  "rewards": [
+   {
+    "table": "common",
+    "items": [
+     {
+      "item": "156",
+      "num": 1,
+      "chance": 15
+     },
+     {
+      "item": "619",
+      "num": 1,
+      "chance": 15
+     },
+     {
+      "item": "623",
+      "num": 1,
+      "chance": 22
+     },
+     {
+      "item": "54",
+      "num": 1,
+      "chance": 14
+     },
+     {
+      "item": "55",
+      "num": 1,
+      "chance": 8
+     },
+     {
+      "item": "59",
+      "num": 1,
+      "chance": 13
+     },
+     {
+      "item": "28",
+      "num": 2,
+      "chance": 13
+     }
+    ]
+   }
+  ]
+ },
+ "-1051980800": {
+  "category": "story",
+  "no": "005340",
+  "star": 3,
+  "hr": 6,
+  "targets": [
+   {
+    "enemy": "1663995904"
+   }
+  ],
+  "after": [],
+  "rewards": [
+   {
+    "table": "common",
+    "items": [
+     {
+      "item": "156",
+      "num": 1,
+      "chance": 15
+     },
+     {
+      "item": "619",
+      "num": 1,
+      "chance": 15
+     },
+     {
+      "item": "623",
+      "num": 1,
+      "chance": 22
+     },
+     {
+      "item": "454",
+      "num": 1,
+      "chance": 23
+     },
+     {
+      "item": "607",
+      "num": 1,
+      "chance": 15
+     },
+     {
+      "item": "439",
+      "num": 1,
+      "chance": 10
+     }
+    ]
+   }
+  ]
+ },
+ "-753100864": {
+  "category": "story",
+  "no": "005350",
+  "star": 3,
+  "hr": 6,
+  "targets": [
+   {
+    "enemy": "1401863296"
+   }
+  ],
+  "after": [],
+  "rewards": [
+   {
+    "table": "common",
+    "items": [
+     {
+      "item": "156",
+      "num": 1,
+      "chance": 15
+     },
+     {
+      "item": "619",
+      "num": 1,
+      "chance": 15
+     },
+     {
+      "item": "623",
+      "num": 1,
+      "chance": 22
+     },
+     {
+      "item": "54",
+      "num": 1,
+      "chance": 14
+     },
+     {
+      "item": "55",
+      "num": 1,
+      "chance": 8
+     },
+     {
+      "item": "59",
+      "num": 1,
+      "chance": 13
+     },
+     {
+      "item": "28",
+      "num": 2,
+      "chance": 13
+     }
+    ]
+   }
+  ]
+ },
+ "1339655296": {
+  "category": "story",
+  "no": "005360",
+  "star": 3,
+  "hr": 6,
+  "targets": [
+   {
+    "enemy": "-283654400"
+   }
+  ],
+  "after": [
+   "-753100864"
+  ],
+  "rewards": [
+   {
+    "table": "common",
+    "items": [
+     {
+      "item": "623",
+      "num": 1,
+      "chance": 22
+     },
+     {
+      "item": "619",
+      "num": 1,
+      "chance": 15
+     },
+     {
+      "item": "156",
+      "num": 1,
+      "chance": 15
+     },
+     {
+      "item": "454",
+      "num": 1,
+      "chance": 15
+     },
+     {
+      "item": "664",
+      "num": 1,
+      "chance": 15
+     },
+     {
+      "item": "607",
+      "num": 1,
+      "chance": 18
+     }
+    ]
+   }
+  ]
+ },
+ "857671872": {
+  "category": "story",
+  "no": "005390",
+  "star": 3,
+  "hr": 7,
+  "targets": [
+   {
+    "enemy": "-2003468672"
+   }
+  ],
+  "after": [],
+  "rewards": [
+   {
+    "table": "common",
+    "items": [
+     {
+      "item": "623",
+      "num": 1,
+      "chance": 22
+     },
+     {
+      "item": "619",
+      "num": 1,
+      "chance": 15
+     },
+     {
+      "item": "156",
+      "num": 1,
+      "chance": 15
+     },
+     {
+      "item": "454",
+      "num": 1,
+      "chance": 15
+     },
+     {
+      "item": "664",
+      "num": 1,
+      "chance": 15
+     },
+     {
+      "item": "607",
+      "num": 1,
+      "chance": 18
+     }
+    ]
+   }
+  ]
+ },
+ "1702233856": {
+  "category": "story",
+  "no": "006015",
+  "star": 4,
+  "hr": 8,
+  "targets": [
+   {
+    "enemy": "402056736"
+   }
+  ],
+  "after": [],
+  "rewards": [
+   {
+    "table": "common",
+    "items": [
+     {
+      "item": "655",
+      "num": 1,
+      "chance": 20
+     },
+     {
+      "item": "624",
+      "num": 1,
+      "chance": 25
+     },
+     {
+      "item": "619",
+      "num": 1,
+      "chance": 15
+     },
+     {
+      "item": "156",
+      "num": 1,
+      "chance": 15
+     },
+     {
+      "item": "594",
+      "num": 1,
+      "chance": 25
+     }
+    ]
+   }
+  ]
+ },
+ "-715568704": {
+  "category": "story",
+  "no": "006025",
+  "star": 4,
+  "hr": 15,
+  "targets": [
+   {
+    "enemy": "-1363370496:frenzied"
+   }
+  ],
+  "after": [],
+  "rewards": [
+   {
+    "table": "common",
+    "items": [
+     {
+      "item": "490",
+      "num": 1,
+      "chance": 20
+     },
+     {
+      "item": "624",
+      "num": 1,
+      "chance": 25
+     },
+     {
+      "item": "619",
+      "num": 1,
+      "chance": 15
+     },
+     {
+      "item": "156",
+      "num": 1,
+      "chance": 15
+     },
+     {
+      "item": "606",
+      "num": 1,
+      "chance": 25
+     }
+    ]
+   }
+  ]
+ },
+ "-2047311488": {
+  "category": "story",
+  "no": "007035",
+  "star": 5,
+  "hr": 20,
+  "targets": [
+   {
+    "enemy": "107194928"
+   },
+   {
+    "enemy": "-1528962176:tempered"
+   }
+  ],
+  "after": [],
+  "rewards": [
+   {
+    "table": "common",
+    "items": [
+     {
+      "item": "659",
+      "num": 1,
+      "chance": 10
+     },
+     {
+      "item": "665",
+      "num": 1,
+      "chance": 10
+     },
+     {
+      "item": "608",
+      "num": 1,
+      "chance": 10
+     },
+     {
+      "item": "624",
+      "num": 2,
+      "chance": 20
+     },
+     {
+      "item": "620",
+      "num": 1,
+      "chance": 15
+     },
+     {
+      "item": "157",
+      "num": 1,
+      "chance": 15
+     },
+     {
+      "item": "598",
+      "num": 1,
+      "chance": 20
+     }
+    ]
+   }
+  ]
+ },
+ "226780816": {
+  "category": "story",
+  "no": "008055",
+  "star": 6,
+  "hr": 30,
+  "targets": [
+   {
+    "enemy": "1553456768"
+   }
+  ],
+  "after": [],
+  "rewards": [
+   {
+    "table": "common",
+    "items": [
+     {
+      "item": "656",
+      "num": 2,
+      "chance": 24
+     },
+     {
+      "item": "625",
+      "num": 1,
+      "chance": 30
+     },
+     {
+      "item": "621",
+      "num": 2,
+      "chance": 13
+     },
+     {
+      "item": "158",
+      "num": 2,
+      "chance": 13
+     },
+     {
+      "item": "600",
+      "num": 2,
+      "chance": 20
+     }
+    ]
+   }
+  ]
+ },
+ "1836281600": {
+  "category": "story",
+  "no": "009075",
+  "star": 6,
+  "hr": 30,
+  "targets": [
+   {
+    "enemy": "-1547364608"
+   }
+  ],
+  "after": [
+   "2009542528"
+  ],
+  "rewards": [
+   {
+    "table": "common",
+    "items": [
+     {
+      "item": "656",
+      "num": 1,
+      "chance": 31
+     },
+     {
+      "item": "625",
+      "num": 1,
+      "chance": 25
+     },
+     {
+      "item": "621",
+      "num": 1,
+      "chance": 15
+     },
+     {
+      "item": "158",
+      "num": 1,
+      "chance": 15
+     },
+     {
+      "item": "579",
+      "num": 1,
+      "chance": 7
+     },
+     {
+      "item": "62",
+      "num": 1,
+      "chance": 7
+     }
+    ]
+   }
+  ]
+ },
+ "1281233536": {
+  "category": "story",
+  "no": "009085",
+  "star": 6,
+  "hr": 30,
+  "targets": [
+   {
+    "enemy": "1467998976"
+   }
+  ],
+  "after": [
+   "2009542528"
+  ],
+  "rewards": [
+   {
+    "table": "common",
+    "items": [
+     {
+      "item": "656",
+      "num": 1,
+      "chance": 30
+     },
+     {
+      "item": "625",
+      "num": 1,
+      "chance": 20
+     },
+     {
+      "item": "621",
+      "num": 1,
+      "chance": 15
+     },
+     {
+      "item": "158",
+      "num": 1,
+      "chance": 15
+     },
+     {
+      "item": "596",
+      "num": 2,
+      "chance": 20
+     }
+    ]
+   }
+  ]
+ },
+ "403130976": {
+  "category": "story",
+  "no": "009095",
+  "star": 6,
+  "hr": 30,
+  "targets": [
+   {
+    "enemy": "1657778432"
+   }
+  ],
+  "after": [
+   "2009542528"
+  ],
+  "rewards": [
+   {
+    "table": "common",
+    "items": [
+     {
+      "item": "490",
+      "num": 3,
+      "chance": 31
+     },
+     {
+      "item": "625",
+      "num": 1,
+      "chance": 25
+     },
+     {
+      "item": "621",
+      "num": 1,
+      "chance": 15
+     },
+     {
+      "item": "158",
+      "num": 1,
+      "chance": 15
+     },
+     {
+      "item": "579",
+      "num": 1,
+      "chance": 7
+     },
+     {
+      "item": "62",
+      "num": 1,
+      "chance": 7
+     }
+    ]
+   }
+  ]
+ },
+ "-534105984": {
+  "category": "story",
+  "no": "010115",
+  "star": 6,
+  "hr": 30,
+  "targets": [
+   {
+    "enemy": "-758250816"
+   },
+   {
+    "enemy": "2129596800:frenzied"
+   }
+  ],
+  "after": [],
+  "rewards": [
+   {
+    "table": "common",
+    "items": [
+     {
+      "item": "570",
+      "num": 2,
+      "chance": 3
+     },
+     {
+      "item": "625",
+      "num": 1,
+      "chance": 25
+     },
+     {
+      "item": "621",
+      "num": 1,
+      "chance": 18
+     },
+     {
+      "item": "158",
+      "num": 1,
+      "chance": 18
+     },
+     {
+      "item": "570",
+      "num": 1,
+      "chance": 12
+     },
+     {
+      "item": "656",
+      "num": 1,
+      "chance": 12
+     },
+     {
+      "item": "658",
+      "num": 1,
+      "chance": 12
+     }
+    ]
+   }
+  ]
+ },
+ "1396136064": {
+  "category": "story",
+  "no": "011125",
+  "star": 7,
+  "hr": 40,
+  "targets": [
+   {
+    "enemy": "746996864"
+   }
+  ],
+  "after": [],
+  "rewards": [
+   {
+    "table": "common",
+    "items": [
+     {
+      "item": "656",
+      "num": 1,
+      "chance": 31
+     },
+     {
+      "item": "625",
+      "num": 1,
+      "chance": 25
+     },
+     {
+      "item": "621",
+      "num": 1,
+      "chance": 15
+     },
+     {
+      "item": "158",
+      "num": 1,
+      "chance": 15
+     },
+     {
+      "item": "579",
+      "num": 1,
+      "chance": 7
+     },
+     {
+      "item": "62",
+      "num": 1,
+      "chance": 7
+     }
+    ]
+   }
+  ]
+ },
+ "1562235264": {
+  "category": "free",
+  "no": "101000",
+  "star": 1,
+  "hr": 1,
+  "targets": [
+   {
+    "enemy": "33"
+   }
+  ],
+  "after": [
+   "-1560088960"
+  ],
+  "rewards": [
+   {
+    "table": "common",
+    "items": [
+     {
+      "item": "26",
+      "num": 2,
+      "chance": 22
+     },
+     {
+      "item": "67",
+      "num": 2,
+      "chance": 22
+     },
+     {
+      "item": "57",
+      "num": 1,
+      "chance": 22
+     },
+     {
+      "item": "58",
+      "num": 1,
+      "chance": 22
+     },
+     {
+      "item": "13",
+      "num": 1,
+      "chance": 12
+     }
+    ]
+   }
+  ]
+ },
+ "879832384": {
+  "category": "free",
+  "no": "101001",
+  "star": 1,
+  "hr": 1,
+  "targets": [
+   {
+    "enemy": "71428824"
+   }
+  ],
+  "after": [
+   "-450694816"
+  ],
+  "after_enemy": "71428824",
+  "rewards": [
+   {
+    "table": "common",
+    "items": [
+     {
+      "item": "26",
+      "num": 2,
+      "chance": 22
+     },
+     {
+      "item": "67",
+      "num": 2,
+      "chance": 22
+     },
+     {
+      "item": "57",
+      "num": 1,
+      "chance": 22
+     },
+     {
+      "item": "58",
+      "num": 1,
+      "chance": 22
+     },
+     {
+      "item": "13",
+      "num": 1,
+      "chance": 12
+     }
+    ]
+   }
+  ]
+ },
+ "1553912192": {
+  "category": "free",
+  "no": "101002",
+  "star": 1,
+  "hr": 2,
+  "targets": [
+   {
+    "enemy": "-34937520"
+   }
+  ],
+  "after": [
+   "1905630464"
+  ],
+  "rewards": [
+   {
+    "table": "common",
+    "items": [
+     {
+      "item": "28",
+      "num": 1,
+      "chance": 22
+     },
+     {
+      "item": "67",
+      "num": 2,
+      "chance": 15
+     },
+     {
+      "item": "26",
+      "num": 2,
+      "chance": 15
+     },
+     {
+      "item": "53",
+      "num": 1,
+      "chance": 17
+     },
+     {
+      "item": "58",
+      "num": 1,
+      "chance": 17
+     },
+     {
+      "item": "13",
+      "num": 1,
+      "chance": 14
+     }
+    ]
+   }
+  ]
+ },
+ "-709058048": {
+  "category": "free",
+  "no": "101003",
+  "star": 1,
+  "hr": 1,
+  "targets": [
+   {
+    "enemy": "34"
+   }
+  ],
+  "after": [
+   "-450694816"
+  ],
+  "after_enemy": "34",
+  "rewards": [
+   {
+    "table": "common",
+    "items": [
+     {
+      "item": "28",
+      "num": 1,
+      "chance": 22
+     },
+     {
+      "item": "67",
+      "num": 2,
+      "chance": 15
+     },
+     {
+      "item": "26",
+      "num": 2,
+      "chance": 15
+     },
+     {
+      "item": "53",
+      "num": 1,
+      "chance": 17
+     },
+     {
+      "item": "58",
+      "num": 1,
+      "chance": 17
+     },
+     {
+      "item": "13",
+      "num": 1,
+      "chance": 14
+     }
+    ]
+   }
+  ]
+ },
+ "160832544": {
+  "category": "free",
+  "no": "101004",
+  "star": 1,
+  "hr": 2,
+  "targets": [
+   {
+    "enemy": "-1528962176"
+   }
+  ],
+  "after": [
+   "551616896"
+  ],
+  "rewards": [
+   {
+    "table": "common",
+    "items": [
+     {
+      "item": "28",
+      "num": 1,
+      "chance": 22
+     },
+     {
+      "item": "67",
+      "num": 2,
+      "chance": 15
+     },
+     {
+      "item": "26",
+      "num": 2,
+      "chance": 15
+     },
+     {
+      "item": "53",
+      "num": 1,
+      "chance": 17
+     },
+     {
+      "item": "58",
+      "num": 1,
+      "chance": 17
+     },
+     {
+      "item": "13",
+      "num": 1,
+      "chance": 14
+     }
+    ]
+   }
+  ]
+ },
+ "-1901117312": {
+  "category": "free",
+  "no": "101005",
+  "star": 1,
+  "hr": 2,
+  "targets": [
+   {
+    "enemy": "-1440201088"
+   }
+  ],
+  "after": [
+   "1093289600"
+  ],
+  "rewards": [
+   {
+    "table": "common",
+    "items": [
+     {
+      "item": "28",
+      "num": 1,
+      "chance": 22
+     },
+     {
+      "item": "67",
+      "num": 2,
+      "chance": 15
+     },
+     {
+      "item": "26",
+      "num": 2,
+      "chance": 15
+     },
+     {
+      "item": "53",
+      "num": 1,
+      "chance": 17
+     },
+     {
+      "item": "58",
+      "num": 1,
+      "chance": 17
+     },
+     {
+      "item": "13",
+      "num": 1,
+      "chance": 14
+     }
+    ]
+   }
+  ]
+ },
+ "-1227355008": {
+  "category": "free",
+  "no": "101006",
+  "star": 1,
+  "hr": 2,
+  "targets": [
+   {
+    "enemy": "-37537660"
+   }
+  ],
+  "after": [
+   "-535869024"
+  ],
+  "after_enemy": "-37537660",
+  "rewards": [
+   {
+    "table": "common",
+    "items": [
+     {
+      "item": "28",
+      "num": 1,
+      "chance": 22
+     },
+     {
+      "item": "67",
+      "num": 2,
+      "chance": 15
+     },
+     {
+      "item": "26",
+      "num": 2,
+      "chance": 15
+     },
+     {
+      "item": "53",
+      "num": 1,
+      "chance": 17
+     },
+     {
+      "item": "58",
+      "num": 1,
+      "chance": 17
+     },
+     {
+      "item": "13",
+      "num": 1,
+      "chance": 14
+     }
+    ]
+   }
+  ]
+ },
+ "-1769025280": {
+  "category": "free",
+  "no": "101007",
+  "star": 1,
+  "hr": 2,
+  "targets": [
+   {
+    "enemy": "580794112"
+   }
+  ],
+  "after": [
+   "-535869024"
+  ],
+  "after_enemy": "580794112",
+  "rewards": [
+   {
+    "table": "common",
+    "items": [
+     {
+      "item": "28",
+      "num": 1,
+      "chance": 22
+     },
+     {
+      "item": "67",
+      "num": 2,
+      "chance": 15
+     },
+     {
+      "item": "26",
+      "num": 2,
+      "chance": 15
+     },
+     {
+      "item": "53",
+      "num": 1,
+      "chance": 17
+     },
+     {
+      "item": "58",
+      "num": 1,
+      "chance": 17
+     },
+     {
+      "item": "13",
+      "num": 1,
+      "chance": 14
+     }
+    ]
+   }
+  ]
+ },
+ "2131637248": {
+  "category": "free",
+  "no": "101008",
+  "star": 1,
+  "hr": 2,
+  "targets": [
+   {
+    "enemy": "16"
+   }
+  ],
+  "after": [
+   "-839564480"
+  ],
+  "rewards": [
+   {
+    "table": "common",
+    "items": [
+     {
+      "item": "28",
+      "num": 1,
+      "chance": 22
+     },
+     {
+      "item": "67",
+      "num": 2,
+      "chance": 15
+     },
+     {
+      "item": "26",
+      "num": 2,
+      "chance": 15
+     },
+     {
+      "item": "53",
+      "num": 1,
+      "chance": 17
+     },
+     {
+      "item": "58",
+      "num": 1,
+      "chance": 17
+     },
+     {
+      "item": "13",
+      "num": 1,
+      "chance": 14
+     }
+    ]
+   }
+  ]
+ },
+ "158732608": {
+  "category": "free",
+  "no": "101009",
+  "star": 1,
+  "hr": 2,
+  "targets": [
+   {
+    "enemy": "15"
+   }
+  ],
+  "after": [
+   "-522450368"
+  ],
+  "rewards": [
+   {
+    "table": "common",
+    "items": [
+     {
+      "item": "28",
+      "num": 1,
+      "chance": 22
+     },
+     {
+      "item": "67",
+      "num": 2,
+      "chance": 15
+     },
+     {
+      "item": "26",
+      "num": 2,
+      "chance": 15
+     },
+     {
+      "item": "53",
+      "num": 1,
+      "chance": 17
+     },
+     {
+      "item": "58",
+      "num": 1,
+      "chance": 17
+     },
+     {
+      "item": "13",
+      "num": 1,
+      "chance": 14
+     }
+    ]
+   }
+  ]
+ },
+ "275854528": {
+  "category": "free",
+  "no": "102000",
+  "star": 2,
+  "hr": 3,
+  "targets": [
+   {
+    "enemy": "1467998976"
+   }
+  ],
+  "after": [
+   "-1747176448"
+  ],
+  "rewards": [
+   {
+    "table": "common",
+    "items": [
+     {
+      "item": "622",
+      "num": 1,
+      "chance": 22
+     },
+     {
+      "item": "67",
+      "num": 2,
+      "chance": 15
+     },
+     {
+      "item": "26",
+      "num": 2,
+      "chance": 15
+     },
+     {
+      "item": "54",
+      "num": 1,
+      "chance": 17
+     },
+     {
+      "item": "59",
+      "num": 1,
+      "chance": 17
+     },
+     {
+      "item": "28",
+      "num": 2,
+      "chance": 14
+     }
+    ]
+   }
+  ]
+ },
+ "581006272": {
+  "category": "free",
+  "no": "102001",
+  "star": 2,
+  "hr": 3,
+  "targets": [
+   {
+    "enemy": "567628288"
+   }
+  ],
+  "after": [
+   "1854088320"
+  ],
+  "rewards": [
+   {
+    "table": "common",
+    "items": [
+     {
+      "item": "622",
+      "num": 1,
+      "chance": 22
+     },
+     {
+      "item": "67",
+      "num": 2,
+      "chance": 15
+     },
+     {
+      "item": "26",
+      "num": 2,
+      "chance": 15
+     },
+     {
+      "item": "54",
+      "num": 1,
+      "chance": 17
+     },
+     {
+      "item": "59",
+      "num": 1,
+      "chance": 17
+     },
+     {
+      "item": "28",
+      "num": 2,
+      "chance": 14
+     }
+    ]
+   }
+  ]
+ },
+ "76238256": {
+  "category": "free",
+  "no": "102002",
+  "star": 2,
+  "hr": 3,
+  "targets": [
+   {
+    "enemy": "1097544832"
+   }
+  ],
+  "after": [
+   "-2030211840"
+  ],
+  "after_enemy": "1097544832",
+  "rewards": [
+   {
+    "table": "common",
+    "items": [
+     {
+      "item": "622",
+      "num": 1,
+      "chance": 22
+     },
+     {
+      "item": "67",
+      "num": 2,
+      "chance": 15
+     },
+     {
+      "item": "26",
+      "num": 2,
+      "chance": 15
+     },
+     {
+      "item": "54",
+      "num": 1,
+      "chance": 17
+     },
+     {
+      "item": "59",
+      "num": 1,
+      "chance": 17
+     },
+     {
+      "item": "28",
+      "num": 2,
+      "chance": 14
+     }
+    ]
+   }
+  ]
+ },
+ "-339019968": {
+  "category": "free",
+  "no": "102003",
+  "star": 2,
+  "hr": 3,
+  "targets": [
+   {
+    "enemy": "-1547364608"
+   }
+  ],
+  "after": [
+   "-2085359872"
+  ],
+  "rewards": [
+   {
+    "table": "common",
+    "items": [
+     {
+      "item": "622",
+      "num": 1,
+      "chance": 22
+     },
+     {
+      "item": "67",
+      "num": 2,
+      "chance": 15
+     },
+     {
+      "item": "26",
+      "num": 2,
+      "chance": 15
+     },
+     {
+      "item": "54",
+      "num": 1,
+      "chance": 17
+     },
+     {
+      "item": "59",
+      "num": 1,
+      "chance": 17
+     },
+     {
+      "item": "28",
+      "num": 2,
+      "chance": 14
+     }
+    ]
+   }
+  ]
+ },
+ "1971345152": {
+  "category": "free",
+  "no": "102004",
+  "star": 2,
+  "hr": 4,
+  "targets": [
+   {
+    "enemy": "-1363370496"
+   }
+  ],
+  "after": [
+   "-325310016"
+  ],
+  "rewards": [
+   {
+    "table": "common",
+    "items": [
+     {
+      "item": "622",
+      "num": 1,
+      "chance": 22
+     },
+     {
+      "item": "67",
+      "num": 2,
+      "chance": 15
+     },
+     {
+      "item": "26",
+      "num": 2,
+      "chance": 15
+     },
+     {
+      "item": "54",
+      "num": 1,
+      "chance": 17
+     },
+     {
+      "item": "59",
+      "num": 1,
+      "chance": 17
+     },
+     {
+      "item": "28",
+      "num": 2,
+      "chance": 14
+     }
+    ]
+   }
+  ]
+ },
+ "1717405568": {
+  "category": "free",
+  "no": "102005",
+  "star": 2,
+  "hr": 4,
+  "targets": [
+   {
+    "enemy": "222933952"
+   }
+  ],
+  "after": [
+   "268897600"
+  ],
+  "rewards": [
+   {
+    "table": "common",
+    "items": [
+     {
+      "item": "622",
+      "num": 1,
+      "chance": 22
+     },
+     {
+      "item": "67",
+      "num": 2,
+      "chance": 15
+     },
+     {
+      "item": "26",
+      "num": 2,
+      "chance": 15
+     },
+     {
+      "item": "54",
+      "num": 1,
+      "chance": 17
+     },
+     {
+      "item": "59",
+      "num": 1,
+      "chance": 17
+     },
+     {
+      "item": "28",
+      "num": 2,
+      "chance": 14
+     }
+    ]
+   }
+  ]
+ },
+ "-785248576": {
+  "category": "free",
+  "no": "102006",
+  "star": 2,
+  "hr": 4,
+  "targets": [
+   {
+    "enemy": "827389184"
+   }
+  ],
+  "after": [
+   "1698320896"
+  ],
+  "after_enemy": "827389184",
+  "rewards": [
+   {
+    "table": "common",
+    "items": [
+     {
+      "item": "622",
+      "num": 1,
+      "chance": 22
+     },
+     {
+      "item": "67",
+      "num": 2,
+      "chance": 15
+     },
+     {
+      "item": "26",
+      "num": 2,
+      "chance": 15
+     },
+     {
+      "item": "54",
+      "num": 1,
+      "chance": 17
+     },
+     {
+      "item": "59",
+      "num": 1,
+      "chance": 17
+     },
+     {
+      "item": "28",
+      "num": 2,
+      "chance": 14
+     }
+    ]
+   }
+  ]
+ },
+ "-1022850752": {
+  "category": "free",
+  "no": "102007",
+  "star": 2,
+  "hr": 4,
+  "targets": [
+   {
+    "enemy": "777460864"
+   }
+  ],
+  "after": [
+   "-270805888"
+  ],
+  "rewards": [
+   {
+    "table": "common",
+    "items": [
+     {
+      "item": "622",
+      "num": 1,
+      "chance": 22
+     },
+     {
+      "item": "67",
+      "num": 2,
+      "chance": 15
+     },
+     {
+      "item": "26",
+      "num": 2,
+      "chance": 15
+     },
+     {
+      "item": "54",
+      "num": 1,
+      "chance": 17
+     },
+     {
+      "item": "59",
+      "num": 1,
+      "chance": 17
+     },
+     {
+      "item": "28",
+      "num": 2,
+      "chance": 14
+     }
+    ]
+   }
+  ]
+ },
+ "-724585792": {
+  "category": "free",
+  "no": "103000",
+  "star": 3,
+  "hr": 4,
+  "targets": [
+   {
+    "enemy": "1657778432"
+   }
+  ],
+  "after": [
+   "335987328"
+  ],
+  "rewards": [
+   {
+    "table": "common",
+    "items": [
+     {
+      "item": "156",
+      "num": 1,
+      "chance": 15
+     },
+     {
+      "item": "619",
+      "num": 1,
+      "chance": 15
+     },
+     {
+      "item": "623",
+      "num": 1,
+      "chance": 22
+     },
+     {
+      "item": "54",
+      "num": 1,
+      "chance": 14
+     },
+     {
+      "item": "55",
+      "num": 1,
+      "chance": 8
+     },
+     {
+      "item": "59",
+      "num": 1,
+      "chance": 13
+     },
+     {
+      "item": "28",
+      "num": 2,
+      "chance": 13
+     }
+    ]
+   }
+  ]
+ },
+ "-1743284736": {
+  "category": "free",
+  "no": "103001",
+  "star": 3,
+  "hr": 5,
+  "targets": [
+   {
+    "enemy": "-1916429696"
+   }
+  ],
+  "after": [
+   "-641604416"
+  ],
+  "rewards": [
+   {
+    "table": "common",
+    "items": [
+     {
+      "item": "156",
+      "num": 1,
+      "chance": 15
+     },
+     {
+      "item": "619",
+      "num": 1,
+      "chance": 15
+     },
+     {
+      "item": "623",
+      "num": 1,
+      "chance": 22
+     },
+     {
+      "item": "664",
+      "num": 1,
+      "chance": 23
+     },
+     {
+      "item": "607",
+      "num": 1,
+      "chance": 15
+     },
+     {
+      "item": "439",
+      "num": 1,
+      "chance": 10
+     }
+    ]
+   }
+  ]
+ },
+ "-334076928": {
+  "category": "free",
+  "no": "103002",
+  "star": 3,
+  "hr": 5,
+  "targets": [
+   {
+    "enemy": "1411933184"
+   }
+  ],
+  "after": [
+   "-641604416"
+  ],
+  "rewards": [
+   {
+    "table": "common",
+    "items": [
+     {
+      "item": "156",
+      "num": 1,
+      "chance": 15
+     },
+     {
+      "item": "619",
+      "num": 1,
+      "chance": 15
+     },
+     {
+      "item": "623",
+      "num": 1,
+      "chance": 22
+     },
+     {
+      "item": "454",
+      "num": 1,
+      "chance": 23
+     },
+     {
+      "item": "607",
+      "num": 1,
+      "chance": 15
+     },
+     {
+      "item": "439",
+      "num": 1,
+      "chance": 10
+     }
+    ]
+   }
+  ]
+ },
+ "1931427584": {
+  "category": "free",
+  "no": "103003",
+  "star": 3,
+  "hr": 5,
+  "targets": [
+   {
+    "enemy": "-643207680"
+   }
+  ],
+  "after": [
+   "-641604416"
+  ],
+  "after_enemy": "-643207680",
+  "rewards": [
+   {
+    "table": "common",
+    "items": [
+     {
+      "item": "156",
+      "num": 1,
+      "chance": 15
+     },
+     {
+      "item": "619",
+      "num": 1,
+      "chance": 15
+     },
+     {
+      "item": "623",
+      "num": 1,
+      "chance": 22
+     },
+     {
+      "item": "54",
+      "num": 1,
+      "chance": 14
+     },
+     {
+      "item": "55",
+      "num": 1,
+      "chance": 8
+     },
+     {
+      "item": "59",
+      "num": 1,
+      "chance": 13
+     },
+     {
+      "item": "28",
+      "num": 2,
+      "chance": 13
+     }
+    ]
+   }
+  ]
+ },
+ "-1274135168": {
+  "category": "free",
+  "no": "103004",
+  "star": 3,
+  "hr": 6,
+  "targets": [
+   {
+    "enemy": "1663995904"
+   }
+  ],
+  "after": [
+   "-1051980800"
+  ],
+  "rewards": [
+   {
+    "table": "common",
+    "items": [
+     {
+      "item": "156",
+      "num": 1,
+      "chance": 15
+     },
+     {
+      "item": "619",
+      "num": 1,
+      "chance": 15
+     },
+     {
+      "item": "623",
+      "num": 1,
+      "chance": 22
+     },
+     {
+      "item": "454",
+      "num": 1,
+      "chance": 23
+     },
+     {
+      "item": "607",
+      "num": 1,
+      "chance": 15
+     },
+     {
+      "item": "439",
+      "num": 1,
+      "chance": 10
+     }
+    ]
+   }
+  ]
+ },
+ "-1523812608": {
+  "category": "free",
+  "no": "103005",
+  "star": 3,
+  "hr": 6,
+  "targets": [
+   {
+    "enemy": "1401863296"
+   }
+  ],
+  "after": [
+   "-753100864"
+  ],
+  "rewards": [
+   {
+    "table": "common",
+    "items": [
+     {
+      "item": "156",
+      "num": 1,
+      "chance": 15
+     },
+     {
+      "item": "619",
+      "num": 1,
+      "chance": 15
+     },
+     {
+      "item": "623",
+      "num": 1,
+      "chance": 22
+     },
+     {
+      "item": "54",
+      "num": 1,
+      "chance": 14
+     },
+     {
+      "item": "55",
+      "num": 1,
+      "chance": 8
+     },
+     {
+      "item": "59",
+      "num": 1,
+      "chance": 13
+     },
+     {
+      "item": "28",
+      "num": 2,
+      "chance": 13
+     }
+    ]
+   }
+  ]
+ },
+ "436521024": {
+  "category": "free",
+  "no": "104000",
+  "star": 4,
+  "hr": 9,
+  "targets": [
+   {
+    "enemy": "33"
+   }
+  ],
+  "after": [
+   "1386085888"
+  ],
+  "after_enemy": "33",
+  "rewards": [
+   {
+    "table": "common",
+    "items": [
+     {
+      "item": "657",
+      "num": 1,
+      "chance": 30
+     },
+     {
+      "item": "624",
+      "num": 1,
+      "chance": 20
+     },
+     {
+      "item": "619",
+      "num": 1,
+      "chance": 15
+     },
+     {
+      "item": "156",
+      "num": 1,
+      "chance": 15
+     },
+     {
+      "item": "55",
+      "num": 1,
+      "chance": 10
+     },
+     {
+      "item": "59",
+      "num": 1,
+      "chance": 10
+     }
+    ]
+   }
+  ]
+ },
+ "1886268160": {
+  "category": "free",
+  "no": "104001",
+  "star": 4,
+  "hr": 9,
+  "targets": [
+   {
+    "enemy": "-34937520"
+   }
+  ],
+  "after": [
+   "1386085888"
+  ],
+  "after_enemy": "-34937520",
+  "rewards": [
+   {
+    "table": "common",
+    "items": [
+     {
+      "item": "655",
+      "num": 1,
+      "chance": 30
+     },
+     {
+      "item": "624",
+      "num": 1,
+      "chance": 20
+     },
+     {
+      "item": "619",
+      "num": 1,
+      "chance": 15
+     },
+     {
+      "item": "156",
+      "num": 1,
+      "chance": 15
+     },
+     {
+      "item": "55",
+      "num": 1,
+      "chance": 10
+     },
+     {
+      "item": "59",
+      "num": 1,
+      "chance": 10
+     }
+    ]
+   }
+  ]
+ },
+ "2064802048": {
+  "category": "free",
+  "no": "104002",
+  "star": 4,
+  "hr": 9,
+  "targets": [
+   {
+    "enemy": "-1528962176"
+   }
+  ],
+  "after": [
+   "1386085888"
+  ],
+  "after_enemy": "-1528962176",
+  "rewards": [
+   {
+    "table": "common",
+    "items": [
+     {
+      "item": "490",
+      "num": 1,
+      "chance": 30
+     },
+     {
+      "item": "624",
+      "num": 1,
+      "chance": 20
+     },
+     {
+      "item": "619",
+      "num": 1,
+      "chance": 15
+     },
+     {
+      "item": "156",
+      "num": 1,
+      "chance": 15
+     },
+     {
+      "item": "55",
+      "num": 1,
+      "chance": 10
+     },
+     {
+      "item": "59",
+      "num": 1,
+      "chance": 10
+     }
+    ]
+   }
+  ]
+ },
+ "-2024247424": {
+  "category": "free",
+  "no": "104003",
+  "star": 4,
+  "hr": 9,
+  "targets": [
+   {
+    "enemy": "-1440201088"
+   }
+  ],
+  "after": [
+   "1386085888"
+  ],
+  "after_enemy": "-1440201088",
+  "rewards": [
+   {
+    "table": "common",
+    "items": [
+     {
+      "item": "657",
+      "num": 1,
+      "chance": 30
+     },
+     {
+      "item": "624",
+      "num": 1,
+      "chance": 20
+     },
+     {
+      "item": "619",
+      "num": 1,
+      "chance": 15
+     },
+     {
+      "item": "156",
+      "num": 1,
+      "chance": 15
+     },
+     {
+      "item": "55",
+      "num": 1,
+      "chance": 10
+     },
+     {
+      "item": "59",
+      "num": 1,
+      "chance": 10
+     }
+    ]
+   }
+  ]
+ },
+ "-1530933888": {
+  "category": "free",
+  "no": "104004",
+  "star": 4,
+  "hr": 9,
+  "targets": [
+   {
+    "enemy": "16"
+   }
+  ],
+  "after": [
+   "1386085888"
+  ],
+  "after_enemy": "16",
+  "rewards": [
+   {
+    "table": "common",
+    "items": [
+     {
+      "item": "655",
+      "num": 1,
+      "chance": 20
+     },
+     {
+      "item": "624",
+      "num": 1,
+      "chance": 25
+     },
+     {
+      "item": "619",
+      "num": 1,
+      "chance": 15
+     },
+     {
+      "item": "156",
+      "num": 1,
+      "chance": 15
+     },
+     {
+      "item": "596",
+      "num": 1,
+      "chance": 25
+     }
+    ]
+   }
+  ]
+ },
+ "832386624": {
+  "category": "free",
+  "no": "104005",
+  "star": 4,
+  "hr": 9,
+  "targets": [
+   {
+    "enemy": "567628288"
+   }
+  ],
+  "after": [
+   "1386085888"
+  ],
+  "after_enemy": "567628288",
+  "rewards": [
+   {
+    "table": "common",
+    "items": [
+     {
+      "item": "655",
+      "num": 1,
+      "chance": 20
+     },
+     {
+      "item": "624",
+      "num": 1,
+      "chance": 25
+     },
+     {
+      "item": "619",
+      "num": 1,
+      "chance": 15
+     },
+     {
+      "item": "156",
+      "num": 1,
+      "chance": 15
+     },
+     {
+      "item": "602",
+      "num": 1,
+      "chance": 25
+     }
+    ]
+   }
+  ]
+ },
+ "-1172227456": {
+  "category": "free",
+  "no": "104006",
+  "star": 4,
+  "hr": 9,
+  "targets": [
+   {
+    "enemy": "-1363370496"
+   }
+  ],
+  "after": [
+   "1386085888"
+  ],
+  "after_enemy": "-1363370496",
+  "rewards": [
+   {
+    "table": "common",
+    "items": [
+     {
+      "item": "490",
+      "num": 1,
+      "chance": 20
+     },
+     {
+      "item": "624",
+      "num": 1,
+      "chance": 25
+     },
+     {
+      "item": "619",
+      "num": 1,
+      "chance": 15
+     },
+     {
+      "item": "156",
+      "num": 1,
+      "chance": 15
+     },
+     {
+      "item": "606",
+      "num": 1,
+      "chance": 25
+     }
+    ]
+   }
+  ]
+ },
+ "1187187072": {
+  "category": "free",
+  "no": "104007",
+  "star": 4,
+  "hr": 9,
+  "targets": [
+   {
+    "enemy": "222933952"
+   }
+  ],
+  "after": [
+   "1386085888"
+  ],
+  "after_enemy": "222933952",
+  "rewards": [
+   {
+    "table": "common",
+    "items": [
+     {
+      "item": "655",
+      "num": 1,
+      "chance": 20
+     },
+     {
+      "item": "624",
+      "num": 1,
+      "chance": 25
+     },
+     {
+      "item": "619",
+      "num": 1,
+      "chance": 15
+     },
+     {
+      "item": "156",
+      "num": 1,
+      "chance": 15
+     },
+     {
+      "item": "600",
+      "num": 1,
+      "chance": 25
+     }
+    ]
+   }
+  ]
+ },
+ "-98190384": {
+  "category": "free",
+  "no": "104009",
+  "star": 4,
+  "hr": 9,
+  "targets": [
+   {
+    "enemy": "26"
+   }
+  ],
+  "after": [
+   "1386085888"
+  ],
+  "after_enemy": "26",
+  "rewards": [
+   {
+    "table": "common",
+    "items": [
+     {
+      "item": "655",
+      "num": 1,
+      "chance": 20
+     },
+     {
+      "item": "624",
+      "num": 1,
+      "chance": 25
+     },
+     {
+      "item": "619",
+      "num": 1,
+      "chance": 15
+     },
+     {
+      "item": "156",
+      "num": 1,
+      "chance": 15
+     },
+     {
+      "item": "594",
+      "num": 1,
+      "chance": 25
+     }
+    ]
+   }
+  ]
+ },
+ "-620493696": {
+  "category": "free",
+  "no": "104010",
+  "star": 4,
+  "hr": 9,
+  "targets": [
+   {
+    "enemy": "1049705664"
+   }
+  ],
+  "after": [
+   "1386085888"
+  ],
+  "after_enemy": "1049705664",
+  "rewards": [
+   {
+    "table": "common",
+    "items": [
+     {
+      "item": "535",
+      "num": 1,
+      "chance": 20
+     },
+     {
+      "item": "624",
+      "num": 1,
+      "chance": 20
+     },
+     {
+      "item": "619",
+      "num": 1,
+      "chance": 15
+     },
+     {
+      "item": "156",
+      "num": 1,
+      "chance": 15
+     },
+     {
+      "item": "602",
+      "num": 1,
+      "chance": 15
+     },
+     {
+      "item": "655",
+      "num": 1,
+      "chance": 15
+     }
+    ]
+   }
+  ]
+ },
+ "-518608096": {
+  "category": "free",
+  "no": "104011",
+  "star": 4,
+  "hr": 9,
+  "targets": [
+   {
+    "enemy": "71428824"
+   }
+  ],
+  "after": [
+   "1386085888"
+  ],
+  "after_enemy": "71428824",
+  "rewards": [
+   {
+    "table": "common",
+    "items": [
+     {
+      "item": "623",
+      "num": 1,
+      "chance": 40
+     },
+     {
+      "item": "619",
+      "num": 1,
+      "chance": 10
+     },
+     {
+      "item": "156",
+      "num": 1,
+      "chance": 10
+     },
+     {
+      "item": "55",
+      "num": 1,
+      "chance": 20
+     },
+     {
+      "item": "59",
+      "num": 1,
+      "chance": 20
+     }
+    ]
+   }
+  ]
+ },
+ "1436491008": {
+  "category": "free",
+  "no": "104012",
+  "star": 4,
+  "hr": 9,
+  "targets": [
+   {
+    "enemy": "34"
+   }
+  ],
+  "after": [
+   "1386085888"
+  ],
+  "after_enemy": "34",
+  "rewards": [
+   {
+    "table": "common",
+    "items": [
+     {
+      "item": "623",
+      "num": 1,
+      "chance": 40
+     },
+     {
+      "item": "619",
+      "num": 1,
+      "chance": 10
+     },
+     {
+      "item": "156",
+      "num": 1,
+      "chance": 10
+     },
+     {
+      "item": "55",
+      "num": 1,
+      "chance": 20
+     },
+     {
+      "item": "59",
+      "num": 1,
+      "chance": 20
+     }
+    ]
+   }
+  ]
+ },
+ "-1296053120": {
+  "category": "free",
+  "no": "104013",
+  "star": 4,
+  "hr": 9,
+  "targets": [
+   {
+    "enemy": "-37537660"
+   }
+  ],
+  "after": [
+   "1386085888"
+  ],
+  "after_enemy": "-37537660",
+  "rewards": [
+   {
+    "table": "common",
+    "items": [
+     {
+      "item": "623",
+      "num": 1,
+      "chance": 40
+     },
+     {
+      "item": "619",
+      "num": 1,
+      "chance": 10
+     },
+     {
+      "item": "156",
+      "num": 1,
+      "chance": 10
+     },
+     {
+      "item": "55",
+      "num": 1,
+      "chance": 20
+     },
+     {
+      "item": "59",
+      "num": 1,
+      "chance": 20
+     }
+    ]
+   }
+  ]
+ },
+ "-1435237760": {
+  "category": "free",
+  "no": "104014",
+  "star": 4,
+  "hr": 9,
+  "targets": [
+   {
+    "enemy": "580794112"
+   }
+  ],
+  "after": [
+   "1386085888"
+  ],
+  "after_enemy": "580794112",
+  "rewards": [
+   {
+    "table": "common",
+    "items": [
+     {
+      "item": "623",
+      "num": 1,
+      "chance": 40
+     },
+     {
+      "item": "619",
+      "num": 1,
+      "chance": 10
+     },
+     {
+      "item": "156",
+      "num": 1,
+      "chance": 10
+     },
+     {
+      "item": "55",
+      "num": 1,
+      "chance": 20
+     },
+     {
+      "item": "59",
+      "num": 1,
+      "chance": 20
+     }
+    ]
+   }
+  ]
+ },
+ "345568000": {
+  "category": "free",
+  "no": "105000",
+  "star": 5,
+  "hr": 9,
+  "targets": [
+   {
+    "enemy": "15"
+   }
+  ],
+  "after": [
+   "1386085888"
+  ],
+  "after_enemy": "15",
+  "rewards": [
+   {
+    "table": "common",
+    "items": [
+     {
+      "item": "658",
+      "num": 1,
+      "chance": 30
+     },
+     {
+      "item": "624",
+      "num": 2,
+      "chance": 20
+     },
+     {
+      "item": "620",
+      "num": 1,
+      "chance": 15
+     },
+     {
+      "item": "157",
+      "num": 1,
+      "chance": 15
+     },
+     {
+      "item": "56",
+      "num": 1,
+      "chance": 10
+     },
+     {
+      "item": "589",
+      "num": 1,
+      "chance": 10
+     }
+    ]
+   }
+  ]
+ },
+ "1512317312": {
+  "category": "free",
+  "no": "105001",
+  "star": 5,
+  "hr": 9,
+  "targets": [
+   {
+    "enemy": "777460864"
+   }
+  ],
+  "after": [
+   "1386085888"
+  ],
+  "after_enemy": "777460864",
+  "rewards": [
+   {
+    "table": "common",
+    "items": [
+     {
+      "item": "658",
+      "num": 1,
+      "chance": 30
+     },
+     {
+      "item": "624",
+      "num": 2,
+      "chance": 20
+     },
+     {
+      "item": "620",
+      "num": 1,
+      "chance": 15
+     },
+     {
+      "item": "157",
+      "num": 1,
+      "chance": 15
+     },
+     {
+      "item": "56",
+      "num": 1,
+      "chance": 10
+     },
+     {
+      "item": "589",
+      "num": 1,
+      "chance": 10
+     }
+    ]
+   }
+  ]
+ },
+ "-1814310144": {
+  "category": "free",
+  "no": "105002",
+  "star": 5,
+  "hr": 21,
+  "targets": [
+   {
+    "enemy": "-1916429696"
+   }
+  ],
+  "after": [
+   "-282127296"
+  ],
+  "after_enemy": "-1916429696",
+  "rewards": [
+   {
+    "table": "common",
+    "items": [
+     {
+      "item": "665",
+      "num": 1,
+      "chance": 25
+     },
+     {
+      "item": "608",
+      "num": 1,
+      "chance": 10
+     },
+     {
+      "item": "624",
+      "num": 2,
+      "chance": 20
+     },
+     {
+      "item": "620",
+      "num": 1,
+      "chance": 15
+     },
+     {
+      "item": "157",
+      "num": 1,
+      "chance": 15
+     },
+     {
+      "item": "439",
+      "num": 2,
+      "chance": 15
+     }
+    ]
+   }
+  ]
+ },
+ "-1144391296": {
+  "category": "free",
+  "no": "105003",
+  "star": 5,
+  "hr": 21,
+  "targets": [
+   {
+    "enemy": "1411933184"
+   }
+  ],
+  "after": [
+   "-282127296"
+  ],
+  "after_enemy": "1411933184",
+  "rewards": [
+   {
+    "table": "common",
+    "items": [
+     {
+      "item": "455",
+      "num": 1,
+      "chance": 25
+     },
+     {
+      "item": "608",
+      "num": 1,
+      "chance": 10
+     },
+     {
+      "item": "624",
+      "num": 2,
+      "chance": 20
+     },
+     {
+      "item": "620",
+      "num": 1,
+      "chance": 15
+     },
+     {
+      "item": "157",
+      "num": 1,
+      "chance": 15
+     },
+     {
+      "item": "439",
+      "num": 2,
+      "chance": 15
+     }
+    ]
+   }
+  ]
+ },
+ "628951872": {
+  "category": "free",
+  "no": "105004",
+  "star": 5,
+  "hr": 21,
+  "targets": [
+   {
+    "enemy": "1663995904"
+   }
+  ],
+  "after": [
+   "-282127296"
+  ],
+  "after_enemy": "1663995904",
+  "rewards": [
+   {
+    "table": "common",
+    "items": [
+     {
+      "item": "455",
+      "num": 1,
+      "chance": 25
+     },
+     {
+      "item": "608",
+      "num": 1,
+      "chance": 10
+     },
+     {
+      "item": "624",
+      "num": 2,
+      "chance": 20
+     },
+     {
+      "item": "620",
+      "num": 1,
+      "chance": 15
+     },
+     {
+      "item": "157",
+      "num": 1,
+      "chance": 15
+     },
+     {
+      "item": "439",
+      "num": 2,
+      "chance": 15
+     }
+    ]
+   }
+  ]
+ },
+ "2145654912": {
+  "category": "free",
+  "no": "105005",
+  "star": 5,
+  "hr": 21,
+  "targets": [
+   {
+    "enemy": "1401863296"
+   }
+  ],
+  "after": [
+   "-282127296"
+  ],
+  "after_enemy": "1401863296",
+  "rewards": [
+   {
+    "table": "common",
+    "items": [
+     {
+      "item": "490",
+      "num": 2,
+      "chance": 30
+     },
+     {
+      "item": "624",
+      "num": 2,
+      "chance": 20
+     },
+     {
+      "item": "620",
+      "num": 1,
+      "chance": 15
+     },
+     {
+      "item": "157",
+      "num": 1,
+      "chance": 15
+     },
+     {
+      "item": "56",
+      "num": 1,
+      "chance": 10
+     },
+     {
+      "item": "589",
+      "num": 1,
+      "chance": 10
+     }
+    ]
+   }
+  ]
+ },
+ "1970012672": {
+  "category": "free",
+  "no": "105006",
+  "star": 5,
+  "hr": 21,
+  "targets": [
+   {
+    "enemy": "107194928"
+   }
+  ],
+  "after": [
+   "-282127296"
+  ],
+  "after_enemy": "107194928",
+  "rewards": [
+   {
+    "table": "common",
+    "items": [
+     {
+      "item": "665",
+      "num": 1,
+      "chance": 20
+     },
+     {
+      "item": "608",
+      "num": 1,
+      "chance": 10
+     },
+     {
+      "item": "624",
+      "num": 2,
+      "chance": 20
+     },
+     {
+      "item": "620",
+      "num": 1,
+      "chance": 15
+     },
+     {
+      "item": "157",
+      "num": 1,
+      "chance": 15
+     },
+     {
+      "item": "598",
+      "num": 1,
+      "chance": 20
+     }
+    ]
+   }
+  ]
+ },
+ "941651968": {
+  "category": "free",
+  "no": "105008",
+  "star": 5,
+  "hr": 9,
+  "targets": [
+   {
+    "enemy": "-535078400"
+   }
+  ],
+  "after": [
+   "1386085888"
+  ],
+  "after_enemy": "-535078400",
+  "rewards": [
+   {
+    "table": "common",
+    "items": [
+     {
+      "item": "655",
+      "num": 2,
+      "chance": 10
+     },
+     {
+      "item": "624",
+      "num": 2,
+      "chance": 20
+     },
+     {
+      "item": "620",
+      "num": 1,
+      "chance": 15
+     },
+     {
+      "item": "157",
+      "num": 1,
+      "chance": 15
+     },
+     {
+      "item": "594",
+      "num": 1,
+      "chance": 20
+     },
+     {
+      "item": "606",
+      "num": 1,
+      "chance": 20
+     }
+    ]
+   }
+  ]
+ },
+ "1854465152": {
+  "category": "free",
+  "no": "105009",
+  "star": 5,
+  "hr": 9,
+  "targets": [
+   {
+    "enemy": "2129596800"
+   }
+  ],
+  "after": [
+   "1386085888"
+  ],
+  "after_enemy": "2129596800",
+  "rewards": [
+   {
+    "table": "common",
+    "items": [
+     {
+      "item": "658",
+      "num": 1,
+      "chance": 30
+     },
+     {
+      "item": "624",
+      "num": 2,
+      "chance": 20
+     },
+     {
+      "item": "620",
+      "num": 1,
+      "chance": 15
+     },
+     {
+      "item": "157",
+      "num": 1,
+      "chance": 15
+     },
+     {
+      "item": "56",
+      "num": 1,
+      "chance": 10
+     },
+     {
+      "item": "589",
+      "num": 1,
+      "chance": 10
+     }
+    ]
+   }
+  ]
+ },
+ "1068763008": {
+  "category": "free",
+  "no": "105010",
+  "star": 5,
+  "hr": 9,
+  "targets": [
+   {
+    "enemy": "1965232896"
+   }
+  ],
+  "after": [
+   "1386085888"
+  ],
+  "after_enemy": "1965232896",
+  "rewards": [
+   {
+    "table": "common",
+    "items": [
+     {
+      "item": "655",
+      "num": 1,
+      "chance": 30
+     },
+     {
+      "item": "624",
+      "num": 2,
+      "chance": 20
+     },
+     {
+      "item": "620",
+      "num": 1,
+      "chance": 15
+     },
+     {
+      "item": "157",
+      "num": 1,
+      "chance": 15
+     },
+     {
+      "item": "594",
+      "num": 1,
+      "chance": 20
+     }
+    ]
+   }
+  ]
+ },
+ "958619904": {
+  "category": "free",
+  "no": "105011",
+  "star": 4,
+  "hr": 9,
+  "targets": [
+   {
+    "enemy": "1097544832"
+   }
+  ],
+  "after": [
+   "1386085888"
+  ],
+  "after_enemy": "1097544832",
+  "rewards": [
+   {
+    "table": "common",
+    "items": [
+     {
+      "item": "623",
+      "num": 1,
+      "chance": 40
+     },
+     {
+      "item": "619",
+      "num": 1,
+      "chance": 10
+     },
+     {
+      "item": "156",
+      "num": 1,
+      "chance": 10
+     },
+     {
+      "item": "55",
+      "num": 1,
+      "chance": 20
+     },
+     {
+      "item": "59",
+      "num": 1,
+      "chance": 20
+     }
+    ]
+   }
+  ]
+ },
+ "1959282048": {
+  "category": "free",
+  "no": "105012",
+  "star": 4,
+  "hr": 9,
+  "targets": [
+   {
+    "enemy": "827389184"
+   }
+  ],
+  "after": [
+   "1386085888"
+  ],
+  "after_enemy": "827389184",
+  "rewards": [
+   {
+    "table": "common",
+    "items": [
+     {
+      "item": "623",
+      "num": 1,
+      "chance": 40
+     },
+     {
+      "item": "619",
+      "num": 1,
+      "chance": 10
+     },
+     {
+      "item": "156",
+      "num": 1,
+      "chance": 10
+     },
+     {
+      "item": "55",
+      "num": 1,
+      "chance": 20
+     },
+     {
+      "item": "59",
+      "num": 1,
+      "chance": 20
+     }
+    ]
+   }
+  ]
+ },
+ "29292": {
+  "category": "free",
+  "no": "105013",
+  "star": 5,
+  "hr": 21,
+  "targets": [
+   {
+    "enemy": "32634"
+   }
+  ],
+  "after": [
+   "21091"
+  ],
+  "rewards": [
+   {
+    "table": "common",
+    "items": [
+     {
+      "item": "655",
+      "num": 1,
+      "chance": 30
+     },
+     {
+      "item": "624",
+      "num": 2,
+      "chance": 20
+     },
+     {
+      "item": "620",
+      "num": 1,
+      "chance": 15
+     },
+     {
+      "item": "157",
+      "num": 1,
+      "chance": 15
+     },
+     {
+      "item": "56",
+      "num": 1,
+      "chance": 10
+     },
+     {
+      "item": "589",
+      "num": 1,
+      "chance": 10
+     }
+    ]
+   }
+  ]
+ },
+ "-1575534720": {
+  "category": "free",
+  "no": "106000",
+  "star": 6,
+  "hr": 30,
+  "targets": [
+   {
+    "enemy": "1467998976"
+   }
+  ],
+  "after": [
+   "-351740064"
+  ],
+  "after_enemy": "1467998976",
+  "rewards": [
+   {
+    "table": "common",
+    "items": [
+     {
+      "item": "656",
+      "num": 1,
+      "chance": 30
+     },
+     {
+      "item": "625",
+      "num": 1,
+      "chance": 20
+     },
+     {
+      "item": "621",
+      "num": 1,
+      "chance": 15
+     },
+     {
+      "item": "158",
+      "num": 1,
+      "chance": 15
+     },
+     {
+      "item": "596",
+      "num": 2,
+      "chance": 20
+     }
+    ]
+   }
+  ]
+ },
+ "336208512": {
+  "category": "free",
+  "no": "106001",
+  "star": 6,
+  "hr": 30,
+  "targets": [
+   {
+    "enemy": "-1547364608"
+   }
+  ],
+  "after": [
+   "-1434284800"
+  ],
+  "after_enemy": "-1547364608",
+  "rewards": [
+   {
+    "table": "common",
+    "items": [
+     {
+      "item": "656",
+      "num": 1,
+      "chance": 31
+     },
+     {
+      "item": "625",
+      "num": 1,
+      "chance": 25
+     },
+     {
+      "item": "621",
+      "num": 1,
+      "chance": 15
+     },
+     {
+      "item": "158",
+      "num": 1,
+      "chance": 15
+     },
+     {
+      "item": "579",
+      "num": 1,
+      "chance": 7
+     },
+     {
+      "item": "62",
+      "num": 1,
+      "chance": 7
+     }
+    ]
+   }
+  ]
+ },
+ "1213891968": {
+  "category": "free",
+  "no": "106002",
+  "star": 6,
+  "hr": 30,
+  "targets": [
+   {
+    "enemy": "1657778432"
+   }
+  ],
+  "after": [
+   "873697728"
+  ],
+  "after_enemy": "1657778432",
+  "rewards": [
+   {
+    "table": "common",
+    "items": [
+     {
+      "item": "490",
+      "num": 3,
+      "chance": 31
+     },
+     {
+      "item": "625",
+      "num": 1,
+      "chance": 25
+     },
+     {
+      "item": "621",
+      "num": 1,
+      "chance": 15
+     },
+     {
+      "item": "158",
+      "num": 1,
+      "chance": 15
+     },
+     {
+      "item": "579",
+      "num": 1,
+      "chance": 7
+     },
+     {
+      "item": "62",
+      "num": 1,
+      "chance": 7
+     }
+    ]
+   }
+  ]
+ },
+ "-1445256960": {
+  "category": "free",
+  "no": "106003",
+  "star": 6,
+  "hr": 30,
+  "targets": [
+   {
+    "enemy": "1553456768"
+   }
+  ],
+  "after": [
+   "2009542528"
+  ],
+  "after_enemy": "1553456768",
+  "rewards": [
+   {
+    "table": "common",
+    "items": [
+     {
+      "item": "656",
+      "num": 2,
+      "chance": 24
+     },
+     {
+      "item": "625",
+      "num": 1,
+      "chance": 30
+     },
+     {
+      "item": "621",
+      "num": 2,
+      "chance": 13
+     },
+     {
+      "item": "158",
+      "num": 2,
+      "chance": 13
+     },
+     {
+      "item": "600",
+      "num": 2,
+      "chance": 20
+     }
+    ]
+   }
+  ]
+ },
+ "1059375680": {
+  "category": "free",
+  "no": "106004",
+  "star": 6,
+  "hr": 30,
+  "targets": [
+   {
+    "enemy": "-758250816"
+   }
+  ],
+  "after": [
+   "-1069308800"
+  ],
+  "after_enemy": "-758250816",
+  "rewards": [
+   {
+    "table": "common",
+    "items": [
+     {
+      "item": "570",
+      "num": 1,
+      "chance": 25
+     },
+     {
+      "item": "625",
+      "num": 1,
+      "chance": 25
+     },
+     {
+      "item": "621",
+      "num": 1,
+      "chance": 10
+     },
+     {
+      "item": "158",
+      "num": 1,
+      "chance": 10
+     },
+     {
+      "item": "418",
+      "num": 2,
+      "chance": 14
+     },
+     {
+      "item": "656",
+      "num": 1,
+      "chance": 16
+     }
+    ]
+   }
+  ]
+ },
+ "-1236452992": {
+  "category": "free",
+  "no": "106005",
+  "star": 5,
+  "hr": 21,
+  "targets": [
+   {
+    "enemy": "-643207680"
+   }
+  ],
+  "after": [
+   "-2047311488"
+  ],
+  "after_enemy": "-643207680",
+  "rewards": [
+   {
+    "table": "common",
+    "items": [
+     {
+      "item": "623",
+      "num": 1,
+      "chance": 40
+     },
+     {
+      "item": "619",
+      "num": 1,
+      "chance": 10
+     },
+     {
+      "item": "156",
+      "num": 1,
+      "chance": 10
+     },
+     {
+      "item": "55",
+      "num": 1,
+      "chance": 20
+     },
+     {
+      "item": "59",
+      "num": 1,
+      "chance": 20
+     }
+    ]
+   }
+  ]
+ },
+ "27964": {
+  "category": "free",
+  "no": "106007",
+  "star": 6,
+  "hr": 31,
+  "targets": [
+   {
+    "enemy": "-1083842944"
+   }
+  ],
+  "after": [
+   "19179"
+  ],
+  "rewards": [
+   {
+    "table": "common",
+    "items": [
+     {
+      "item": "656",
+      "num": 1,
+      "chance": 31
+     },
+     {
+      "item": "625",
+      "num": 1,
+      "chance": 25
+     },
+     {
+      "item": "621",
+      "num": 1,
+      "chance": 15
+     },
+     {
+      "item": "158",
+      "num": 1,
+      "chance": 15
+     },
+     {
+      "item": "579",
+      "num": 1,
+      "chance": 7
+     },
+     {
+      "item": "62",
+      "num": 1,
+      "chance": 7
+     }
+    ]
+   }
+  ]
+ },
+ "11209": {
+  "category": "free",
+  "no": "106008",
+  "star": 6,
+  "hr": 31,
+  "targets": [
+   {
+    "enemy": "25"
+   }
+  ],
+  "after": [
+   "31315"
+  ],
+  "rewards": [
+   {
+    "table": "common",
+    "items": [
+     {
+      "item": "656",
+      "num": 1,
+      "chance": 31
+     },
+     {
+      "item": "625",
+      "num": 1,
+      "chance": 25
+     },
+     {
+      "item": "621",
+      "num": 1,
+      "chance": 15
+     },
+     {
+      "item": "158",
+      "num": 1,
+      "chance": 15
+     },
+     {
+      "item": "579",
+      "num": 1,
+      "chance": 7
+     },
+     {
+      "item": "62",
+      "num": 1,
+      "chance": 7
+     }
+    ]
+   }
+  ]
+ },
+ "-2086928384": {
+  "category": "free",
+  "no": "107000",
+  "star": 7,
+  "hr": 41,
+  "targets": [
+   {
+    "enemy": "746996864"
+   }
+  ],
+  "after": [
+   "-285561312"
+  ],
+  "after_enemy": "746996864",
+  "rewards": [
+   {
+    "table": "common",
+    "items": [
+     {
+      "item": "656",
+      "num": 1,
+      "chance": 31
+     },
+     {
+      "item": "625",
+      "num": 1,
+      "chance": 25
+     },
+     {
+      "item": "621",
+      "num": 1,
+      "chance": 15
+     },
+     {
+      "item": "158",
+      "num": 1,
+      "chance": 15
+     },
+     {
+      "item": "579",
+      "num": 1,
+      "chance": 7
+     },
+     {
+      "item": "62",
+      "num": 1,
+      "chance": 7
+     }
+    ]
+   }
+  ]
+ },
+ "14616": {
+  "category": "free",
+  "no": "107001",
+  "star": 7,
+  "hr": 41,
+  "targets": [
+   {
+    "enemy": "-1363370496:extra"
+   }
+  ],
+  "after": [
+   "30114"
+  ],
+  "rewards": [
+   {
+    "table": "common",
+    "items": [
+     {
+      "item": "738",
+      "num": 1,
+      "chance": 10
+     },
+     {
+      "item": "490",
+      "num": 3,
+      "chance": 18
+     },
+     {
+      "item": "625",
+      "num": 1,
+      "chance": 25
+     },
+     {
+      "item": "654",
+      "num": 1,
+      "chance": 7
+     },
+     {
+      "item": "621",
+      "num": 1,
+      "chance": 15
+     },
+     {
+      "item": "158",
+      "num": 1,
+      "chance": 15
+     },
+     {
+      "item": "739",
+      "num": 1,
+      "chance": 10
+     }
+    ]
+   }
+  ]
+ },
+ "25302": {
+  "category": "free",
+  "no": "107002",
+  "star": 8,
+  "hr": 41,
+  "targets": [
+   {
+    "enemy": "21849"
+   }
+  ],
+  "after": [
+   "7044"
+  ],
+  "rewards": [
+   {
+    "table": "common",
+    "items": [
+     {
+      "item": "654",
+      "num": 1,
+      "chance": 13
+     },
+     {
+      "item": "625",
+      "num": 3,
+      "chance": 21
+     },
+     {
+      "item": "621",
+      "num": 2,
+      "chance": 23
+     },
+     {
+      "item": "158",
+      "num": 2,
+      "chance": 23
+     },
+     {
+      "item": "668",
+      "num": 1,
+      "chance": 20
+     }
+    ]
+   }
+  ]
+ },
+ "27371": {
+  "category": "free",
+  "no": "109000",
+  "star": 9,
+  "hr": 100,
+  "targets": [
+   {
+    "enemy": "15:tempered"
+   },
+   {
+    "enemy": "25:tempered"
+   },
+   {
+    "enemy": "-1547364608:tempered"
+   }
+  ],
+  "after": [
+   "14202"
+  ],
+  "rewards": [
+   {
+    "table": "common",
+    "items": [
+     {
+      "item": "669",
+      "num": 10,
+      "chance": 1
+     },
+     {
+      "item": "669",
+      "num": 5,
+      "chance": 29
+     },
+     {
+      "item": "822",
+      "num": 5,
+      "chance": 36
+     },
+     {
+      "item": "654",
+      "num": 1,
+      "chance": 14
+     },
+     {
+      "item": "621",
+      "num": 5,
+      "chance": 10
+     },
+     {
+      "item": "158",
+      "num": 5,
+      "chance": 10
+     }
+    ]
+   }
+  ]
+ },
+ "13597": {
+  "category": "free",
+  "no": "109001",
+  "star": 9,
+  "hr": 100,
+  "targets": [
+   {
+    "enemy": "32634:tempered"
+   },
+   {
+    "enemy": "-1083842944:tempered"
+   },
+   {
+    "enemy": "1467998976:tempered"
+   }
+  ],
+  "after": [
+   "14202"
+  ],
+  "rewards": [
+   {
+    "table": "common",
+    "items": [
+     {
+      "item": "669",
+      "num": 10,
+      "chance": 1
+     },
+     {
+      "item": "669",
+      "num": 5,
+      "chance": 29
+     },
+     {
+      "item": "822",
+      "num": 5,
+      "chance": 36
+     },
+     {
+      "item": "654",
+      "num": 1,
+      "chance": 14
+     },
+     {
+      "item": "621",
+      "num": 5,
+      "chance": 10
+     },
+     {
+      "item": "158",
+      "num": 5,
+      "chance": 10
+     }
+    ]
+   }
+  ]
+ },
+ "31554": {
+  "category": "free",
+  "no": "109002",
+  "star": 9,
+  "hr": 100,
+  "targets": [
+   {
+    "enemy": "777460864:tempered"
+   },
+   {
+    "enemy": "1965232896:tempered"
+   },
+   {
+    "enemy": "1657778432:tempered"
+   }
+  ],
+  "after": [
+   "14202"
+  ],
+  "rewards": [
+   {
+    "table": "common",
+    "items": [
+     {
+      "item": "669",
+      "num": 10,
+      "chance": 1
+     },
+     {
+      "item": "669",
+      "num": 5,
+      "chance": 29
+     },
+     {
+      "item": "822",
+      "num": 5,
+      "chance": 36
+     },
+     {
+      "item": "654",
+      "num": 1,
+      "chance": 14
+     },
+     {
+      "item": "621",
+      "num": 5,
+      "chance": 10
+     },
+     {
+      "item": "158",
+      "num": 5,
+      "chance": 10
+     }
+    ]
+   }
+  ]
+ },
+ "20376": {
+  "category": "free",
+  "no": "109005",
+  "star": 10,
+  "hr": 100,
+  "targets": [
+   {
+    "enemy": "-1547364608:arch_tempered"
+   },
+   {
+    "enemy": "1467998976:arch_tempered"
+   },
+   {
+    "enemy": "1657778432:arch_tempered"
+   },
+   {
+    "enemy": "746996864:arch_tempered"
+   }
+  ],
+  "after": [
+   "11150"
+  ],
+  "rewards": [
+   {
+    "table": "common",
+    "items": [
+     {
+      "item": "823",
+      "num": 5,
+      "chance": 1
+     },
+     {
+      "item": "823",
+      "num": 3,
+      "chance": 20
+     },
+     {
+      "item": "823",
+      "num": 2,
+      "chance": 37
+     },
+     {
+      "item": "826",
+      "num": 3,
+      "chance": 22
+     },
+     {
+      "item": "654",
+      "num": 3,
+      "chance": 20
+     }
+    ]
+   }
+  ]
+ },
+ "16024": {
+  "category": "free",
+  "no": "109006",
+  "star": 9,
+  "hr": 100,
+  "targets": [
+   {
+    "enemy": "-1547364608:tempered"
+   }
+  ],
+  "after": [
+   "31554"
+  ],
+  "rewards": [
+   {
+    "table": "common",
+    "items": [
+     {
+      "item": "822",
+      "num": 3,
+      "chance": 1
+     },
+     {
+      "item": "822",
+      "num": 1,
+      "chance": 17
+     },
+     {
+      "item": "625",
+      "num": 1,
+      "chance": 35
+     },
+     {
+      "item": "625",
+      "num": 2,
+      "chance": 22
+     },
+     {
+      "item": "654",
+      "num": 1,
+      "chance": 5
+     },
+     {
+      "item": "661",
+      "num": 1,
+      "chance": 20
+     }
+    ]
+   }
+  ]
+ },
+ "21241": {
+  "category": "free",
+  "no": "109007",
+  "star": 9,
+  "hr": 100,
+  "targets": [
+   {
+    "enemy": "1467998976:tempered"
+   }
+  ],
+  "after": [
+   "31554"
+  ],
+  "rewards": [
+   {
+    "table": "common",
+    "items": [
+     {
+      "item": "822",
+      "num": 3,
+      "chance": 1
+     },
+     {
+      "item": "822",
+      "num": 1,
+      "chance": 17
+     },
+     {
+      "item": "625",
+      "num": 1,
+      "chance": 35
+     },
+     {
+      "item": "625",
+      "num": 2,
+      "chance": 22
+     },
+     {
+      "item": "654",
+      "num": 1,
+      "chance": 5
+     },
+     {
+      "item": "661",
+      "num": 1,
+      "chance": 20
+     }
+    ]
+   }
+  ]
+ },
+ "8998": {
+  "category": "free",
+  "no": "109008",
+  "star": 9,
+  "hr": 100,
+  "targets": [
+   {
+    "enemy": "1657778432:tempered"
+   }
+  ],
+  "after": [
+   "31554"
+  ],
+  "rewards": [
+   {
+    "table": "common",
+    "items": [
+     {
+      "item": "822",
+      "num": 3,
+      "chance": 1
+     },
+     {
+      "item": "822",
+      "num": 1,
+      "chance": 17
+     },
+     {
+      "item": "625",
+      "num": 1,
+      "chance": 35
+     },
+     {
+      "item": "625",
+      "num": 2,
+      "chance": 22
+     },
+     {
+      "item": "654",
+      "num": 1,
+      "chance": 5
+     },
+     {
+      "item": "661",
+      "num": 1,
+      "chance": 20
+     }
+    ]
+   }
+  ]
+ },
+ "9281": {
+  "category": "free",
+  "no": "109009",
+  "star": 9,
+  "hr": 100,
+  "targets": [
+   {
+    "enemy": "1553456768:tempered"
+   }
+  ],
+  "after": [
+   "31554"
+  ],
+  "rewards": [
+   {
+    "table": "common",
+    "items": [
+     {
+      "item": "822",
+      "num": 5,
+      "chance": 1
+     },
+     {
+      "item": "822",
+      "num": 1,
+      "chance": 17
+     },
+     {
+      "item": "625",
+      "num": 1,
+      "chance": 35
+     },
+     {
+      "item": "625",
+      "num": 2,
+      "chance": 22
+     },
+     {
+      "item": "654",
+      "num": 1,
+      "chance": 5
+     },
+     {
+      "item": "661",
+      "num": 1,
+      "chance": 20
+     }
+    ]
+   }
+  ]
+ },
+ "31852": {
+  "category": "free",
+  "no": "109010",
+  "star": 9,
+  "hr": 100,
+  "targets": [
+   {
+    "enemy": "-758250816:tempered"
+   }
+  ],
+  "after": [
+   "31554"
+  ],
+  "rewards": [
+   {
+    "table": "common",
+    "items": [
+     {
+      "item": "822",
+      "num": 5,
+      "chance": 1
+     },
+     {
+      "item": "822",
+      "num": 1,
+      "chance": 17
+     },
+     {
+      "item": "625",
+      "num": 1,
+      "chance": 35
+     },
+     {
+      "item": "625",
+      "num": 2,
+      "chance": 22
+     },
+     {
+      "item": "654",
+      "num": 1,
+      "chance": 5
+     },
+     {
+      "item": "661",
+      "num": 1,
+      "chance": 20
+     }
+    ]
+   }
+  ]
+ },
+ "13240": {
+  "category": "free",
+  "no": "109011",
+  "star": 9,
+  "hr": 100,
+  "targets": [
+   {
+    "enemy": "746996864:tempered"
+   }
+  ],
+  "after": [
+   "31554"
+  ],
+  "rewards": [
+   {
+    "table": "common",
+    "items": [
+     {
+      "item": "822",
+      "num": 3,
+      "chance": 1
+     },
+     {
+      "item": "822",
+      "num": 1,
+      "chance": 17
+     },
+     {
+      "item": "625",
+      "num": 1,
+      "chance": 35
+     },
+     {
+      "item": "625",
+      "num": 2,
+      "chance": 22
+     },
+     {
+      "item": "654",
+      "num": 1,
+      "chance": 5
+     },
+     {
+      "item": "661",
+      "num": 1,
+      "chance": 20
+     }
+    ]
+   }
+  ]
+ },
+ "31457": {
+  "category": "free",
+  "no": "109012",
+  "star": 9,
+  "hr": 100,
+  "targets": [
+   {
+    "enemy": "25:tempered"
+   }
+  ],
+  "after": [
+   "31315",
+   "31554"
+  ],
+  "rewards": [
+   {
+    "table": "common",
+    "items": [
+     {
+      "item": "822",
+      "num": 4,
+      "chance": 1
+     },
+     {
+      "item": "822",
+      "num": 1,
+      "chance": 17
+     },
+     {
+      "item": "625",
+      "num": 1,
+      "chance": 35
+     },
+     {
+      "item": "625",
+      "num": 2,
+      "chance": 22
+     },
+     {
+      "item": "654",
+      "num": 1,
+      "chance": 5
+     },
+     {
+      "item": "661",
+      "num": 1,
+      "chance": 20
+     }
+    ]
+   }
+  ]
+ },
+ "24394": {
+  "category": "free",
+  "no": "109013",
+  "star": 9,
+  "hr": 100,
+  "targets": [
+   {
+    "enemy": "-1083842944:tempered"
+   }
+  ],
+  "after": [
+   "19179",
+   "31554"
+  ],
+  "rewards": [
+   {
+    "table": "common",
+    "items": [
+     {
+      "item": "822",
+      "num": 4,
+      "chance": 1
+     },
+     {
+      "item": "822",
+      "num": 1,
+      "chance": 17
+     },
+     {
+      "item": "625",
+      "num": 1,
+      "chance": 35
+     },
+     {
+      "item": "625",
+      "num": 2,
+      "chance": 22
+     },
+     {
+      "item": "654",
+      "num": 1,
+      "chance": 5
+     },
+     {
+      "item": "661",
+      "num": 1,
+      "chance": 20
+     }
+    ]
+   }
+  ]
+ },
+ "6748": {
+  "category": "free",
+  "no": "109014",
+  "star": 9,
+  "hr": 100,
+  "targets": [
+   {
+    "enemy": "32634:tempered"
+   }
+  ],
+  "after": [
+   "21091",
+   "31554"
+  ],
+  "rewards": [
+   {
+    "table": "common",
+    "items": [
+     {
+      "item": "822",
+      "num": 3,
+      "chance": 1
+     },
+     {
+      "item": "822",
+      "num": 1,
+      "chance": 17
+     },
+     {
+      "item": "625",
+      "num": 1,
+      "chance": 35
+     },
+     {
+      "item": "625",
+      "num": 2,
+      "chance": 22
+     },
+     {
+      "item": "654",
+      "num": 1,
+      "chance": 5
+     },
+     {
+      "item": "661",
+      "num": 1,
+      "chance": 20
+     }
+    ]
+   }
+  ]
+ },
+ "28955": {
+  "category": "free",
+  "no": "109015",
+  "star": 9,
+  "hr": 100,
+  "targets": [
+   {
+    "enemy": "1965232896:tempered"
+   }
+  ],
+  "after": [
+   "31554"
+  ],
+  "rewards": [
+   {
+    "table": "common",
+    "items": [
+     {
+      "item": "822",
+      "num": 3,
+      "chance": 1
+     },
+     {
+      "item": "822",
+      "num": 1,
+      "chance": 17
+     },
+     {
+      "item": "625",
+      "num": 1,
+      "chance": 35
+     },
+     {
+      "item": "625",
+      "num": 2,
+      "chance": 22
+     },
+     {
+      "item": "654",
+      "num": 1,
+      "chance": 5
+     },
+     {
+      "item": "661",
+      "num": 1,
+      "chance": 20
+     }
+    ]
+   }
+  ]
+ },
+ "1901227392": {
+  "category": "free",
+  "no": "199000",
+  "star": 4,
+  "hr": 9,
+  "targets": [
+   {
+    "enemy": "-34937520"
+   }
+  ],
+  "after": [
+   "1386085888"
+  ],
+  "rewards": [
+   {
+    "table": "common",
+    "items": [
+     {
+      "item": "655",
+      "num": 1,
+      "chance": 20
+     },
+     {
+      "item": "624",
+      "num": 1,
+      "chance": 25
+     },
+     {
+      "item": "619",
+      "num": 1,
+      "chance": 15
+     },
+     {
+      "item": "156",
+      "num": 1,
+      "chance": 15
+     },
+     {
+      "item": "594",
+      "num": 1,
+      "chance": 25
+     }
+    ]
+   }
+  ]
+ },
+ "-1808318208": {
+  "category": "free",
+  "no": "199001",
+  "star": 5,
+  "hr": 21,
+  "targets": [
+   {
+    "enemy": "16:tempered"
+   }
+  ],
+  "after": [
+   "-282127296"
+  ],
+  "rewards": [
+   {
+    "table": "common",
+    "items": [
+     {
+      "item": "659",
+      "num": 1,
+      "chance": 10
+     },
+     {
+      "item": "624",
+      "num": 2,
+      "chance": 25
+     },
+     {
+      "item": "620",
+      "num": 1,
+      "chance": 15
+     },
+     {
+      "item": "157",
+      "num": 1,
+      "chance": 15
+     },
+     {
+      "item": "159",
+      "num": 1,
+      "chance": 15
+     },
+     {
+      "item": "56",
+      "num": 1,
+      "chance": 10
+     },
+     {
+      "item": "589",
+      "num": 1,
+      "chance": 10
+     }
+    ]
+   }
+  ]
+ },
+ "-2057796864": {
+  "category": "free",
+  "no": "199002",
+  "star": 4,
+  "hr": 9,
+  "targets": [
+   {
+    "enemy": "-1528962176"
+   }
+  ],
+  "after": [
+   "1386085888"
+  ],
+  "rewards": [
+   {
+    "table": "common",
+    "items": [
+     {
+      "item": "490",
+      "num": 1,
+      "chance": 30
+     },
+     {
+      "item": "624",
+      "num": 1,
+      "chance": 20
+     },
+     {
+      "item": "619",
+      "num": 1,
+      "chance": 15
+     },
+     {
+      "item": "156",
+      "num": 1,
+      "chance": 15
+     },
+     {
+      "item": "55",
+      "num": 1,
+      "chance": 10
+     },
+     {
+      "item": "59",
+      "num": 1,
+      "chance": 10
+     }
+    ]
+   }
+  ]
+ },
+ "-1497387264": {
+  "category": "free",
+  "no": "199003",
+  "star": 4,
+  "hr": 16,
+  "targets": [
+   {
+    "enemy": "402056736:frenzied"
+   }
+  ],
+  "after": [
+   "-223331952"
+  ],
+  "rewards": [
+   {
+    "table": "common",
+    "items": [
+     {
+      "item": "418",
+      "num": 1,
+      "chance": 40
+     },
+     {
+      "item": "624",
+      "num": 1,
+      "chance": 30
+     },
+     {
+      "item": "619",
+      "num": 1,
+      "chance": 15
+     },
+     {
+      "item": "156",
+      "num": 1,
+      "chance": 15
+     }
+    ]
+   }
+  ]
+ },
+ "-1284148352": {
+  "category": "free",
+  "no": "199004",
+  "star": 4,
+  "hr": 16,
+  "targets": [
+   {
+    "enemy": "222933952"
+   },
+   {
+    "enemy": "222933952"
+   }
+  ],
+  "after": [
+   "-223331952"
+  ],
+  "rewards": [
+   {
+    "table": "common",
+    "items": [
+     {
+      "item": "655",
+      "num": 1,
+      "chance": 20
+     },
+     {
+      "item": "624",
+      "num": 1,
+      "chance": 25
+     },
+     {
+      "item": "619",
+      "num": 1,
+      "chance": 15
+     },
+     {
+      "item": "156",
+      "num": 1,
+      "chance": 15
+     },
+     {
+      "item": "600",
+      "num": 1,
+      "chance": 25
+     }
+    ]
+   }
+  ]
+ },
+ "1961937792": {
+  "category": "free",
+  "no": "199008",
+  "star": 5,
+  "hr": 21,
+  "targets": [
+   {
+    "enemy": "-535078400"
+   }
+  ],
+  "after": [
+   "-282127296"
+  ],
+  "rewards": [
+   {
+    "table": "common",
+    "items": [
+     {
+      "item": "655",
+      "num": 2,
+      "chance": 10
+     },
+     {
+      "item": "624",
+      "num": 2,
+      "chance": 20
+     },
+     {
+      "item": "620",
+      "num": 1,
+      "chance": 15
+     },
+     {
+      "item": "157",
+      "num": 1,
+      "chance": 15
+     },
+     {
+      "item": "594",
+      "num": 1,
+      "chance": 20
+     },
+     {
+      "item": "606",
+      "num": 1,
+      "chance": 20
+     }
+    ]
+   }
+  ]
+ },
+ "-2081832320": {
+  "category": "free",
+  "no": "199009",
+  "star": 5,
+  "hr": 21,
+  "targets": [
+   {
+    "enemy": "2129596800"
+   }
+  ],
+  "after": [
+   "-282127296"
+  ],
+  "rewards": [
+   {
+    "table": "common",
+    "items": [
+     {
+      "item": "658",
+      "num": 1,
+      "chance": 30
+     },
+     {
+      "item": "624",
+      "num": 2,
+      "chance": 20
+     },
+     {
+      "item": "620",
+      "num": 1,
+      "chance": 15
+     },
+     {
+      "item": "157",
+      "num": 1,
+      "chance": 15
+     },
+     {
+      "item": "56",
+      "num": 1,
+      "chance": 10
+     },
+     {
+      "item": "589",
+      "num": 1,
+      "chance": 10
+     }
+    ]
+   }
+  ]
+ },
+ "813885632": {
+  "category": "free",
+  "no": "199010",
+  "star": 5,
+  "hr": 21,
+  "targets": [
+   {
+    "enemy": "-1916429696"
+   }
+  ],
+  "after": [
+   "-282127296"
+  ],
+  "rewards": [
+   {
+    "table": "common",
+    "items": [
+     {
+      "item": "665",
+      "num": 1,
+      "chance": 25
+     },
+     {
+      "item": "608",
+      "num": 1,
+      "chance": 10
+     },
+     {
+      "item": "624",
+      "num": 2,
+      "chance": 20
+     },
+     {
+      "item": "620",
+      "num": 1,
+      "chance": 15
+     },
+     {
+      "item": "157",
+      "num": 1,
+      "chance": 15
+     },
+     {
+      "item": "439",
+      "num": 2,
+      "chance": 15
+     }
+    ]
+   }
+  ]
+ },
+ "-581873536": {
+  "category": "free",
+  "no": "199011",
+  "star": 5,
+  "hr": 21,
+  "targets": [
+   {
+    "enemy": "1401863296"
+   }
+  ],
+  "after": [
+   "-282127296"
+  ],
+  "rewards": [
+   {
+    "table": "common",
+    "items": [
+     {
+      "item": "490",
+      "num": 2,
+      "chance": 30
+     },
+     {
+      "item": "624",
+      "num": 2,
+      "chance": 20
+     },
+     {
+      "item": "620",
+      "num": 1,
+      "chance": 15
+     },
+     {
+      "item": "157",
+      "num": 1,
+      "chance": 15
+     },
+     {
+      "item": "56",
+      "num": 1,
+      "chance": 10
+     },
+     {
+      "item": "589",
+      "num": 1,
+      "chance": 10
+     }
+    ]
+   }
+  ]
+ },
+ "-108929360": {
+  "category": "free",
+  "no": "199012",
+  "star": 5,
+  "hr": 21,
+  "targets": [
+   {
+    "enemy": "777460864"
+   },
+   {
+    "enemy": "777460864"
+   }
+  ],
+  "after": [
+   "-282127296"
+  ],
+  "rewards": [
+   {
+    "table": "common",
+    "items": [
+     {
+      "item": "658",
+      "num": 1,
+      "chance": 30
+     },
+     {
+      "item": "624",
+      "num": 2,
+      "chance": 20
+     },
+     {
+      "item": "620",
+      "num": 1,
+      "chance": 15
+     },
+     {
+      "item": "157",
+      "num": 1,
+      "chance": 15
+     },
+     {
+      "item": "56",
+      "num": 1,
+      "chance": 10
+     },
+     {
+      "item": "589",
+      "num": 1,
+      "chance": 10
+     }
+    ]
+   }
+  ]
+ },
+ "-663705792": {
+  "category": "free",
+  "no": "199013",
+  "star": 5,
+  "hr": 21,
+  "targets": [
+   {
+    "enemy": "1663995904"
+   }
+  ],
+  "after": [
+   "-282127296"
+  ],
+  "rewards": [
+   {
+    "table": "common",
+    "items": [
+     {
+      "item": "455",
+      "num": 1,
+      "chance": 25
+     },
+     {
+      "item": "608",
+      "num": 1,
+      "chance": 10
+     },
+     {
+      "item": "624",
+      "num": 2,
+      "chance": 20
+     },
+     {
+      "item": "620",
+      "num": 1,
+      "chance": 15
+     },
+     {
+      "item": "157",
+      "num": 1,
+      "chance": 15
+     },
+     {
+      "item": "439",
+      "num": 2,
+      "chance": 15
+     }
+    ]
+   }
+  ]
+ },
+ "2050796160": {
+  "category": "free",
+  "no": "199014",
+  "star": 5,
+  "hr": 31,
+  "targets": [
+   {
+    "enemy": "26:tempered"
+   },
+   {
+    "enemy": "-34937520:tempered"
+   }
+  ],
+  "after": [
+   "-282127296"
+  ],
+  "rewards": [
+   {
+    "table": "common",
+    "items": [
+     {
+      "item": "659",
+      "num": 1,
+      "chance": 10
+     },
+     {
+      "item": "624",
+      "num": 2,
+      "chance": 25
+     },
+     {
+      "item": "620",
+      "num": 1,
+      "chance": 15
+     },
+     {
+      "item": "157",
+      "num": 1,
+      "chance": 15
+     },
+     {
+      "item": "159",
+      "num": 1,
+      "chance": 15
+     },
+     {
+      "item": "56",
+      "num": 1,
+      "chance": 10
+     },
+     {
+      "item": "589",
+      "num": 1,
+      "chance": 10
+     }
+    ]
+   }
+  ]
+ },
+ "878504768": {
+  "category": "free",
+  "no": "199015",
+  "star": 5,
+  "hr": 31,
+  "targets": [
+   {
+    "enemy": "-1528962176:tempered"
+   },
+   {
+    "enemy": "-1440201088:tempered"
+   }
+  ],
+  "after": [
+   "-282127296"
+  ],
+  "rewards": [
+   {
+    "table": "common",
+    "items": [
+     {
+      "item": "659",
+      "num": 1,
+      "chance": 10
+     },
+     {
+      "item": "624",
+      "num": 2,
+      "chance": 25
+     },
+     {
+      "item": "620",
+      "num": 1,
+      "chance": 15
+     },
+     {
+      "item": "157",
+      "num": 1,
+      "chance": 15
+     },
+     {
+      "item": "159",
+      "num": 1,
+      "chance": 15
+     },
+     {
+      "item": "56",
+      "num": 1,
+      "chance": 10
+     },
+     {
+      "item": "589",
+      "num": 1,
+      "chance": 10
+     }
+    ]
+   }
+  ]
+ },
+ "-1570758272": {
+  "category": "free",
+  "no": "199016",
+  "star": 6,
+  "hr": 31,
+  "targets": [
+   {
+    "enemy": "777460864:tempered"
+   },
+   {
+    "enemy": "-535078400:tempered"
+   }
+  ],
+  "after": [
+   "-282127296"
+  ],
+  "rewards": [
+   {
+    "table": "common",
+    "items": [
+     {
+      "item": "660",
+      "num": 1,
+      "chance": 10
+     },
+     {
+      "item": "625",
+      "num": 1,
+      "chance": 30
+     },
+     {
+      "item": "621",
+      "num": 1,
+      "chance": 15
+     },
+     {
+      "item": "158",
+      "num": 1,
+      "chance": 15
+     },
+     {
+      "item": "159",
+      "num": 2,
+      "chance": 6
+     },
+     {
+      "item": "160",
+      "num": 1,
+      "chance": 10
+     },
+     {
+      "item": "579",
+      "num": 1,
+      "chance": 7
+     },
+     {
+      "item": "62",
+      "num": 1,
+      "chance": 7
+     }
+    ]
+   }
+  ]
+ },
+ "-140621936": {
+  "category": "free",
+  "no": "199017",
+  "star": 6,
+  "hr": 31,
+  "targets": [
+   {
+    "enemy": "2129596800:tempered"
+   },
+   {
+    "enemy": "222933952:tempered"
+   }
+  ],
+  "after": [
+   "-282127296"
+  ],
+  "rewards": [
+   {
+    "table": "common",
+    "items": [
+     {
+      "item": "660",
+      "num": 1,
+      "chance": 10
+     },
+     {
+      "item": "625",
+      "num": 1,
+      "chance": 30
+     },
+     {
+      "item": "621",
+      "num": 1,
+      "chance": 15
+     },
+     {
+      "item": "158",
+      "num": 1,
+      "chance": 15
+     },
+     {
+      "item": "159",
+      "num": 2,
+      "chance": 6
+     },
+     {
+      "item": "160",
+      "num": 1,
+      "chance": 10
+     },
+     {
+      "item": "579",
+      "num": 1,
+      "chance": 7
+     },
+     {
+      "item": "62",
+      "num": 1,
+      "chance": 7
+     }
+    ]
+   }
+  ]
+ },
+ "207160128": {
+  "category": "free",
+  "no": "199018",
+  "star": 6,
+  "hr": 31,
+  "targets": [
+   {
+    "enemy": "1401863296:tempered"
+   },
+   {
+    "enemy": "1663995904:tempered"
+   }
+  ],
+  "after": [
+   "-282127296"
+  ],
+  "rewards": [
+   {
+    "table": "common",
+    "items": [
+     {
+      "item": "660",
+      "num": 1,
+      "chance": 10
+     },
+     {
+      "item": "625",
+      "num": 1,
+      "chance": 30
+     },
+     {
+      "item": "621",
+      "num": 1,
+      "chance": 15
+     },
+     {
+      "item": "158",
+      "num": 1,
+      "chance": 15
+     },
+     {
+      "item": "159",
+      "num": 2,
+      "chance": 6
+     },
+     {
+      "item": "160",
+      "num": 1,
+      "chance": 10
+     },
+     {
+      "item": "579",
+      "num": 1,
+      "chance": 7
+     },
+     {
+      "item": "62",
+      "num": 1,
+      "chance": 7
+     }
+    ]
+   }
+  ]
+ },
+ "28671": {
+  "category": "free",
+  "no": "199019",
+  "star": 8,
+  "hr": 100,
+  "targets": [
+   {
+    "enemy": "402056736:frenzied"
+   },
+   {
+    "enemy": "402056736:frenzied"
+   },
+   {
+    "enemy": "2129596800:frenzied"
+   },
+   {
+    "enemy": "-1363370496:frenzied"
+   },
+   {
+    "enemy": "-1363370496:frenzied"
+   }
+  ],
+  "after": [],
+  "rewards": [
+   {
+    "table": "common",
+    "items": [
+     {
+      "item": "654",
+      "num": 2,
+      "chance": 8
+     },
+     {
+      "item": "570",
+      "num": 2,
+      "chance": 14
+     },
+     {
+      "item": "418",
+      "num": 3,
+      "chance": 18
+     },
+     {
+      "item": "621",
+      "num": 3,
+      "chance": 22
+     },
+     {
+      "item": "158",
+      "num": 3,
+      "chance": 22
+     },
+     {
+      "item": "625",
+      "num": 4,
+      "chance": 16
+     }
+    ]
+   }
+  ]
+ },
+ "31537": {
+  "category": "free",
+  "no": "199020",
+  "star": 9,
+  "hr": 100,
+  "targets": [
+   {
+    "enemy": "-758250816:tempered"
+   }
+  ],
+  "after": [],
+  "rewards": [
+   {
+    "table": "common",
+    "items": [
+     {
+      "item": "822",
+      "num": 5,
+      "chance": 1
+     },
+     {
+      "item": "822",
+      "num": 1,
+      "chance": 17
+     },
+     {
+      "item": "661",
+      "num": 1,
+      "chance": 20
+     },
+     {
+      "item": "625",
+      "num": 2,
+      "chance": 15
+     },
+     {
+      "item": "654",
+      "num": 1,
+      "chance": 5
+     },
+     {
+      "item": "621",
+      "num": 2,
+      "chance": 15
+     },
+     {
+      "item": "158",
+      "num": 2,
+      "chance": 15
+     },
+     {
+      "item": "479",
+      "num": 2,
+      "chance": 12
+     }
+    ]
+   }
+  ]
+ },
+ "29734": {
+  "category": "free",
+  "no": "199021",
+  "star": 4,
+  "hr": 9,
+  "targets": [],
+  "after": [
+   "1386085888"
+  ],
+  "rewards": [
+   {
+    "table": "common",
+    "items": [
+     {
+      "item": "834",
+      "num": 1,
+      "chance": 1
+     },
+     {
+      "item": "219",
+      "num": 1,
+      "chance": 17
+     },
+     {
+      "item": "220",
+      "num": 1,
+      "chance": 7
+     },
+     {
+      "item": "652",
+      "num": 1,
+      "chance": 17
+     },
+     {
+      "item": "653",
+      "num": 1,
+      "chance": 10
+     },
+     {
+      "item": "164",
+      "num": 1,
+      "chance": 22
+     },
+     {
+      "item": "439",
+      "num": 1,
+      "chance": 26
+     }
+    ]
+   }
+  ]
+ },
+ "30423": {
+  "category": "arena",
+  "no": "204000",
+  "star": 4,
+  "hr": 16,
+  "targets": [
+   {
+    "enemy": "33"
+   }
+  ],
+  "after": [
+   "-715568704",
+   "5898"
+  ],
+  "rewards": [
+   {
+    "table": "common",
+    "items": [
+     {
+      "item": "778",
+      "num": 1,
+      "chance": 37
+     },
+     {
+      "item": "807",
+      "num": 1,
+      "chance": 28
+     },
+     {
+      "item": "12",
+      "num": 1,
+      "chance": 10
+     },
+     {
+      "item": "5",
+      "num": 1,
+      "chance": 10
+     },
+     {
+      "item": "226",
+      "num": 1,
+      "chance": 12
+     },
+     {
+      "item": "646",
+      "num": 1,
+      "chance": 3
+     }
+    ]
+   }
+  ]
+ },
+ "5668": {
+  "category": "arena",
+  "no": "204001",
+  "star": 5,
+  "hr": 21,
+  "targets": [
+   {
+    "enemy": "26"
+   }
+  ],
+  "after": [
+   "-282127296",
+   "5898"
+  ],
+  "rewards": [
+   {
+    "table": "common",
+    "items": [
+     {
+      "item": "779",
+      "num": 1,
+      "chance": 37
+     },
+     {
+      "item": "807",
+      "num": 1,
+      "chance": 28
+     },
+     {
+      "item": "12",
+      "num": 1,
+      "chance": 10
+     },
+     {
+      "item": "5",
+      "num": 1,
+      "chance": 10
+     },
+     {
+      "item": "226",
+      "num": 1,
+      "chance": 12
+     },
+     {
+      "item": "646",
+      "num": 1,
+      "chance": 3
+     }
+    ]
+   }
+  ]
+ },
+ "14710": {
+  "category": "arena",
+  "no": "205000",
+  "star": 5,
+  "hr": 21,
+  "targets": [
+   {
+    "enemy": "777460864:tempered"
+   }
+  ],
+  "after": [
+   "-282127296"
+  ],
+  "rewards": [
+   {
+    "table": "common",
+    "items": [
+     {
+      "item": "781",
+      "num": 1,
+      "chance": 3
+     },
+     {
+      "item": "807",
+      "num": 1,
+      "chance": 14
+     },
+     {
+      "item": "624",
+      "num": 1,
+      "chance": 22
+     },
+     {
+      "item": "176",
+      "num": 1,
+      "chance": 28
+     },
+     {
+      "item": "126",
+      "num": 3,
+      "chance": 21
+     },
+     {
+      "item": "227",
+      "num": 1,
+      "chance": 12
+     }
+    ]
+   }
+  ]
+ },
+ "1456": {
+  "category": "arena",
+  "no": "205001",
+  "star": 5,
+  "hr": 21,
+  "targets": [
+   {
+    "enemy": "777460864:tempered"
+   }
+  ],
+  "after": [
+   "17050"
+  ],
+  "rewards": [
+   {
+    "table": "common",
+    "items": [
+     {
+      "item": "781",
+      "num": 1,
+      "chance": 12
+     },
+     {
+      "item": "807",
+      "num": 1,
+      "chance": 18
+     },
+     {
+      "item": "624",
+      "num": 1,
+      "chance": 22
+     },
+     {
+      "item": "176",
+      "num": 1,
+      "chance": 22
+     },
+     {
+      "item": "126",
+      "num": 3,
+      "chance": 14
+     },
+     {
+      "item": "227",
+      "num": 1,
+      "chance": 12
+     }
+    ]
+   }
+  ]
+ },
+ "14231": {
+  "category": "story",
+  "no": "700015",
+  "star": 5,
+  "hr": 21,
+  "targets": [
+   {
+    "enemy": "32634"
+   }
+  ],
+  "after": [
+   "-282127296"
+  ],
+  "rewards": [
+   {
+    "table": "common",
+    "items": [
+     {
+      "item": "655",
+      "num": 1,
+      "chance": 30
+     },
+     {
+      "item": "624",
+      "num": 2,
+      "chance": 20
+     },
+     {
+      "item": "620",
+      "num": 1,
+      "chance": 15
+     },
+     {
+      "item": "157",
+      "num": 1,
+      "chance": 15
+     },
+     {
+      "item": "56",
+      "num": 1,
+      "chance": 10
+     },
+     {
+      "item": "589",
+      "num": 1,
+      "chance": 10
+     }
+    ]
+   }
+  ]
+ },
+ "21874": {
+  "category": "story",
+  "no": "700025",
+  "star": 8,
+  "hr": 50,
+  "targets": [
+   {
+    "enemy": "-2003468672"
+   }
+  ],
+  "after": [],
+  "rewards": [
+   {
+    "table": "common",
+    "items": [
+     {
+      "item": "608",
+      "num": 3,
+      "chance": 3
+     },
+     {
+      "item": "654",
+      "num": 1,
+      "chance": 9
+     },
+     {
+      "item": "625",
+      "num": 1,
+      "chance": 19
+     },
+     {
+      "item": "621",
+      "num": 1,
+      "chance": 23
+     },
+     {
+      "item": "158",
+      "num": 1,
+      "chance": 23
+     },
+     {
+      "item": "479",
+      "num": 1,
+      "chance": 23
+     }
+    ]
+   }
+  ]
+ },
+ "12864": {
+  "category": "story",
+  "no": "720015",
+  "star": 6,
+  "hr": 31,
+  "targets": [
+   {
+    "enemy": "-1083842944"
+   }
+  ],
+  "after": [
+   "-1069308800"
+  ],
+  "rewards": [
+   {
+    "table": "common",
+    "items": [
+     {
+      "item": "656",
+      "num": 1,
+      "chance": 31
+     },
+     {
+      "item": "625",
+      "num": 1,
+      "chance": 25
+     },
+     {
+      "item": "621",
+      "num": 1,
+      "chance": 15
+     },
+     {
+      "item": "158",
+      "num": 1,
+      "chance": 15
+     },
+     {
+      "item": "579",
+      "num": 1,
+      "chance": 7
+     },
+     {
+      "item": "62",
+      "num": 1,
+      "chance": 7
+     }
+    ]
+   }
+  ]
+ },
+ "10021": {
+  "category": "story",
+  "no": "720025",
+  "star": 6,
+  "hr": 31,
+  "targets": [
+   {
+    "enemy": "25"
+   }
+  ],
+  "after": [
+   "-1069308800"
+  ],
+  "rewards": [
+   {
+    "table": "common",
+    "items": [
+     {
+      "item": "656",
+      "num": 1,
+      "chance": 31
+     },
+     {
+      "item": "625",
+      "num": 1,
+      "chance": 25
+     },
+     {
+      "item": "621",
+      "num": 1,
+      "chance": 15
+     },
+     {
+      "item": "158",
+      "num": 1,
+      "chance": 15
+     },
+     {
+      "item": "579",
+      "num": 1,
+      "chance": 7
+     },
+     {
+      "item": "62",
+      "num": 1,
+      "chance": 7
+     }
+    ]
+   }
+  ]
+ },
+ "9340": {
+  "category": "story",
+  "no": "730015",
+  "star": 7,
+  "hr": 41,
+  "targets": [
+   {
+    "enemy": "-1363370496:extra"
+   }
+  ],
+  "after": [
+   "-285561312"
+  ],
+  "rewards": [
+   {
+    "table": "common",
+    "items": [
+     {
+      "item": "738",
+      "num": 1,
+      "chance": 10
+     },
+     {
+      "item": "490",
+      "num": 3,
+      "chance": 18
+     },
+     {
+      "item": "625",
+      "num": 1,
+      "chance": 25
+     },
+     {
+      "item": "654",
+      "num": 1,
+      "chance": 7
+     },
+     {
+      "item": "621",
+      "num": 1,
+      "chance": 15
+     },
+     {
+      "item": "158",
+      "num": 1,
+      "chance": 15
+     },
+     {
+      "item": "739",
+      "num": 1,
+      "chance": 10
+     }
+    ]
+   }
+  ]
+ },
+ "29336": {
+  "category": "story",
+  "no": "730025",
+  "star": 8,
+  "hr": 41,
+  "targets": [
+   {
+    "enemy": "21849"
+   }
+  ],
+  "after": [
+   "-285561312"
+  ],
+  "rewards": [
+   {
+    "table": "common",
+    "items": [
+     {
+      "item": "654",
+      "num": 1,
+      "chance": 13
+     },
+     {
+      "item": "625",
+      "num": 3,
+      "chance": 21
+     },
+     {
+      "item": "621",
+      "num": 2,
+      "chance": 23
+     },
+     {
+      "item": "158",
+      "num": 2,
+      "chance": 23
+     },
+     {
+      "item": "668",
+      "num": 1,
+      "chance": 20
+     }
+    ]
+   }
+  ]
+ },
+ "22363": {
+  "category": "story",
+  "no": "740025",
+  "star": 9,
+  "hr": 100,
+  "targets": [
+   {
+    "enemy": "13052"
+   }
+  ],
+  "after": [
+   "5967"
+  ],
+  "rewards": [
+   {
+    "table": "common",
+    "items": [
+     {
+      "item": "756",
+      "num": 3,
+      "chance": 10
+     },
+     {
+      "item": "822",
+      "num": 3,
+      "chance": 5
+     },
+     {
+      "item": "822",
+      "num": 2,
+      "chance": 18
+     },
+     {
+      "item": "822",
+      "num": 1,
+      "chance": 26
+     },
+     {
+      "item": "479",
+      "num": 3,
+      "chance": 24
+     },
+     {
+      "item": "654",
+      "num": 1,
+      "chance": 17
+     }
+    ]
+   }
+  ]
+ },
+ "-450694816": {
+  "category": "main",
+  "no": "001040"
+ },
+ "123371064": {
+  "category": "main",
+  "no": "001042"
+ },
+ "1481571968": {
+  "category": "main",
+  "no": "001045",
+  "rewards": [
+   {
+    "table": "common",
+    "items": [
+     {
+      "item": "26",
+      "num": 2,
+      "chance": 22
+     },
+     {
+      "item": "67",
+      "num": 2,
+      "chance": 22
+     },
+     {
+      "item": "57",
+      "num": 1,
+      "chance": 22
+     },
+     {
+      "item": "58",
+      "num": 1,
+      "chance": 22
+     },
+     {
+      "item": "13",
+      "num": 1,
+      "chance": 12
+     }
+    ]
+   }
+  ]
+ },
+ "2132823808": {
+  "category": "main",
+  "no": "001047"
+ },
+ "1646795392": {
+  "category": "main",
+  "no": "001060"
+ },
+ "1171489152": {
+  "category": "main",
+  "no": "001070"
+ },
+ "-535869024": {
+  "category": "main",
+  "no": "001075"
+ },
+ "1803528448": {
+  "category": "main",
+  "no": "001090"
+ },
+ "719854400": {
+  "category": "main",
+  "no": "001110"
+ },
+ "-1314245760": {
+  "category": "main",
+  "no": "002140"
+ },
+ "651233088": {
+  "category": "main",
+  "no": "002160"
+ },
+ "-670397824": {
+  "category": "main",
+  "no": "002170"
+ },
+ "-2030211840": {
+  "category": "main",
+  "no": "002180"
+ },
+ "1358510848": {
+  "category": "main",
+  "no": "003200"
+ },
+ "1698320896": {
+  "category": "main",
+  "no": "003220"
+ },
+ "-767532544": {
+  "category": "main",
+  "no": "003235"
+ },
+ "-2014552320": {
+  "category": "main",
+  "no": "003245"
+ },
+ "1624132736": {
+  "category": "main",
+  "no": "003255"
+ },
+ "-1627968640": {
+  "category": "main",
+  "no": "004260"
+ },
+ "-1639946368": {
+  "category": "main",
+  "no": "004280"
+ },
+ "-1360021376": {
+  "category": "main",
+  "no": "004300"
+ },
+ "-1025507072": {
+  "category": "main",
+  "no": "004315"
+ },
+ "-1716683904": {
+  "category": "main",
+  "no": "004325"
+ },
+ "-95911744": {
+  "category": "main",
+  "no": "005330"
+ },
+ "375991392": {
+  "category": "main",
+  "no": "005355"
+ },
+ "587708928": {
+  "category": "main",
+  "no": "005365"
+ },
+ "1386085888": {
+  "category": "main",
+  "no": "006010"
+ },
+ "19796": {
+  "category": "main",
+  "no": "006017"
+ },
+ "-223331952": {
+  "category": "main",
+  "no": "006020"
+ },
+ "3022": {
+  "category": "main",
+  "no": "006027"
+ },
+ "-282127296": {
+  "category": "main",
+  "no": "007030"
+ },
+ "931": {
+  "category": "main",
+  "no": "007037"
+ },
+ "794758976": {
+  "category": "main",
+  "no": "008040"
+ },
+ "2009542528": {
+  "category": "main",
+  "no": "008050"
+ },
+ "987710144": {
+  "category": "main",
+  "no": "008060"
+ },
+ "1872": {
+  "category": "main",
+  "no": "008067"
+ },
+ "-1434284800": {
+  "category": "main",
+  "no": "009070"
+ },
+ "-351740064": {
+  "category": "main",
+  "no": "009080"
+ },
+ "873697728": {
+  "category": "main",
+  "no": "009090"
+ },
+ "-1069308800": {
+  "category": "main",
+  "no": "010110"
+ },
+ "-285561312": {
+  "category": "main",
+  "no": "011120"
+ },
+ "388490080": {
+  "category": "side",
+  "no": "501010"
+ },
+ "2127093632": {
+  "category": "side",
+  "no": "501020"
+ },
+ "-688111936": {
+  "category": "side",
+  "no": "501030"
+ },
+ "1305073920": {
+  "category": "side",
+  "no": "501040"
+ },
+ "-487541568": {
+  "category": "side",
+  "no": "501050"
+ },
+ "781851328": {
+  "category": "side",
+  "no": "502010"
+ },
+ "1923435392": {
+  "category": "side",
+  "no": "502020"
+ },
+ "-986927168": {
+  "category": "side",
+  "no": "502030"
+ },
+ "-1183199744": {
+  "category": "side",
+  "no": "502040"
+ },
+ "308635616": {
+  "category": "side",
+  "no": "502050"
+ },
+ "-1551963136": {
+  "category": "side",
+  "no": "503010"
+ },
+ "-2142488704": {
+  "category": "side",
+  "no": "503020"
+ },
+ "-1962011520": {
+  "category": "side",
+  "no": "503030"
+ },
+ "-1963742336": {
+  "category": "side",
+  "no": "503040"
+ },
+ "1117307008": {
+  "category": "side",
+  "no": "503050"
+ },
+ "894754240": {
+  "category": "side",
+  "no": "503060"
+ },
+ "1615900544": {
+  "category": "side",
+  "no": "506010"
+ },
+ "1827008000": {
+  "category": "side",
+  "no": "506020"
+ },
+ "1518337664": {
+  "category": "side",
+  "no": "506050"
+ },
+ "459256192": {
+  "category": "side",
+  "no": "506060"
+ },
+ "-1946657408": {
+  "category": "side",
+  "no": "506070"
+ },
+ "-1074267392": {
+  "category": "side",
+  "no": "506090"
+ },
+ "-810774784": {
+  "category": "side",
+  "no": "506100"
+ },
+ "1172736640": {
+  "category": "side",
+  "no": "507010"
+ },
+ "814667328": {
+  "category": "side",
+  "no": "507020"
+ },
+ "-1418662528": {
+  "category": "side",
+  "no": "507040"
+ },
+ "358872544": {
+  "category": "side",
+  "no": "507050"
+ },
+ "-1712813184": {
+  "category": "side",
+  "no": "507060"
+ },
+ "912751488": {
+  "category": "side",
+  "no": "507070"
+ },
+ "569045248": {
+  "category": "side",
+  "no": "507080"
+ },
+ "1184100992": {
+  "category": "side",
+  "no": "508010"
+ },
+ "-329659168": {
+  "category": "side",
+  "no": "508020"
+ },
+ "171560208": {
+  "category": "side",
+  "no": "508030"
+ },
+ "814924800": {
+  "category": "side",
+  "no": "508040"
+ },
+ "-1756353152": {
+  "category": "side",
+  "no": "508050"
+ },
+ "422": {
+  "category": "side",
+  "no": "511000"
+ },
+ "17050": {
+  "category": "side",
+  "no": "512000"
+ },
+ "29933": {
+  "category": "side",
+  "no": "512001"
+ },
+ "4280": {
+  "category": "side",
+  "no": "514000"
+ },
+ "21097": {
+  "category": "side",
+  "no": "514001"
+ },
+ "16619": {
+  "category": "side",
+  "no": "515000"
+ },
+ "21091": {
+  "category": "main",
+  "no": "700010"
+ },
+ "22650": {
+  "category": "main",
+  "no": "700020"
+ },
+ "19179": {
+  "category": "main",
+  "no": "720010",
+  "rewards": [
+   {
+    "table": "common",
+    "items": [
+     {
+      "item": "656",
+      "num": 1,
+      "chance": 31
+     },
+     {
+      "item": "625",
+      "num": 1,
+      "chance": 25
+     },
+     {
+      "item": "621",
+      "num": 1,
+      "chance": 15
+     },
+     {
+      "item": "158",
+      "num": 1,
+      "chance": 15
+     },
+     {
+      "item": "579",
+      "num": 1,
+      "chance": 7
+     },
+     {
+      "item": "62",
+      "num": 1,
+      "chance": 7
+     }
+    ]
+   }
+  ]
+ },
+ "31315": {
+  "category": "main",
+  "no": "720020",
+  "rewards": [
+   {
+    "table": "common",
+    "items": [
+     {
+      "item": "656",
+      "num": 1,
+      "chance": 31
+     },
+     {
+      "item": "625",
+      "num": 1,
+      "chance": 25
+     },
+     {
+      "item": "621",
+      "num": 1,
+      "chance": 15
+     },
+     {
+      "item": "158",
+      "num": 1,
+      "chance": 15
+     },
+     {
+      "item": "579",
+      "num": 1,
+      "chance": 7
+     },
+     {
+      "item": "62",
+      "num": 1,
+      "chance": 7
+     }
+    ]
+   }
+  ]
+ },
+ "30114": {
+  "category": "main",
+  "no": "730010",
+  "rewards": [
+   {
+    "table": "common",
+    "items": [
+     {
+      "item": "738",
+      "num": 1,
+      "chance": 10
+     },
+     {
+      "item": "490",
+      "num": 3,
+      "chance": 18
+     },
+     {
+      "item": "625",
+      "num": 1,
+      "chance": 25
+     },
+     {
+      "item": "654",
+      "num": 1,
+      "chance": 7
+     },
+     {
+      "item": "621",
+      "num": 1,
+      "chance": 15
+     },
+     {
+      "item": "158",
+      "num": 1,
+      "chance": 15
+     },
+     {
+      "item": "739",
+      "num": 1,
+      "chance": 10
+     }
+    ]
+   }
+  ]
+ },
+ "7044": {
+  "category": "main",
+  "no": "730020",
+  "rewards": [
+   {
+    "table": "common",
+    "items": [
+     {
+      "item": "654",
+      "num": 1,
+      "chance": 13
+     },
+     {
+      "item": "625",
+      "num": 3,
+      "chance": 21
+     },
+     {
+      "item": "621",
+      "num": 2,
+      "chance": 23
+     },
+     {
+      "item": "158",
+      "num": 2,
+      "chance": 23
+     },
+     {
+      "item": "668",
+      "num": 1,
+      "chance": 20
+     }
+    ]
+   }
+  ]
+ },
+ "5967": {
+  "category": "main",
+  "no": "740010"
+ },
+ "23113": {
+  "category": "main",
+  "no": "740020"
+ },
+ "-1882992256": {
+  "category": "online",
+  "rewards": [
+   {
+    "table": "common",
+    "items": [
+     {
+      "item": "656",
+      "num": 2,
+      "chance": 24
+     },
+     {
+      "item": "625",
+      "num": 1,
+      "chance": 30
+     },
+     {
+      "item": "621",
+      "num": 2,
+      "chance": 13
+     },
+     {
+      "item": "158",
+      "num": 2,
+      "chance": 13
+     },
+     {
+      "item": "600",
+      "num": 2,
+      "chance": 20
+     }
+    ]
+   }
+  ]
+ },
+ "1158": {
+  "category": "online",
+  "rewards": [
+   {
+    "table": "common",
+    "items": [
+     {
+      "item": "625",
+      "num": 1,
+      "chance": 30
+     },
+     {
+      "item": "621",
+      "num": 1,
+      "chance": 15
+     },
+     {
+      "item": "158",
+      "num": 1,
+      "chance": 15
+     },
+     {
+      "item": "160",
+      "num": 1,
+      "chance": 16
+     },
+     {
+      "item": "660",
+      "num": 1,
+      "chance": 10
+     },
+     {
+      "item": "178",
+      "num": 1,
+      "chance": 14
+     }
+    ]
+   }
+  ]
+ },
+ "1260": {
+  "category": "online",
+  "rewards": [
+   {
+    "table": "common",
+    "items": [
+     {
+      "item": "826",
+      "num": 1,
+      "chance": 17
+     },
+     {
+      "item": "823",
+      "num": 3,
+      "chance": 10
+     },
+     {
+      "item": "823",
+      "num": 2,
+      "chance": 33
+     },
+     {
+      "item": "761",
+      "num": 1,
+      "chance": 18
+     },
+     {
+      "item": "479",
+      "num": 5,
+      "chance": 8
+     },
+     {
+      "item": "654",
+      "num": 2,
+      "chance": 14
+     }
+    ]
+   }
+  ]
+ },
+ "1288": {
+  "category": "online",
+  "rewards": [
+   {
+    "table": "common",
+    "items": [
+     {
+      "item": "625",
+      "num": 3,
+      "chance": 5
+     },
+     {
+      "item": "625",
+      "num": 2,
+      "chance": 20
+     },
+     {
+      "item": "625",
+      "num": 1,
+      "chance": 25
+     },
+     {
+      "item": "621",
+      "num": 1,
+      "chance": 16
+     },
+     {
+      "item": "158",
+      "num": 1,
+      "chance": 16
+     },
+     {
+      "item": "160",
+      "num": 1,
+      "chance": 10
+     },
+     {
+      "item": "660",
+      "num": 1,
+      "chance": 8
+     }
+    ]
+   }
+  ]
+ },
+ "1935": {
+  "category": "online",
+  "rewards": [
+   {
+    "table": "common",
+    "items": [
+     {
+      "item": "771",
+      "num": 1,
+      "chance": 8
+     },
+     {
+      "item": "655",
+      "num": 3,
+      "chance": 15
+     },
+     {
+      "item": "624",
+      "num": 3,
+      "chance": 24
+     },
+     {
+      "item": "619",
+      "num": 2,
+      "chance": 15
+     },
+     {
+      "item": "156",
+      "num": 2,
+      "chance": 15
+     },
+     {
+      "item": "600",
+      "num": 3,
+      "chance": 18
+     },
+     {
+      "item": "811",
+      "num": 1,
+      "chance": 5
+     }
+    ]
+   }
+  ]
+ },
+ "2444": {
+  "category": "online",
+  "rewards": [
+   {
+    "table": "common",
+    "items": [
+     {
+      "item": "160",
+      "num": 2,
+      "chance": 10
+     },
+     {
+      "item": "625",
+      "num": 2,
+      "chance": 17
+     },
+     {
+      "item": "160",
+      "num": 1,
+      "chance": 38
+     },
+     {
+      "item": "160",
+      "num": 3,
+      "chance": 5
+     },
+     {
+      "item": "621",
+      "num": 1,
+      "chance": 11
+     },
+     {
+      "item": "158",
+      "num": 1,
+      "chance": 11
+     },
+     {
+      "item": "660",
+      "num": 1,
+      "chance": 8
+     }
+    ]
+   }
+  ]
+ },
+ "2622": {
+  "category": "online",
+  "rewards": [
+   {
+    "table": "common",
+    "items": [
+     {
+      "item": "158",
+      "num": 2,
+      "chance": 6
+     },
+     {
+      "item": "625",
+      "num": 1,
+      "chance": 16
+     },
+     {
+      "item": "157",
+      "num": 1,
+      "chance": 25
+     },
+     {
+      "item": "157",
+      "num": 2,
+      "chance": 8
+     },
+     {
+      "item": "158",
+      "num": 1,
+      "chance": 21
+     },
+     {
+      "item": "160",
+      "num": 1,
+      "chance": 16
+     },
+     {
+      "item": "660",
+      "num": 1,
+      "chance": 8
+     }
+    ]
+   }
+  ]
+ },
+ "2774": {
+  "category": "online",
+  "rewards": [
+   {
+    "table": "common",
+    "items": [
+     {
+      "item": "791",
+      "num": 1,
+      "chance": 8
+     },
+     {
+      "item": "655",
+      "num": 1,
+      "chance": 20
+     },
+     {
+      "item": "624",
+      "num": 1,
+      "chance": 25
+     },
+     {
+      "item": "619",
+      "num": 1,
+      "chance": 15
+     },
+     {
+      "item": "156",
+      "num": 1,
+      "chance": 15
+     },
+     {
+      "item": "651",
+      "num": 1,
+      "chance": 14
+     },
+     {
+      "item": "652",
+      "num": 1,
+      "chance": 3
+     }
+    ]
+   }
+  ]
+ },
+ "4637": {
+  "category": "online",
+  "rewards": [
+   {
+    "table": "common",
+    "items": [
+     {
+      "item": "772",
+      "num": 1,
+      "chance": 8
+     },
+     {
+      "item": "661",
+      "num": 1,
+      "chance": 10
+     },
+     {
+      "item": "625",
+      "num": 1,
+      "chance": 20
+     },
+     {
+      "item": "654",
+      "num": 1,
+      "chance": 7
+     },
+     {
+      "item": "621",
+      "num": 1,
+      "chance": 10
+     },
+     {
+      "item": "158",
+      "num": 1,
+      "chance": 10
+     },
+     {
+      "item": "479",
+      "num": 1,
+      "chance": 10
+     },
+     {
+      "item": "535",
+      "num": 3,
+      "chance": 25
+     }
+    ]
+   }
+  ]
+ },
+ "5851": {
+  "category": "online",
+  "rewards": [
+   {
+    "table": "common",
+    "items": [
+     {
+      "item": "762",
+      "num": 1,
+      "chance": 8
+     },
+     {
+      "item": "826",
+      "num": 1,
+      "chance": 17
+     },
+     {
+      "item": "826",
+      "num": 2,
+      "chance": 10
+     },
+     {
+      "item": "823",
+      "num": 3,
+      "chance": 18
+     },
+     {
+      "item": "823",
+      "num": 2,
+      "chance": 30
+     },
+     {
+      "item": "654",
+      "num": 2,
+      "chance": 10
+     },
+     {
+      "item": "479",
+      "num": 5,
+      "chance": 7
+     }
+    ]
+   }
+  ]
+ },
+ "6139": {
+  "category": "online",
+  "rewards": [
+   {
+    "table": "common",
+    "items": [
+     {
+      "item": "822",
+      "num": 3,
+      "chance": 1
+     },
+     {
+      "item": "822",
+      "num": 1,
+      "chance": 17
+     },
+     {
+      "item": "625",
+      "num": 2,
+      "chance": 20
+     },
+     {
+      "item": "654",
+      "num": 1,
+      "chance": 5
+     },
+     {
+      "item": "669",
+      "num": 1,
+      "chance": 8
+     },
+     {
+      "item": "668",
+      "num": 1,
+      "chance": 12
+     },
+     {
+      "item": "667",
+      "num": 1,
+      "chance": 17
+     },
+     {
+      "item": "666",
+      "num": 3,
+      "chance": 10
+     },
+     {
+      "item": "625",
+      "num": 1,
+      "chance": 10
+     }
+    ]
+   }
+  ]
+ },
+ "6472": {
+  "category": "online",
+  "rewards": [
+   {
+    "table": "common",
+    "items": [
+     {
+      "item": "708",
+      "num": 1,
+      "chance": 8
+     },
+     {
+      "item": "655",
+      "num": 1,
+      "chance": 21
+     },
+     {
+      "item": "624",
+      "num": 1,
+      "chance": 25
+     },
+     {
+      "item": "619",
+      "num": 1,
+      "chance": 16
+     },
+     {
+      "item": "156",
+      "num": 1,
+      "chance": 16
+     },
+     {
+      "item": "594",
+      "num": 2,
+      "chance": 14
+     }
+    ]
+   }
+  ]
+ },
+ "6546": {
+  "category": "online",
+  "rewards": [
+   {
+    "table": "common",
+    "items": [
+     {
+      "item": "792",
+      "num": 1,
+      "chance": 8
+     },
+     {
+      "item": "665",
+      "num": 1,
+      "chance": 20
+     },
+     {
+      "item": "608",
+      "num": 1,
+      "chance": 10
+     },
+     {
+      "item": "624",
+      "num": 2,
+      "chance": 20
+     },
+     {
+      "item": "620",
+      "num": 1,
+      "chance": 16
+     },
+     {
+      "item": "157",
+      "num": 1,
+      "chance": 16
+     },
+     {
+      "item": "598",
+      "num": 2,
+      "chance": 10
+     }
+    ]
+   }
+  ]
+ },
+ "6959": {
+  "category": "online",
+  "rewards": [
+   {
+    "table": "common",
+    "items": [
+     {
+      "item": "479",
+      "num": 2,
+      "chance": 10
+     },
+     {
+      "item": "625",
+      "num": 2,
+      "chance": 12
+     },
+     {
+      "item": "479",
+      "num": 1,
+      "chance": 38
+     },
+     {
+      "item": "479",
+      "num": 3,
+      "chance": 5
+     },
+     {
+      "item": "439",
+      "num": 2,
+      "chance": 20
+     },
+     {
+      "item": "661",
+      "num": 1,
+      "chance": 10
+     },
+     {
+      "item": "654",
+      "num": 1,
+      "chance": 5
+     }
+    ]
+   }
+  ]
+ },
+ "7511": {
+  "category": "online",
+  "rewards": [
+   {
+    "table": "common",
+    "items": [
+     {
+      "item": "796",
+      "num": 1,
+      "chance": 8
+     },
+     {
+      "item": "660",
+      "num": 1,
+      "chance": 10
+     },
+     {
+      "item": "625",
+      "num": 1,
+      "chance": 26
+     },
+     {
+      "item": "621",
+      "num": 1,
+      "chance": 15
+     },
+     {
+      "item": "158",
+      "num": 1,
+      "chance": 15
+     },
+     {
+      "item": "160",
+      "num": 1,
+      "chance": 10
+     },
+     {
+      "item": "435",
+      "num": 1,
+      "chance": 10
+     },
+     {
+      "item": "436",
+      "num": 1,
+      "chance": 6
+     }
+    ]
+   }
+  ]
+ },
+ "8472": {
+  "category": "online",
+  "rewards": [
+   {
+    "table": "common",
+    "items": [
+     {
+      "item": "761",
+      "num": 1,
+      "chance": 11
+     },
+     {
+      "item": "654",
+      "num": 2,
+      "chance": 12
+     },
+     {
+      "item": "822",
+      "num": 3,
+      "chance": 5
+     },
+     {
+      "item": "822",
+      "num": 2,
+      "chance": 20
+     },
+     {
+      "item": "822",
+      "num": 1,
+      "chance": 29
+     },
+     {
+      "item": "621",
+      "num": 3,
+      "chance": 12
+     },
+     {
+      "item": "158",
+      "num": 3,
+      "chance": 11
+     }
+    ]
+   }
+  ]
+ },
+ "9413": {
+  "category": "online",
+  "rewards": [
+   {
+    "table": "common",
+    "items": [
+     {
+      "item": "822",
+      "num": 3,
+      "chance": 1
+     },
+     {
+      "item": "822",
+      "num": 1,
+      "chance": 17
+     },
+     {
+      "item": "625",
+      "num": 2,
+      "chance": 20
+     },
+     {
+      "item": "654",
+      "num": 1,
+      "chance": 5
+     },
+     {
+      "item": "669",
+      "num": 1,
+      "chance": 8
+     },
+     {
+      "item": "668",
+      "num": 1,
+      "chance": 12
+     },
+     {
+      "item": "667",
+      "num": 1,
+      "chance": 17
+     },
+     {
+      "item": "666",
+      "num": 3,
+      "chance": 10
+     },
+     {
+      "item": "625",
+      "num": 1,
+      "chance": 10
+     }
+    ]
+   }
+  ]
+ },
+ "10650": {
+  "category": "online",
+  "rewards": [
+   {
+    "table": "common",
+    "items": [
+     {
+      "item": "758",
+      "num": 1,
+      "chance": 8
+     },
+     {
+      "item": "625",
+      "num": 2,
+      "chance": 22
+     },
+     {
+      "item": "654",
+      "num": 1,
+      "chance": 8
+     },
+     {
+      "item": "621",
+      "num": 2,
+      "chance": 22
+     },
+     {
+      "item": "158",
+      "num": 2,
+      "chance": 22
+     },
+     {
+      "item": "479",
+      "num": 2,
+      "chance": 18
+     }
+    ]
+   }
+  ]
+ },
+ "10722": {
+  "category": "online",
+  "rewards": [
+   {
+    "table": "common",
+    "items": [
+     {
+      "item": "760",
+      "num": 1,
+      "chance": 8
+     },
+     {
+      "item": "625",
+      "num": 3,
+      "chance": 16
+     },
+     {
+      "item": "654",
+      "num": 1,
+      "chance": 12
+     },
+     {
+      "item": "669",
+      "num": 1,
+      "chance": 12
+     },
+     {
+      "item": "822",
+      "num": 1,
+      "chance": 35
+     },
+     {
+      "item": "822",
+      "num": 3,
+      "chance": 5
+     },
+     {
+      "item": "479",
+      "num": 3,
+      "chance": 12
+     }
+    ]
+   }
+  ]
+ },
+ "11769": {
+  "category": "online",
+  "rewards": [
+   {
+    "table": "common",
+    "items": [
+     {
+      "item": "823",
+      "num": 2,
+      "chance": 5
+     },
+     {
+      "item": "823",
+      "num": 1,
+      "chance": 20
+     },
+     {
+      "item": "758",
+      "num": 1,
+      "chance": 20
+     },
+     {
+      "item": "826",
+      "num": 1,
+      "chance": 25
+     },
+     {
+      "item": "479",
+      "num": 5,
+      "chance": 10
+     },
+     {
+      "item": "654",
+      "num": 1,
+      "chance": 20
+     }
+    ]
+   }
+  ]
+ },
+ "12308": {
+  "category": "online",
+  "rewards": [
+   {
+    "table": "common",
+    "items": [
+     {
+      "item": "767",
+      "num": 1,
+      "chance": 8
+     },
+     {
+      "item": "624",
+      "num": 2,
+      "chance": 23
+     },
+     {
+      "item": "619",
+      "num": 2,
+      "chance": 18
+     },
+     {
+      "item": "156",
+      "num": 2,
+      "chance": 18
+     },
+     {
+      "item": "535",
+      "num": 2,
+      "chance": 30
+     },
+     {
+      "item": "579",
+      "num": 1,
+      "chance": 3
+     }
+    ]
+   }
+  ]
+ },
+ "12874": {
+  "category": "online",
+  "rewards": [
+   {
+    "table": "common",
+    "items": [
+     {
+      "item": "764",
+      "num": 1,
+      "chance": 10
+     },
+     {
+      "item": "224",
+      "num": 1,
+      "chance": 15
+     },
+     {
+      "item": "624",
+      "num": 1,
+      "chance": 20
+     },
+     {
+      "item": "619",
+      "num": 1,
+      "chance": 25
+     },
+     {
+      "item": "156",
+      "num": 1,
+      "chance": 25
+     },
+     {
+      "item": "230",
+      "num": 1,
+      "chance": 5
+     }
+    ]
+   }
+  ]
+ },
+ "14082": {
+  "category": "online",
+  "rewards": [
+   {
+    "table": "common",
+    "items": [
+     {
+      "item": "823",
+      "num": 2,
+      "chance": 5
+     },
+     {
+      "item": "823",
+      "num": 1,
+      "chance": 20
+     },
+     {
+      "item": "759",
+      "num": 1,
+      "chance": 20
+     },
+     {
+      "item": "826",
+      "num": 1,
+      "chance": 25
+     },
+     {
+      "item": "479",
+      "num": 5,
+      "chance": 10
+     },
+     {
+      "item": "654",
+      "num": 1,
+      "chance": 20
+     }
+    ]
+   }
+  ]
+ },
+ "14108": {
+  "category": "online",
+  "rewards": [
+   {
+    "table": "common",
+    "items": [
+     {
+      "item": "830",
+      "num": 1,
+      "chance": 8
+     },
+     {
+      "item": "661",
+      "num": 1,
+      "chance": 18
+     },
+     {
+      "item": "654",
+      "num": 1,
+      "chance": 16
+     },
+     {
+      "item": "621",
+      "num": 3,
+      "chance": 15
+     },
+     {
+      "item": "158",
+      "num": 3,
+      "chance": 15
+     },
+     {
+      "item": "479",
+      "num": 3,
+      "chance": 18
+     },
+     {
+      "item": "351",
+      "num": 1,
+      "chance": 5
+     },
+     {
+      "item": "736",
+      "num": 1,
+      "chance": 5
+     }
+    ]
+   }
+  ]
+ },
+ "14433": {
+  "category": "online",
+  "rewards": [
+   {
+    "table": "common",
+    "items": [
+     {
+      "item": "802",
+      "num": 1,
+      "chance": 8
+     },
+     {
+      "item": "661",
+      "num": 1,
+      "chance": 15
+     },
+     {
+      "item": "625",
+      "num": 3,
+      "chance": 25
+     },
+     {
+      "item": "654",
+      "num": 1,
+      "chance": 12
+     },
+     {
+      "item": "646",
+      "num": 1,
+      "chance": 5
+     },
+     {
+      "item": "114",
+      "num": 3,
+      "chance": 35
+     }
+    ]
+   }
+  ]
+ },
+ "15098": {
+  "category": "online",
+  "rewards": [
+   {
+    "table": "common",
+    "items": [
+     {
+      "item": "800",
+      "num": 1,
+      "chance": 12
+     },
+     {
+      "item": "661",
+      "num": 1,
+      "chance": 15
+     },
+     {
+      "item": "621",
+      "num": 2,
+      "chance": 10
+     },
+     {
+      "item": "158",
+      "num": 2,
+      "chance": 10
+     },
+     {
+      "item": "625",
+      "num": 3,
+      "chance": 16
+     },
+     {
+      "item": "654",
+      "num": 1,
+      "chance": 12
+     },
+     {
+      "item": "537",
+      "num": 5,
+      "chance": 20
+     },
+     {
+      "item": "37",
+      "num": 1,
+      "chance": 5
+     }
+    ]
+   }
+  ]
+ },
+ "16365": {
+  "category": "online",
+  "rewards": [
+   {
+    "table": "common",
+    "items": [
+     {
+      "item": "822",
+      "num": 3,
+      "chance": 1
+     },
+     {
+      "item": "822",
+      "num": 1,
+      "chance": 17
+     },
+     {
+      "item": "625",
+      "num": 2,
+      "chance": 20
+     },
+     {
+      "item": "654",
+      "num": 1,
+      "chance": 5
+     },
+     {
+      "item": "669",
+      "num": 1,
+      "chance": 8
+     },
+     {
+      "item": "668",
+      "num": 1,
+      "chance": 12
+     },
+     {
+      "item": "667",
+      "num": 1,
+      "chance": 17
+     },
+     {
+      "item": "666",
+      "num": 3,
+      "chance": 10
+     },
+     {
+      "item": "625",
+      "num": 1,
+      "chance": 10
+     }
+    ]
+   }
+  ]
+ },
+ "16553": {
+  "category": "online",
+  "rewards": [
+   {
+    "table": "common",
+    "items": [
+     {
+      "item": "758",
+      "num": 1,
+      "chance": 8
+     },
+     {
+      "item": "625",
+      "num": 2,
+      "chance": 22
+     },
+     {
+      "item": "654",
+      "num": 1,
+      "chance": 8
+     },
+     {
+      "item": "621",
+      "num": 2,
+      "chance": 22
+     },
+     {
+      "item": "158",
+      "num": 2,
+      "chance": 22
+     },
+     {
+      "item": "479",
+      "num": 2,
+      "chance": 18
+     }
+    ]
+   }
+  ]
+ },
+ "17200": {
+  "category": "online",
+  "rewards": [
+   {
+    "table": "common",
+    "items": [
+     {
+      "item": "794",
+      "num": 1,
+      "chance": 8
+     },
+     {
+      "item": "625",
+      "num": 1,
+      "chance": 23
+     },
+     {
+      "item": "621",
+      "num": 1,
+      "chance": 15
+     },
+     {
+      "item": "158",
+      "num": 1,
+      "chance": 15
+     },
+     {
+      "item": "490",
+      "num": 3,
+      "chance": 20
+     },
+     {
+      "item": "809",
+      "num": 1,
+      "chance": 5
+     },
+     {
+      "item": "579",
+      "num": 1,
+      "chance": 7
+     },
+     {
+      "item": "62",
+      "num": 1,
+      "chance": 7
+     }
+    ]
+   }
+  ]
+ },
+ "17840": {
+  "category": "online",
+  "rewards": [
+   {
+    "table": "common",
+    "items": [
+     {
+      "item": "618",
+      "num": 1,
+      "chance": 8
+     },
+     {
+      "item": "655",
+      "num": 1,
+      "chance": 21
+     },
+     {
+      "item": "624",
+      "num": 1,
+      "chance": 25
+     },
+     {
+      "item": "619",
+      "num": 1,
+      "chance": 16
+     },
+     {
+      "item": "156",
+      "num": 1,
+      "chance": 16
+     },
+     {
+      "item": "594",
+      "num": 2,
+      "chance": 14
+     }
+    ]
+   }
+  ]
+ },
+ "18912": {
+  "category": "online",
+  "rewards": [
+   {
+    "table": "common",
+    "items": [
+     {
+      "item": "780",
+      "num": 1,
+      "chance": 8
+     },
+     {
+      "item": "655",
+      "num": 3,
+      "chance": 20
+     },
+     {
+      "item": "624",
+      "num": 3,
+      "chance": 20
+     },
+     {
+      "item": "619",
+      "num": 2,
+      "chance": 15
+     },
+     {
+      "item": "156",
+      "num": 2,
+      "chance": 15
+     },
+     {
+      "item": "55",
+      "num": 5,
+      "chance": 17
+     },
+     {
+      "item": "646",
+      "num": 1,
+      "chance": 5
+     }
+    ]
+   }
+  ]
+ },
+ "19321": {
+  "category": "online",
+  "rewards": [
+   {
+    "table": "common",
+    "items": [
+     {
+      "item": "776",
+      "num": 1,
+      "chance": 8
+     },
+     {
+      "item": "654",
+      "num": 1,
+      "chance": 12
+     },
+     {
+      "item": "661",
+      "num": 1,
+      "chance": 15
+     },
+     {
+      "item": "439",
+      "num": 2,
+      "chance": 25
+     },
+     {
+      "item": "556",
+      "num": 1,
+      "chance": 17
+     },
+     {
+      "item": "406",
+      "num": 1,
+      "chance": 17
+     },
+     {
+      "item": "560",
+      "num": 1,
+      "chance": 3
+     },
+     {
+      "item": "705",
+      "num": 1,
+      "chance": 3
+     }
+    ]
+   }
+  ]
+ },
+ "19880": {
+  "category": "online",
+  "rewards": [
+   {
+    "table": "common",
+    "items": [
+     {
+      "item": "654",
+      "num": 2,
+      "chance": 5
+     },
+     {
+      "item": "654",
+      "num": 1,
+      "chance": 15
+     },
+     {
+      "item": "625",
+      "num": 3,
+      "chance": 22
+     },
+     {
+      "item": "625",
+      "num": 2,
+      "chance": 23
+     },
+     {
+      "item": "625",
+      "num": 1,
+      "chance": 25
+     },
+     {
+      "item": "661",
+      "num": 1,
+      "chance": 10
+     }
+    ]
+   }
+  ]
+ },
+ "20485": {
+  "category": "online",
+  "rewards": [
+   {
+    "table": "common",
+    "items": [
+     {
+      "item": "775",
+      "num": 1,
+      "chance": 8
+     },
+     {
+      "item": "661",
+      "num": 1,
+      "chance": 15
+     },
+     {
+      "item": "654",
+      "num": 1,
+      "chance": 13
+     },
+     {
+      "item": "621",
+      "num": 2,
+      "chance": 12
+     },
+     {
+      "item": "158",
+      "num": 2,
+      "chance": 12
+     },
+     {
+      "item": "238",
+      "num": 1,
+      "chance": 5
+     },
+     {
+      "item": "579",
+      "num": 1,
+      "chance": 10
+     },
+     {
+      "item": "479",
+      "num": 2,
+      "chance": 20
+     },
+     {
+      "item": "653",
+      "num": 1,
+      "chance": 5
+     }
+    ]
+   }
+  ]
+ },
+ "20766": {
+  "category": "online",
+  "rewards": [
+   {
+    "table": "common",
+    "items": [
+     {
+      "item": "797",
+      "num": 1,
+      "chance": 8
+     },
+     {
+      "item": "570",
+      "num": 2,
+      "chance": 18
+     },
+     {
+      "item": "625",
+      "num": 2,
+      "chance": 25
+     },
+     {
+      "item": "621",
+      "num": 1,
+      "chance": 10
+     },
+     {
+      "item": "158",
+      "num": 1,
+      "chance": 10
+     },
+     {
+      "item": "418",
+      "num": 3,
+      "chance": 21
+     },
+     {
+      "item": "654",
+      "num": 1,
+      "chance": 8
+     }
+    ]
+   }
+  ]
+ },
+ "21615": {
+  "category": "online",
+  "rewards": [
+   {
+    "table": "common",
+    "items": [
+     {
+      "item": "765",
+      "num": 1,
+      "chance": 8
+     },
+     {
+      "item": "625",
+      "num": 1,
+      "chance": 21
+     },
+     {
+      "item": "621",
+      "num": 1,
+      "chance": 15
+     },
+     {
+      "item": "158",
+      "num": 1,
+      "chance": 15
+     },
+     {
+      "item": "160",
+      "num": 2,
+      "chance": 16
+     },
+     {
+      "item": "660",
+      "num": 1,
+      "chance": 8
+     },
+     {
+      "item": "579",
+      "num": 1,
+      "chance": 7
+     },
+     {
+      "item": "62",
+      "num": 1,
+      "chance": 7
+     },
+     {
+      "item": "654",
+      "num": 1,
+      "chance": 3
+     }
+    ]
+   }
+  ]
+ },
+ "23073": {
+  "category": "online",
+  "rewards": [
+   {
+    "table": "common",
+    "items": [
+     {
+      "item": "768",
+      "num": 1,
+      "chance": 8
+     },
+     {
+      "item": "624",
+      "num": 3,
+      "chance": 28
+     },
+     {
+      "item": "620",
+      "num": 2,
+      "chance": 20
+     },
+     {
+      "item": "157",
+      "num": 2,
+      "chance": 20
+     },
+     {
+      "item": "159",
+      "num": 2,
+      "chance": 16
+     },
+     {
+      "item": "659",
+      "num": 1,
+      "chance": 8
+     }
+    ]
+   }
+  ]
+ },
+ "23137": {
+  "category": "online",
+  "rewards": [
+   {
+    "table": "common",
+    "items": [
+     {
+      "item": "836",
+      "num": 1,
+      "chance": 10
+     },
+     {
+      "item": "661",
+      "num": 2,
+      "chance": 20
+     },
+     {
+      "item": "660",
+      "num": 3,
+      "chance": 22
+     },
+     {
+      "item": "659",
+      "num": 3,
+      "chance": 25
+     },
+     {
+      "item": "479",
+      "num": 5,
+      "chance": 10
+     },
+     {
+      "item": "654",
+      "num": 3,
+      "chance": 13
+     }
+    ]
+   }
+  ]
+ },
+ "23167": {
+  "category": "online",
+  "rewards": [
+   {
+    "table": "common",
+    "items": [
+     {
+      "item": "769",
+      "num": 1,
+      "chance": 8
+     },
+     {
+      "item": "654",
+      "num": 1,
+      "chance": 8
+     },
+     {
+      "item": "479",
+      "num": 1,
+      "chance": 23
+     },
+     {
+      "item": "661",
+      "num": 1,
+      "chance": 15
+     },
+     {
+      "item": "579",
+      "num": 1,
+      "chance": 12
+     },
+     {
+      "item": "581",
+      "num": 1,
+      "chance": 12
+     },
+     {
+      "item": "669",
+      "num": 1,
+      "chance": 22
+     }
+    ]
+   }
+  ]
+ },
+ "23324": {
+  "category": "online",
+  "rewards": [
+   {
+    "table": "common",
+    "items": [
+     {
+      "item": "822",
+      "num": 3,
+      "chance": 1
+     },
+     {
+      "item": "822",
+      "num": 1,
+      "chance": 17
+     },
+     {
+      "item": "625",
+      "num": 2,
+      "chance": 20
+     },
+     {
+      "item": "654",
+      "num": 1,
+      "chance": 5
+     },
+     {
+      "item": "669",
+      "num": 1,
+      "chance": 8
+     },
+     {
+      "item": "668",
+      "num": 1,
+      "chance": 12
+     },
+     {
+      "item": "667",
+      "num": 1,
+      "chance": 17
+     },
+     {
+      "item": "439",
+      "num": 2,
+      "chance": 20
+     }
+    ]
+   }
+  ]
+ },
+ "23478": {
+  "category": "online",
+  "rewards": [
+   {
+    "table": "common",
+    "items": [
+     {
+      "item": "213",
+      "num": 1,
+      "chance": 10
+     },
+     {
+      "item": "215",
+      "num": 1,
+      "chance": 10
+     },
+     {
+      "item": "217",
+      "num": 1,
+      "chance": 10
+     },
+     {
+      "item": "219",
+      "num": 1,
+      "chance": 10
+     },
+     {
+      "item": "221",
+      "num": 1,
+      "chance": 10
+     },
+     {
+      "item": "625",
+      "num": 1,
+      "chance": 22
+     },
+     {
+      "item": "160",
+      "num": 1,
+      "chance": 15
+     },
+     {
+      "item": "646",
+      "num": 1,
+      "chance": 5
+     },
+     {
+      "item": "660",
+      "num": 1,
+      "chance": 8
+     }
+    ]
+   }
+  ]
+ },
+ "23800": {
+  "category": "online",
+  "rewards": [
+   {
+    "table": "common",
+    "items": [
+     {
+      "item": "756",
+      "num": 5,
+      "chance": 30
+     },
+     {
+      "item": "826",
+      "num": 1,
+      "chance": 20
+     },
+     {
+      "item": "823",
+      "num": 2,
+      "chance": 30
+     },
+     {
+      "item": "654",
+      "num": 1,
+      "chance": 17
+     },
+     {
+      "item": "754",
+      "num": 1,
+      "chance": 3
+     }
+    ]
+   }
+  ]
+ },
+ "24440": {
+  "category": "online",
+  "rewards": [
+   {
+    "table": "common",
+    "items": [
+     {
+      "item": "761",
+      "num": 1,
+      "chance": 11
+     },
+     {
+      "item": "654",
+      "num": 2,
+      "chance": 12
+     },
+     {
+      "item": "822",
+      "num": 3,
+      "chance": 5
+     },
+     {
+      "item": "822",
+      "num": 2,
+      "chance": 20
+     },
+     {
+      "item": "822",
+      "num": 1,
+      "chance": 29
+     },
+     {
+      "item": "621",
+      "num": 3,
+      "chance": 12
+     },
+     {
+      "item": "158",
+      "num": 3,
+      "chance": 11
+     }
+    ]
+   }
+  ]
+ },
+ "24485": {
+  "category": "online",
+  "rewards": [
+   {
+    "table": "common",
+    "items": [
+     {
+      "item": "823",
+      "num": 3,
+      "chance": 1
+     },
+     {
+      "item": "823",
+      "num": 2,
+      "chance": 12
+     },
+     {
+      "item": "823",
+      "num": 1,
+      "chance": 30
+     },
+     {
+      "item": "826",
+      "num": 1,
+      "chance": 23
+     },
+     {
+      "item": "826",
+      "num": 2,
+      "chance": 7
+     },
+     {
+      "item": "479",
+      "num": 5,
+      "chance": 10
+     },
+     {
+      "item": "654",
+      "num": 2,
+      "chance": 17
+     }
+    ]
+   }
+  ]
+ },
+ "24750": {
+  "category": "online",
+  "rewards": [
+   {
+    "table": "common",
+    "items": [
+     {
+      "item": "801",
+      "num": 1,
+      "chance": 8
+     },
+     {
+      "item": "661",
+      "num": 1,
+      "chance": 15
+     },
+     {
+      "item": "654",
+      "num": 1,
+      "chance": 12
+     },
+     {
+      "item": "631",
+      "num": 1,
+      "chance": 20
+     },
+     {
+      "item": "215",
+      "num": 1,
+      "chance": 12
+     },
+     {
+      "item": "216",
+      "num": 1,
+      "chance": 5
+     },
+     {
+      "item": "243",
+      "num": 1,
+      "chance": 15
+     },
+     {
+      "item": "244",
+      "num": 1,
+      "chance": 10
+     },
+     {
+      "item": "245",
+      "num": 1,
+      "chance": 3
+     }
+    ]
+   }
+  ]
+ },
+ "25011": {
+  "category": "online",
+  "rewards": [
+   {
+    "table": "common",
+    "items": [
+     {
+      "item": "759",
+      "num": 1,
+      "chance": 8
+     },
+     {
+      "item": "625",
+      "num": 3,
+      "chance": 26
+     },
+     {
+      "item": "654",
+      "num": 1,
+      "chance": 8
+     },
+     {
+      "item": "621",
+      "num": 2,
+      "chance": 21
+     },
+     {
+      "item": "158",
+      "num": 2,
+      "chance": 21
+     },
+     {
+      "item": "479",
+      "num": 2,
+      "chance": 16
+     }
+    ]
+   }
+  ]
+ },
+ "25140": {
+  "category": "online",
+  "rewards": [
+   {
+    "table": "common",
+    "items": [
+     {
+      "item": "759",
+      "num": 1,
+      "chance": 8
+     },
+     {
+      "item": "625",
+      "num": 3,
+      "chance": 26
+     },
+     {
+      "item": "654",
+      "num": 1,
+      "chance": 8
+     },
+     {
+      "item": "621",
+      "num": 2,
+      "chance": 21
+     },
+     {
+      "item": "158",
+      "num": 2,
+      "chance": 21
+     },
+     {
+      "item": "479",
+      "num": 2,
+      "chance": 16
+     }
+    ]
+   }
+  ]
+ },
+ "25425": {
+  "category": "online",
+  "rewards": [
+   {
+    "table": "common",
+    "items": [
+     {
+      "item": "762",
+      "num": 1,
+      "chance": 8
+     },
+     {
+      "item": "826",
+      "num": 1,
+      "chance": 17
+     },
+     {
+      "item": "826",
+      "num": 2,
+      "chance": 10
+     },
+     {
+      "item": "823",
+      "num": 3,
+      "chance": 18
+     },
+     {
+      "item": "823",
+      "num": 2,
+      "chance": 30
+     },
+     {
+      "item": "654",
+      "num": 2,
+      "chance": 10
+     },
+     {
+      "item": "479",
+      "num": 5,
+      "chance": 7
+     }
+    ]
+   }
+  ]
+ },
+ "26820": {
+  "category": "online",
+  "rewards": [
+   {
+    "table": "common",
+    "items": [
+     {
+      "item": "745",
+      "num": 1,
+      "chance": 11
+     },
+     {
+      "item": "625",
+      "num": 3,
+      "chance": 13
+     },
+     {
+      "item": "654",
+      "num": 1,
+      "chance": 7
+     },
+     {
+      "item": "822",
+      "num": 1,
+      "chance": 39
+     },
+     {
+      "item": "822",
+      "num": 2,
+      "chance": 17
+     },
+     {
+      "item": "741",
+      "num": 1,
+      "chance": 7
+     },
+     {
+      "item": "743",
+      "num": 1,
+      "chance": 4
+     },
+     {
+      "item": "744",
+      "num": 1,
+      "chance": 2
+     }
+    ]
+   }
+  ]
+ },
+ "27149": {
+  "category": "online",
+  "rewards": [
+   {
+    "table": "common",
+    "items": [
+     {
+      "item": "795",
+      "num": 1,
+      "chance": 8
+     },
+     {
+      "item": "317",
+      "num": 1,
+      "chance": 22
+     },
+     {
+      "item": "624",
+      "num": 2,
+      "chance": 20
+     },
+     {
+      "item": "620",
+      "num": 1,
+      "chance": 17
+     },
+     {
+      "item": "157",
+      "num": 1,
+      "chance": 17
+     },
+     {
+      "item": "320",
+      "num": 1,
+      "chance": 10
+     },
+     {
+      "item": "319",
+      "num": 1,
+      "chance": 6
+     }
+    ]
+   }
+  ]
+ },
+ "27201": {
+  "category": "online",
+  "rewards": [
+   {
+    "table": "common",
+    "items": [
+     {
+      "item": "799",
+      "num": 1,
+      "chance": 8
+     },
+     {
+      "item": "661",
+      "num": 1,
+      "chance": 10
+     },
+     {
+      "item": "625",
+      "num": 3,
+      "chance": 21
+     },
+     {
+      "item": "654",
+      "num": 1,
+      "chance": 8
+     },
+     {
+      "item": "621",
+      "num": 2,
+      "chance": 14
+     },
+     {
+      "item": "158",
+      "num": 2,
+      "chance": 14
+     },
+     {
+      "item": "479",
+      "num": 2,
+      "chance": 10
+     },
+     {
+      "item": "13",
+      "num": 5,
+      "chance": 15
+     }
+    ]
+   }
+  ]
+ },
+ "27220": {
+  "category": "online",
+  "rewards": [
+   {
+    "table": "common",
+    "items": [
+     {
+      "item": "621",
+      "num": 2,
+      "chance": 6
+     },
+     {
+      "item": "625",
+      "num": 1,
+      "chance": 16
+     },
+     {
+      "item": "620",
+      "num": 1,
+      "chance": 25
+     },
+     {
+      "item": "620",
+      "num": 2,
+      "chance": 8
+     },
+     {
+      "item": "621",
+      "num": 1,
+      "chance": 21
+     },
+     {
+      "item": "656",
+      "num": 1,
+      "chance": 24
+     }
+    ]
+   }
+  ]
+ },
+ "27570": {
+  "category": "online",
+  "rewards": [
+   {
+    "table": "common",
+    "items": [
+     {
+      "item": "837",
+      "num": 1,
+      "chance": 8
+     },
+     {
+      "item": "823",
+      "num": 1,
+      "chance": 15
+     },
+     {
+      "item": "826",
+      "num": 1,
+      "chance": 25
+     },
+     {
+      "item": "669",
+      "num": 3,
+      "chance": 10
+     },
+     {
+      "item": "654",
+      "num": 2,
+      "chance": 15
+     },
+     {
+      "item": "621",
+      "num": 5,
+      "chance": 10
+     },
+     {
+      "item": "158",
+      "num": 5,
+      "chance": 10
+     },
+     {
+      "item": "479",
+      "num": 5,
+      "chance": 7
+     }
+    ]
+   }
+  ]
+ },
+ "27646": {
+  "category": "online",
+  "rewards": [
+   {
+    "table": "common",
+    "items": [
+     {
+      "item": "756",
+      "num": 3,
+      "chance": 10
+     },
+     {
+      "item": "822",
+      "num": 3,
+      "chance": 5
+     },
+     {
+      "item": "822",
+      "num": 2,
+      "chance": 18
+     },
+     {
+      "item": "822",
+      "num": 1,
+      "chance": 26
+     },
+     {
+      "item": "479",
+      "num": 3,
+      "chance": 24
+     },
+     {
+      "item": "654",
+      "num": 1,
+      "chance": 17
+     }
+    ]
+   }
+  ]
+ },
+ "28148": {
+  "category": "online",
+  "rewards": [
+   {
+    "table": "common",
+    "items": [
+     {
+      "item": "822",
+      "num": 3,
+      "chance": 1
+     },
+     {
+      "item": "822",
+      "num": 1,
+      "chance": 17
+     },
+     {
+      "item": "625",
+      "num": 2,
+      "chance": 20
+     },
+     {
+      "item": "654",
+      "num": 1,
+      "chance": 5
+     },
+     {
+      "item": "669",
+      "num": 1,
+      "chance": 8
+     },
+     {
+      "item": "668",
+      "num": 1,
+      "chance": 12
+     },
+     {
+      "item": "667",
+      "num": 1,
+      "chance": 17
+     },
+     {
+      "item": "666",
+      "num": 3,
+      "chance": 10
+     },
+     {
+      "item": "625",
+      "num": 1,
+      "chance": 10
+     }
+    ]
+   }
+  ]
+ },
+ "30293": {
+  "category": "online",
+  "rewards": [
+   {
+    "table": "common",
+    "items": [
+     {
+      "item": "760",
+      "num": 1,
+      "chance": 8
+     },
+     {
+      "item": "625",
+      "num": 3,
+      "chance": 16
+     },
+     {
+      "item": "654",
+      "num": 1,
+      "chance": 12
+     },
+     {
+      "item": "669",
+      "num": 1,
+      "chance": 12
+     },
+     {
+      "item": "822",
+      "num": 1,
+      "chance": 35
+     },
+     {
+      "item": "822",
+      "num": 3,
+      "chance": 5
+     },
+     {
+      "item": "479",
+      "num": 3,
+      "chance": 12
+     }
+    ]
+   }
+  ]
+ },
+ "31428": {
+  "category": "online",
+  "rewards": [
+   {
+    "table": "common",
+    "items": [
+     {
+      "item": "823",
+      "num": 2,
+      "chance": 5
+     },
+     {
+      "item": "823",
+      "num": 1,
+      "chance": 20
+     },
+     {
+      "item": "760",
+      "num": 1,
+      "chance": 20
+     },
+     {
+      "item": "826",
+      "num": 1,
+      "chance": 25
+     },
+     {
+      "item": "479",
+      "num": 5,
+      "chance": 10
+     },
+     {
+      "item": "654",
+      "num": 1,
+      "chance": 20
+     }
+    ]
+   }
+  ]
+ }
+}

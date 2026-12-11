@@ -1,0 +1,3424 @@
+[
+ {
+  "id": "56bff7fd-6ef8-4038-9ce7-006a0fdc88a1",
+  "kind": "weapon",
+  "slot": 1,
+  "rarity": 3,
+  "skills": {
+   "1": 1
+  }
+ },
+ {
+  "id": "f559d3b8-44ba-44c7-8b0d-68622cb42e5e",
+  "kind": "weapon",
+  "slot": 2,
+  "rarity": 4,
+  "skills": {
+   "1": 2
+  }
+ },
+ {
+  "id": "40d8ce15-1a4c-4b0a-837d-9dbaf1a5b80f",
+  "kind": "weapon",
+  "slot": 3,
+  "rarity": 5,
+  "skills": {
+   "1": 3
+  }
+ },
+ {
+  "id": "6b32dfb2-099d-4e3d-b21e-d1f242199177",
+  "kind": "armor",
+  "slot": 2,
+  "rarity": 4,
+  "skills": {
+   "1359821952": 1
+  }
+ },
+ {
+  "id": "d3ecc2f1-08a7-48d4-81b2-69c4961875b0",
+  "kind": "armor",
+  "slot": 3,
+  "rarity": 5,
+  "skills": {
+   "1174975744": 1
+  }
+ },
+ {
+  "id": "47e0bad4-65eb-4640-99bc-7dfb72a61f11",
+  "kind": "weapon",
+  "slot": 1,
+  "rarity": 3,
+  "skills": {
+   "-181127504": 1
+  }
+ },
+ {
+  "id": "92b5b760-a041-4889-8865-cdc6280760f4",
+  "kind": "weapon",
+  "slot": 2,
+  "rarity": 4,
+  "skills": {
+   "-181127504": 2
+  }
+ },
+ {
+  "id": "13f49913-95a0-41b3-8b67-ef3892fe3a8d",
+  "kind": "weapon",
+  "slot": 3,
+  "rarity": 5,
+  "skills": {
+   "-181127504": 3
+  }
+ },
+ {
+  "id": "228a7895-621f-4c1b-9c14-c860d31ecc5d",
+  "kind": "weapon",
+  "slot": 3,
+  "rarity": 7,
+  "skills": {
+   "-181127504": 3,
+   "-562534336": 1
+  }
+ },
+ {
+  "id": "11dde3ee-f0a2-4ff3-8d2d-4c99d0d4324e",
+  "kind": "weapon",
+  "slot": 3,
+  "rarity": 7,
+  "skills": {
+   "-181127504": 3,
+   "508916704": 1
+  }
+ },
+ {
+  "id": "e370c55e-a3b6-4f09-8dc9-d5cf0ce005aa",
+  "kind": "weapon",
+  "slot": 3,
+  "rarity": 7,
+  "skills": {
+   "-181127504": 3,
+   "1268070400": 1
+  }
+ },
+ {
+  "id": "23dba5f7-3fd4-409e-bcf1-e51dbb0aedc8",
+  "kind": "weapon",
+  "slot": 3,
+  "rarity": 7,
+  "skills": {
+   "-181127504": 3,
+   "1452140672": 1
+  }
+ },
+ {
+  "id": "542ef6ba-ca5d-4cc8-b232-7562459c9af3",
+  "kind": "weapon",
+  "slot": 3,
+  "rarity": 7,
+  "skills": {
+   "-181127504": 3,
+   "-776946176": 1
+  }
+ },
+ {
+  "id": "bab0d89d-9a98-4466-85d3-d8ddb13c7a35",
+  "kind": "weapon",
+  "slot": 3,
+  "rarity": 7,
+  "skills": {
+   "-181127504": 3,
+   "1160639488": 1
+  }
+ },
+ {
+  "id": "7367e7fd-f702-4c60-9a38-ebde059b971c",
+  "kind": "weapon",
+  "slot": 3,
+  "rarity": 7,
+  "skills": {
+   "-181127504": 3,
+   "-307644128": 1
+  }
+ },
+ {
+  "id": "e4932736-d005-4c30-b030-b2d83bf58a5d",
+  "kind": "armor",
+  "slot": 2,
+  "rarity": 4,
+  "skills": {
+   "2106877312": 1
+  }
+ },
+ {
+  "id": "77bb2d2b-0c9e-4e5d-abef-d9b2d44ac179",
+  "kind": "armor",
+  "slot": 2,
+  "rarity": 4,
+  "skills": {
+   "280489184": 1
+  }
+ },
+ {
+  "id": "e9b426cb-e53d-47fe-989f-81c4870d21de",
+  "kind": "weapon",
+  "slot": 1,
+  "rarity": 3,
+  "skills": {
+   "-2096489472": 1
+  }
+ },
+ {
+  "id": "acf0fecc-b210-4f88-b359-86d2390d5bbb",
+  "kind": "weapon",
+  "slot": 2,
+  "rarity": 4,
+  "skills": {
+   "-2096489472": 2
+  }
+ },
+ {
+  "id": "be09e3a3-e727-4504-9812-917249a97ebe",
+  "kind": "weapon",
+  "slot": 3,
+  "rarity": 5,
+  "skills": {
+   "-2096489472": 3
+  }
+ },
+ {
+  "id": "3fdec283-3dcf-406f-87e2-5871cfc96eb4",
+  "kind": "weapon",
+  "slot": 1,
+  "rarity": 3,
+  "skills": {
+   "-1607763456": 1
+  }
+ },
+ {
+  "id": "c4dbd812-2b16-4976-9a48-5a612a8f1306",
+  "kind": "weapon",
+  "slot": 2,
+  "rarity": 4,
+  "skills": {
+   "-1607763456": 2
+  }
+ },
+ {
+  "id": "6a299c89-130a-41e2-bf26-e95a3e117b3b",
+  "kind": "weapon",
+  "slot": 3,
+  "rarity": 5,
+  "skills": {
+   "-1607763456": 3
+  }
+ },
+ {
+  "id": "b1367042-101d-4d7a-a57a-d14e4fc7f191",
+  "kind": "armor",
+  "slot": 3,
+  "rarity": 5,
+  "skills": {
+   "-397570464": 1
+  }
+ },
+ {
+  "id": "71deac4b-7875-4dcb-8e7d-c634e39192c5",
+  "kind": "weapon",
+  "slot": 1,
+  "rarity": 3,
+  "skills": {
+   "686533440": 1
+  }
+ },
+ {
+  "id": "27b91f9a-e3f7-4365-98b6-2cc45597d5e4",
+  "kind": "weapon",
+  "slot": 2,
+  "rarity": 4,
+  "skills": {
+   "686533440": 2
+  }
+ },
+ {
+  "id": "d2e95f8d-f273-46b0-9e73-f5fdbbc5c680",
+  "kind": "weapon",
+  "slot": 3,
+  "rarity": 5,
+  "skills": {
+   "686533440": 3
+  }
+ },
+ {
+  "id": "b1bc27e1-e163-4731-bfba-5e079772ea20",
+  "kind": "armor",
+  "slot": 2,
+  "rarity": 4,
+  "skills": {
+   "632127488": 1
+  }
+ },
+ {
+  "id": "01b271b2-e9c9-410a-97a8-139293f68e3e",
+  "kind": "weapon",
+  "slot": 1,
+  "rarity": 3,
+  "skills": {
+   "-562534336": 1
+  }
+ },
+ {
+  "id": "e11ae516-b864-461e-8bc9-06a707d43eee",
+  "kind": "weapon",
+  "slot": 2,
+  "rarity": 4,
+  "skills": {
+   "-562534336": 2
+  }
+ },
+ {
+  "id": "c9d8255d-9c27-458e-a2d6-2e7fbb6eb625",
+  "kind": "weapon",
+  "slot": 3,
+  "rarity": 5,
+  "skills": {
+   "-562534336": 3
+  }
+ },
+ {
+  "id": "c9cb21c5-0211-4c0b-8b78-d5a8ac4814d4",
+  "kind": "weapon",
+  "slot": 3,
+  "rarity": 6,
+  "skills": {
+   "-562534336": 3,
+   "-181127504": 1
+  }
+ },
+ {
+  "id": "085b0d17-53ab-48c9-89d5-4ca5afbfc9e5",
+  "kind": "weapon",
+  "slot": 3,
+  "rarity": 6,
+  "skills": {
+   "-562534336": 3,
+   "313598432": 1
+  }
+ },
+ {
+  "id": "5323f3a7-403a-4899-bcd1-b297ee1743b1",
+  "kind": "weapon",
+  "slot": 3,
+  "rarity": 6,
+  "skills": {
+   "-562534336": 3,
+   "1160639488": 1
+  }
+ },
+ {
+  "id": "0401fc5a-661a-43ed-943f-70dc45f8e3f9",
+  "kind": "weapon",
+  "slot": 3,
+  "rarity": 6,
+  "skills": {
+   "-562534336": 3,
+   "1050520384": 1
+  }
+ },
+ {
+  "id": "9c41d70e-3d96-40fb-ba8b-af619174baf8",
+  "kind": "weapon",
+  "slot": 3,
+  "rarity": 6,
+  "skills": {
+   "-562534336": 3,
+   "-420608864": 1
+  }
+ },
+ {
+  "id": "fed7da27-9c28-4c04-866d-b72c945c032b",
+  "kind": "weapon",
+  "slot": 3,
+  "rarity": 6,
+  "skills": {
+   "-562534336": 3,
+   "1711950720": 1
+  }
+ },
+ {
+  "id": "93d1825e-d603-4aaa-bc25-008143ceafba",
+  "kind": "weapon",
+  "slot": 3,
+  "rarity": 6,
+  "skills": {
+   "-562534336": 3,
+   "1613139840": 1
+  }
+ },
+ {
+  "id": "fae8cf6d-2e1e-402a-beb8-0676f6371166",
+  "kind": "weapon",
+  "slot": 3,
+  "rarity": 6,
+  "skills": {
+   "-562534336": 3,
+   "-283334048": 1
+  }
+ },
+ {
+  "id": "70c87988-141d-4f5c-9f77-23d5c7e7286b",
+  "kind": "weapon",
+  "slot": 3,
+  "rarity": 6,
+  "skills": {
+   "-562534336": 3,
+   "691199232": 1
+  }
+ },
+ {
+  "id": "2da20d89-9b92-4482-81ff-59e13c4074f6",
+  "kind": "weapon",
+  "slot": 3,
+  "rarity": 6,
+  "skills": {
+   "-562534336": 3,
+   "-893407296": 1
+  }
+ },
+ {
+  "id": "f6bebb81-a7af-465b-bead-95eb45f3e877",
+  "kind": "weapon",
+  "slot": 3,
+  "rarity": 6,
+  "skills": {
+   "-562534336": 3,
+   "-1961116288": 1
+  }
+ },
+ {
+  "id": "87249262-daa0-4913-8d27-39518dd7d8d0",
+  "kind": "weapon",
+  "slot": 3,
+  "rarity": 6,
+  "skills": {
+   "-562534336": 3,
+   "-307644128": 1
+  }
+ },
+ {
+  "id": "785c4bdd-fccb-4623-8d71-042bdb0db658",
+  "kind": "weapon",
+  "slot": 3,
+  "rarity": 6,
+  "skills": {
+   "-562534336": 3,
+   "-1674114176": 1
+  }
+ },
+ {
+  "id": "a370caf3-8f5f-42a8-a670-e54e320e2c1f",
+  "kind": "weapon",
+  "slot": 1,
+  "rarity": 3,
+  "skills": {
+   "508916704": 1
+  }
+ },
+ {
+  "id": "b9491dd9-a30b-499a-88e2-b7154038955e",
+  "kind": "weapon",
+  "slot": 2,
+  "rarity": 4,
+  "skills": {
+   "508916704": 2
+  }
+ },
+ {
+  "id": "9a17146e-e6d2-4b33-a0b0-c177c0913b87",
+  "kind": "weapon",
+  "slot": 3,
+  "rarity": 5,
+  "skills": {
+   "508916704": 3
+  }
+ },
+ {
+  "id": "94b20bab-194e-44c4-bb71-92c06edee5c4",
+  "kind": "weapon",
+  "slot": 3,
+  "rarity": 6,
+  "skills": {
+   "508916704": 3,
+   "-181127504": 1
+  }
+ },
+ {
+  "id": "df7ac0db-6378-4759-b446-71086e5f548a",
+  "kind": "weapon",
+  "slot": 3,
+  "rarity": 6,
+  "skills": {
+   "508916704": 3,
+   "313598432": 1
+  }
+ },
+ {
+  "id": "40bfc616-857a-4d23-96df-c3aaf7751a97",
+  "kind": "weapon",
+  "slot": 3,
+  "rarity": 6,
+  "skills": {
+   "508916704": 3,
+   "1160639488": 1
+  }
+ },
+ {
+  "id": "de79e229-91a8-4b0e-add4-e66719aad241",
+  "kind": "weapon",
+  "slot": 3,
+  "rarity": 6,
+  "skills": {
+   "508916704": 3,
+   "1050520384": 1
+  }
+ },
+ {
+  "id": "f1dc3389-b612-42e1-93ac-24e1928f1bb3",
+  "kind": "weapon",
+  "slot": 3,
+  "rarity": 6,
+  "skills": {
+   "508916704": 3,
+   "-420608864": 1
+  }
+ },
+ {
+  "id": "f3476e0c-827f-4e3e-a52f-81ef6690941b",
+  "kind": "weapon",
+  "slot": 3,
+  "rarity": 6,
+  "skills": {
+   "508916704": 3,
+   "1711950720": 1
+  }
+ },
+ {
+  "id": "0d9fc51c-71f5-4907-ae39-f21eaa6a9523",
+  "kind": "weapon",
+  "slot": 3,
+  "rarity": 6,
+  "skills": {
+   "508916704": 3,
+   "1613139840": 1
+  }
+ },
+ {
+  "id": "3a25060e-e9d2-4998-b461-8a730e531776",
+  "kind": "weapon",
+  "slot": 3,
+  "rarity": 6,
+  "skills": {
+   "508916704": 3,
+   "-283334048": 1
+  }
+ },
+ {
+  "id": "626ed4f0-e1b8-4f4f-9030-479db6a9dad6",
+  "kind": "weapon",
+  "slot": 3,
+  "rarity": 6,
+  "skills": {
+   "508916704": 3,
+   "691199232": 1
+  }
+ },
+ {
+  "id": "b64ab498-f938-4bd4-9f2c-a47475653a00",
+  "kind": "weapon",
+  "slot": 3,
+  "rarity": 6,
+  "skills": {
+   "508916704": 3,
+   "-893407296": 1
+  }
+ },
+ {
+  "id": "c8062da8-062e-4bff-adf3-8a1a8cbba25e",
+  "kind": "weapon",
+  "slot": 3,
+  "rarity": 6,
+  "skills": {
+   "508916704": 3,
+   "-1961116288": 1
+  }
+ },
+ {
+  "id": "3d6d50b2-9253-4e8c-8436-606d108b95db",
+  "kind": "weapon",
+  "slot": 3,
+  "rarity": 6,
+  "skills": {
+   "508916704": 3,
+   "-307644128": 1
+  }
+ },
+ {
+  "id": "36b6bd7c-f092-4158-ace2-c508268964aa",
+  "kind": "weapon",
+  "slot": 3,
+  "rarity": 6,
+  "skills": {
+   "508916704": 3,
+   "-1674114176": 1
+  }
+ },
+ {
+  "id": "1dd54ac2-435a-4ac4-a989-d99dec161593",
+  "kind": "weapon",
+  "slot": 1,
+  "rarity": 3,
+  "skills": {
+   "1268070400": 1
+  }
+ },
+ {
+  "id": "4747b95f-8f90-433b-bd1a-f2940a577ae6",
+  "kind": "weapon",
+  "slot": 2,
+  "rarity": 4,
+  "skills": {
+   "1268070400": 2
+  }
+ },
+ {
+  "id": "02536a72-9556-4381-b2fd-0644ceacad72",
+  "kind": "weapon",
+  "slot": 3,
+  "rarity": 5,
+  "skills": {
+   "1268070400": 3
+  }
+ },
+ {
+  "id": "ced34098-21db-4ddc-a7b7-0413583bc0ae",
+  "kind": "weapon",
+  "slot": 3,
+  "rarity": 6,
+  "skills": {
+   "1268070400": 3,
+   "-181127504": 1
+  }
+ },
+ {
+  "id": "27487114-b8af-42e8-99a1-0a78f35a3552",
+  "kind": "weapon",
+  "slot": 3,
+  "rarity": 6,
+  "skills": {
+   "1268070400": 3,
+   "313598432": 1
+  }
+ },
+ {
+  "id": "370abc9c-d996-4ebb-907d-c8bdf9019fa1",
+  "kind": "weapon",
+  "slot": 3,
+  "rarity": 6,
+  "skills": {
+   "1268070400": 3,
+   "1160639488": 1
+  }
+ },
+ {
+  "id": "9787662a-ca60-4cce-b0b7-f8a721bb643c",
+  "kind": "weapon",
+  "slot": 3,
+  "rarity": 6,
+  "skills": {
+   "1268070400": 3,
+   "1050520384": 1
+  }
+ },
+ {
+  "id": "115cb2b3-9bc9-442d-b096-9438e1759963",
+  "kind": "weapon",
+  "slot": 3,
+  "rarity": 6,
+  "skills": {
+   "1268070400": 3,
+   "-420608864": 1
+  }
+ },
+ {
+  "id": "1407b274-d3d3-449a-8211-e53fdc086dc3",
+  "kind": "weapon",
+  "slot": 3,
+  "rarity": 6,
+  "skills": {
+   "1268070400": 3,
+   "1711950720": 1
+  }
+ },
+ {
+  "id": "97f05646-378d-4838-9bd8-276b08032949",
+  "kind": "weapon",
+  "slot": 3,
+  "rarity": 6,
+  "skills": {
+   "1268070400": 3,
+   "1613139840": 1
+  }
+ },
+ {
+  "id": "8bf2680d-0e25-480e-8ea0-621456d2dd35",
+  "kind": "weapon",
+  "slot": 3,
+  "rarity": 6,
+  "skills": {
+   "1268070400": 3,
+   "-283334048": 1
+  }
+ },
+ {
+  "id": "92b1e45b-865c-4b7d-aa8d-541e192fe9c8",
+  "kind": "weapon",
+  "slot": 3,
+  "rarity": 6,
+  "skills": {
+   "1268070400": 3,
+   "691199232": 1
+  }
+ },
+ {
+  "id": "d0891383-f048-4a45-b814-e3501e2bc1f5",
+  "kind": "weapon",
+  "slot": 3,
+  "rarity": 6,
+  "skills": {
+   "1268070400": 3,
+   "-893407296": 1
+  }
+ },
+ {
+  "id": "ce2a2b57-0618-4d48-ae76-228771294733",
+  "kind": "weapon",
+  "slot": 3,
+  "rarity": 6,
+  "skills": {
+   "1268070400": 3,
+   "-1961116288": 1
+  }
+ },
+ {
+  "id": "1cd083c1-2122-4eb6-93e8-2fa8422f7d4a",
+  "kind": "weapon",
+  "slot": 3,
+  "rarity": 6,
+  "skills": {
+   "1268070400": 3,
+   "-307644128": 1
+  }
+ },
+ {
+  "id": "f8ca6a78-e89a-4526-9122-a4cd42a09d3c",
+  "kind": "weapon",
+  "slot": 3,
+  "rarity": 6,
+  "skills": {
+   "1268070400": 3,
+   "-1674114176": 1
+  }
+ },
+ {
+  "id": "c5e813c1-5610-4a1d-8fd1-6811c1601880",
+  "kind": "weapon",
+  "slot": 1,
+  "rarity": 3,
+  "skills": {
+   "1452140672": 1
+  }
+ },
+ {
+  "id": "70d79a4c-cf4e-40ea-a057-45a7833e4d1c",
+  "kind": "weapon",
+  "slot": 2,
+  "rarity": 4,
+  "skills": {
+   "1452140672": 2
+  }
+ },
+ {
+  "id": "719c5079-b310-4be4-877f-cdca21bd14d8",
+  "kind": "weapon",
+  "slot": 3,
+  "rarity": 5,
+  "skills": {
+   "1452140672": 3
+  }
+ },
+ {
+  "id": "82158dc1-c148-401b-b4eb-0283636f1af0",
+  "kind": "weapon",
+  "slot": 3,
+  "rarity": 6,
+  "skills": {
+   "1452140672": 3,
+   "-181127504": 1
+  }
+ },
+ {
+  "id": "aa520fa9-d5c3-448a-943d-9d9b3a0d62ed",
+  "kind": "weapon",
+  "slot": 3,
+  "rarity": 6,
+  "skills": {
+   "1452140672": 3,
+   "313598432": 1
+  }
+ },
+ {
+  "id": "bdbd5708-fc7d-4146-9b9d-89a737788dd3",
+  "kind": "weapon",
+  "slot": 3,
+  "rarity": 6,
+  "skills": {
+   "1452140672": 3,
+   "1160639488": 1
+  }
+ },
+ {
+  "id": "596ca861-7d91-4632-baf1-c6dc45718200",
+  "kind": "weapon",
+  "slot": 3,
+  "rarity": 6,
+  "skills": {
+   "1452140672": 3,
+   "1050520384": 1
+  }
+ },
+ {
+  "id": "7495baad-30a3-4097-95da-fb2f273bbe23",
+  "kind": "weapon",
+  "slot": 3,
+  "rarity": 6,
+  "skills": {
+   "1452140672": 3,
+   "-420608864": 1
+  }
+ },
+ {
+  "id": "ab4de7f8-d2d4-4a17-93f3-c5822067e5cc",
+  "kind": "weapon",
+  "slot": 3,
+  "rarity": 6,
+  "skills": {
+   "1452140672": 3,
+   "1711950720": 1
+  }
+ },
+ {
+  "id": "c5bbff2f-ce02-4bbf-be98-97f067dc5df4",
+  "kind": "weapon",
+  "slot": 3,
+  "rarity": 6,
+  "skills": {
+   "1452140672": 3,
+   "1613139840": 1
+  }
+ },
+ {
+  "id": "35ee1838-ef35-4cac-b555-2e0b2adccfb1",
+  "kind": "weapon",
+  "slot": 3,
+  "rarity": 6,
+  "skills": {
+   "1452140672": 3,
+   "-283334048": 1
+  }
+ },
+ {
+  "id": "a3b07d2d-8c02-4a3a-9171-3b9669302f69",
+  "kind": "weapon",
+  "slot": 3,
+  "rarity": 6,
+  "skills": {
+   "1452140672": 3,
+   "691199232": 1
+  }
+ },
+ {
+  "id": "f8ae72eb-8c26-402c-a847-43815f93a06e",
+  "kind": "weapon",
+  "slot": 3,
+  "rarity": 6,
+  "skills": {
+   "1452140672": 3,
+   "-893407296": 1
+  }
+ },
+ {
+  "id": "a98e1de6-13d5-441c-9c25-f1b6569d356c",
+  "kind": "weapon",
+  "slot": 3,
+  "rarity": 6,
+  "skills": {
+   "1452140672": 3,
+   "-1961116288": 1
+  }
+ },
+ {
+  "id": "3a87aba5-3f9a-4215-8cce-c37490fc3e59",
+  "kind": "weapon",
+  "slot": 3,
+  "rarity": 6,
+  "skills": {
+   "1452140672": 3,
+   "-307644128": 1
+  }
+ },
+ {
+  "id": "ff4f9976-b75d-4779-80c8-2e1338b29a51",
+  "kind": "weapon",
+  "slot": 3,
+  "rarity": 6,
+  "skills": {
+   "1452140672": 3,
+   "-1674114176": 1
+  }
+ },
+ {
+  "id": "676b2972-680f-410a-920a-19319623d31c",
+  "kind": "weapon",
+  "slot": 1,
+  "rarity": 3,
+  "skills": {
+   "-776946176": 1
+  }
+ },
+ {
+  "id": "09e8113a-c847-4b11-8870-270d43575b92",
+  "kind": "weapon",
+  "slot": 2,
+  "rarity": 4,
+  "skills": {
+   "-776946176": 2
+  }
+ },
+ {
+  "id": "d35757fb-a489-480c-9ac1-b62181e8e631",
+  "kind": "weapon",
+  "slot": 3,
+  "rarity": 5,
+  "skills": {
+   "-776946176": 3
+  }
+ },
+ {
+  "id": "4d710246-c88d-4489-8035-e47285c4ba95",
+  "kind": "weapon",
+  "slot": 3,
+  "rarity": 6,
+  "skills": {
+   "-776946176": 3,
+   "-181127504": 1
+  }
+ },
+ {
+  "id": "25243163-8f22-42c8-820f-09d044aac8a9",
+  "kind": "weapon",
+  "slot": 3,
+  "rarity": 6,
+  "skills": {
+   "-776946176": 3,
+   "313598432": 1
+  }
+ },
+ {
+  "id": "d7d4744a-1690-4956-b387-9e431cacd4b1",
+  "kind": "weapon",
+  "slot": 3,
+  "rarity": 6,
+  "skills": {
+   "-776946176": 3,
+   "1160639488": 1
+  }
+ },
+ {
+  "id": "9331a7d3-fa6d-4d69-ad6d-e9b1fd749b4a",
+  "kind": "weapon",
+  "slot": 3,
+  "rarity": 6,
+  "skills": {
+   "-776946176": 3,
+   "1050520384": 1
+  }
+ },
+ {
+  "id": "921790bd-5caf-4f38-8964-1d36087993bc",
+  "kind": "weapon",
+  "slot": 3,
+  "rarity": 6,
+  "skills": {
+   "-776946176": 3,
+   "-420608864": 1
+  }
+ },
+ {
+  "id": "78420250-8319-45da-8528-842b5719f168",
+  "kind": "weapon",
+  "slot": 3,
+  "rarity": 6,
+  "skills": {
+   "-776946176": 3,
+   "1711950720": 1
+  }
+ },
+ {
+  "id": "03b0b6cb-5897-489c-86b1-55a2fe62f7b7",
+  "kind": "weapon",
+  "slot": 3,
+  "rarity": 6,
+  "skills": {
+   "-776946176": 3,
+   "1613139840": 1
+  }
+ },
+ {
+  "id": "fd09192f-99df-4adf-b6c8-801ccdd495f0",
+  "kind": "weapon",
+  "slot": 3,
+  "rarity": 6,
+  "skills": {
+   "-776946176": 3,
+   "-283334048": 1
+  }
+ },
+ {
+  "id": "4d5ca1ab-91b1-40e5-9dac-7436adc0c4fc",
+  "kind": "weapon",
+  "slot": 3,
+  "rarity": 6,
+  "skills": {
+   "-776946176": 3,
+   "691199232": 1
+  }
+ },
+ {
+  "id": "f38ca33e-04c7-4c78-a85e-8551bcc98055",
+  "kind": "weapon",
+  "slot": 3,
+  "rarity": 6,
+  "skills": {
+   "-776946176": 3,
+   "-893407296": 1
+  }
+ },
+ {
+  "id": "d0fcb6f6-3987-4fc0-9444-f7085210195a",
+  "kind": "weapon",
+  "slot": 3,
+  "rarity": 6,
+  "skills": {
+   "-776946176": 3,
+   "-1961116288": 1
+  }
+ },
+ {
+  "id": "baed7b74-5339-4031-8cde-a37252f8fef3",
+  "kind": "weapon",
+  "slot": 3,
+  "rarity": 6,
+  "skills": {
+   "-776946176": 3,
+   "-307644128": 1
+  }
+ },
+ {
+  "id": "7c452c27-5b58-45c5-8509-2f9adefc3aca",
+  "kind": "weapon",
+  "slot": 3,
+  "rarity": 6,
+  "skills": {
+   "-776946176": 3,
+   "-1674114176": 1
+  }
+ },
+ {
+  "id": "4a413537-9c36-4e27-a006-e6bc150250fb",
+  "kind": "weapon",
+  "slot": 1,
+  "rarity": 3,
+  "skills": {
+   "-1716324608": 1
+  }
+ },
+ {
+  "id": "904b2dc8-b401-4415-a7e4-dfadd5a729ac",
+  "kind": "weapon",
+  "slot": 2,
+  "rarity": 4,
+  "skills": {
+   "-1716324608": 2
+  }
+ },
+ {
+  "id": "eb15aee0-a575-42d9-90cf-998eb5d7785f",
+  "kind": "weapon",
+  "slot": 3,
+  "rarity": 5,
+  "skills": {
+   "-1716324608": 3
+  }
+ },
+ {
+  "id": "f65f334e-5e64-46da-a9bf-beac79f71f94",
+  "kind": "weapon",
+  "slot": 1,
+  "rarity": 3,
+  "skills": {
+   "-1863702144": 1
+  }
+ },
+ {
+  "id": "f1dc85a5-5ca7-47e6-bc78-752aeca08e72",
+  "kind": "weapon",
+  "slot": 2,
+  "rarity": 4,
+  "skills": {
+   "-1863702144": 2
+  }
+ },
+ {
+  "id": "b8c81480-3088-4187-bc3b-edfe1f31f92c",
+  "kind": "weapon",
+  "slot": 3,
+  "rarity": 5,
+  "skills": {
+   "-1863702144": 3
+  }
+ },
+ {
+  "id": "6e2a88ee-39bb-4a75-a94d-d4a8d4024a1c",
+  "kind": "weapon",
+  "slot": 1,
+  "rarity": 3,
+  "skills": {
+   "166057120": 1
+  }
+ },
+ {
+  "id": "a954c0ff-bd35-4074-b8be-496cf7f3716f",
+  "kind": "weapon",
+  "slot": 2,
+  "rarity": 4,
+  "skills": {
+   "166057120": 2
+  }
+ },
+ {
+  "id": "e4279de5-d1e2-4c0d-966c-d61f6662c2ef",
+  "kind": "weapon",
+  "slot": 3,
+  "rarity": 5,
+  "skills": {
+   "166057120": 3
+  }
+ },
+ {
+  "id": "e6b3390a-d665-4c1d-8269-4f7ae48fb360",
+  "kind": "weapon",
+  "slot": 1,
+  "rarity": 3,
+  "skills": {
+   "-844978880": 1
+  }
+ },
+ {
+  "id": "716b380e-4720-421f-b713-6c9d441793e3",
+  "kind": "weapon",
+  "slot": 2,
+  "rarity": 4,
+  "skills": {
+   "-844978880": 2
+  }
+ },
+ {
+  "id": "bfc17df8-df98-46af-8749-27642a9ea9d5",
+  "kind": "weapon",
+  "slot": 3,
+  "rarity": 5,
+  "skills": {
+   "-844978880": 3
+  }
+ },
+ {
+  "id": "56bc66e0-b59d-401e-b9b6-781366ed2396",
+  "kind": "weapon",
+  "slot": 1,
+  "rarity": 3,
+  "skills": {
+   "313598432": 1
+  }
+ },
+ {
+  "id": "80c4469c-d862-47e2-bc90-b2a7b0fe513f",
+  "kind": "weapon",
+  "slot": 2,
+  "rarity": 4,
+  "skills": {
+   "313598432": 2
+  }
+ },
+ {
+  "id": "76b805ee-0eba-4887-8294-f023e0b21dd4",
+  "kind": "weapon",
+  "slot": 3,
+  "rarity": 5,
+  "skills": {
+   "313598432": 3
+  }
+ },
+ {
+  "id": "b3e6a358-00d4-40f3-8de3-656fb95fffd5",
+  "kind": "weapon",
+  "slot": 3,
+  "rarity": 7,
+  "skills": {
+   "313598432": 3,
+   "-562534336": 1
+  }
+ },
+ {
+  "id": "569594da-3ec9-49b6-8ce8-b79a8e19baba",
+  "kind": "weapon",
+  "slot": 3,
+  "rarity": 7,
+  "skills": {
+   "313598432": 3,
+   "508916704": 1
+  }
+ },
+ {
+  "id": "6a070a8f-1115-4ab7-b3f3-83e80020294d",
+  "kind": "weapon",
+  "slot": 3,
+  "rarity": 7,
+  "skills": {
+   "313598432": 3,
+   "1268070400": 1
+  }
+ },
+ {
+  "id": "82de3ab6-e4a2-4b13-ad87-1cc052c70b0a",
+  "kind": "weapon",
+  "slot": 3,
+  "rarity": 7,
+  "skills": {
+   "313598432": 3,
+   "1452140672": 1
+  }
+ },
+ {
+  "id": "421b2931-4939-4cf2-b98e-837f82cdf853",
+  "kind": "weapon",
+  "slot": 3,
+  "rarity": 7,
+  "skills": {
+   "313598432": 3,
+   "-776946176": 1
+  }
+ },
+ {
+  "id": "94e0d952-a2cf-4a67-b04c-bff61e5170bf",
+  "kind": "weapon",
+  "slot": 3,
+  "rarity": 5,
+  "skills": {
+   "313598432": 3,
+   "1160639488": 1
+  }
+ },
+ {
+  "id": "112f663e-c7da-414d-9e7e-b6a76596b4b2",
+  "kind": "weapon",
+  "slot": 3,
+  "rarity": 5,
+  "skills": {
+   "313598432": 3,
+   "-420608864": 1
+  }
+ },
+ {
+  "id": "9aac6f19-19f8-4156-bfe5-e403369e499d",
+  "kind": "weapon",
+  "slot": 3,
+  "rarity": 5,
+  "skills": {
+   "313598432": 3,
+   "-893407296": 1
+  }
+ },
+ {
+  "id": "09955716-ee49-40ea-80d1-48089bd3b6ad",
+  "kind": "weapon",
+  "slot": 3,
+  "rarity": 5,
+  "skills": {
+   "313598432": 3,
+   "-307644128": 1
+  }
+ },
+ {
+  "id": "10d956f5-b27b-41fd-9003-985b51c83252",
+  "kind": "weapon",
+  "slot": 1,
+  "rarity": 3,
+  "skills": {
+   "-168922880": 1
+  }
+ },
+ {
+  "id": "c460ecd5-f982-4981-8738-bcfd088e85bc",
+  "kind": "weapon",
+  "slot": 2,
+  "rarity": 4,
+  "skills": {
+   "-168922880": 2
+  }
+ },
+ {
+  "id": "3ab2a222-8d8e-4de1-854a-76be8b238062",
+  "kind": "weapon",
+  "slot": 3,
+  "rarity": 5,
+  "skills": {
+   "-168922880": 3
+  }
+ },
+ {
+  "id": "0b06f055-46ed-4d7a-8b9c-260a21a51dd9",
+  "kind": "weapon",
+  "slot": 3,
+  "rarity": 6,
+  "skills": {
+   "-168922880": 3,
+   "1160639488": 1
+  }
+ },
+ {
+  "id": "f600462e-53e8-47e6-be96-5b6ec0722a74",
+  "kind": "weapon",
+  "slot": 3,
+  "rarity": 6,
+  "skills": {
+   "-168922880": 3,
+   "-420608864": 1
+  }
+ },
+ {
+  "id": "17a06b0d-a5d0-4e66-b0d7-d460e7317d0c",
+  "kind": "weapon",
+  "slot": 3,
+  "rarity": 6,
+  "skills": {
+   "-168922880": 3,
+   "-893407296": 1
+  }
+ },
+ {
+  "id": "1f6c2e42-20f1-45b4-af52-ec72b2673034",
+  "kind": "weapon",
+  "slot": 3,
+  "rarity": 6,
+  "skills": {
+   "-168922880": 3,
+   "-307644128": 1
+  }
+ },
+ {
+  "id": "ef7ad931-e798-4a53-943f-906f5823270e",
+  "kind": "weapon",
+  "slot": 1,
+  "rarity": 3,
+  "skills": {
+   "-1475134080": 1
+  }
+ },
+ {
+  "id": "fb251e4c-978d-4a39-ad9c-4376691335af",
+  "kind": "weapon",
+  "slot": 2,
+  "rarity": 4,
+  "skills": {
+   "-1475134080": 2
+  }
+ },
+ {
+  "id": "5501b7af-a48c-4802-960c-b857b3edf2a7",
+  "kind": "weapon",
+  "slot": 3,
+  "rarity": 5,
+  "skills": {
+   "-1475134080": 3
+  }
+ },
+ {
+  "id": "cac5e503-0393-4629-ad29-dea2dfcab0fc",
+  "kind": "weapon",
+  "slot": 3,
+  "rarity": 7,
+  "skills": {
+   "-1475134080": 3,
+   "1160639488": 1
+  }
+ },
+ {
+  "id": "d3df7c1e-dda2-41b1-8199-f63ba448ded3",
+  "kind": "weapon",
+  "slot": 3,
+  "rarity": 7,
+  "skills": {
+   "-1475134080": 3,
+   "-893407296": 1
+  }
+ },
+ {
+  "id": "80206175-fd6c-495c-9687-e409cae42c67",
+  "kind": "weapon",
+  "slot": 1,
+  "rarity": 3,
+  "skills": {
+   "1160639488": 1
+  }
+ },
+ {
+  "id": "37de5211-fcc6-4472-888c-d98b1b174cf4",
+  "kind": "weapon",
+  "slot": 2,
+  "rarity": 4,
+  "skills": {
+   "1160639488": 2
+  }
+ },
+ {
+  "id": "e66ca145-0cc0-427a-84cb-a3ab3667b91a",
+  "kind": "weapon",
+  "slot": 3,
+  "rarity": 5,
+  "skills": {
+   "1160639488": 3
+  }
+ },
+ {
+  "id": "2102db64-a6f7-4183-9b89-f6822439ef05",
+  "kind": "weapon",
+  "slot": 1,
+  "rarity": 3,
+  "skills": {
+   "1050520384": 1
+  }
+ },
+ {
+  "id": "332c1ac3-47f0-48ea-8cbd-7437a5836949",
+  "kind": "weapon",
+  "slot": 2,
+  "rarity": 4,
+  "skills": {
+   "1050520384": 2
+  }
+ },
+ {
+  "id": "f51d937e-fd99-4970-8dcb-affefc74ee84",
+  "kind": "weapon",
+  "slot": 3,
+  "rarity": 5,
+  "skills": {
+   "1050520384": 3
+  }
+ },
+ {
+  "id": "1d6763d4-cce4-4b5a-a861-f1809ee3f2a6",
+  "kind": "weapon",
+  "slot": 3,
+  "rarity": 7,
+  "skills": {
+   "1050520384": 3,
+   "-562534336": 1
+  }
+ },
+ {
+  "id": "3b1190a3-8cdb-447b-8319-d604b7135141",
+  "kind": "weapon",
+  "slot": 3,
+  "rarity": 7,
+  "skills": {
+   "1050520384": 3,
+   "508916704": 1
+  }
+ },
+ {
+  "id": "f1d1ef85-b007-4628-b3ee-22dc8efe118c",
+  "kind": "weapon",
+  "slot": 3,
+  "rarity": 7,
+  "skills": {
+   "1050520384": 3,
+   "1268070400": 1
+  }
+ },
+ {
+  "id": "0c98ab15-bc81-42ce-a4ef-d9173c420195",
+  "kind": "weapon",
+  "slot": 3,
+  "rarity": 7,
+  "skills": {
+   "1050520384": 3,
+   "1452140672": 1
+  }
+ },
+ {
+  "id": "16a81e46-9204-4421-a72e-58dade76b21e",
+  "kind": "weapon",
+  "slot": 3,
+  "rarity": 7,
+  "skills": {
+   "1050520384": 3,
+   "-776946176": 1
+  }
+ },
+ {
+  "id": "428d2fdc-1368-4158-b8f0-bf4e63b17b6d",
+  "kind": "weapon",
+  "slot": 3,
+  "rarity": 7,
+  "skills": {
+   "1050520384": 3,
+   "1160639488": 1
+  }
+ },
+ {
+  "id": "9006f641-20bb-484c-bb95-77a424dc1700",
+  "kind": "weapon",
+  "slot": 3,
+  "rarity": 7,
+  "skills": {
+   "1050520384": 3,
+   "-893407296": 1
+  }
+ },
+ {
+  "id": "349831c5-9259-4c90-8a92-6116ff7a836e",
+  "kind": "weapon",
+  "slot": 3,
+  "rarity": 7,
+  "skills": {
+   "1050520384": 3,
+   "-307644128": 1
+  }
+ },
+ {
+  "id": "f357bbab-f344-4694-99c4-1d8f4488cfa6",
+  "kind": "weapon",
+  "slot": 1,
+  "rarity": 3,
+  "skills": {
+   "1500129152": 1
+  }
+ },
+ {
+  "id": "6710fa99-bd46-4e87-89c1-9f4e701b26ac",
+  "kind": "weapon",
+  "slot": 2,
+  "rarity": 4,
+  "skills": {
+   "1500129152": 2
+  }
+ },
+ {
+  "id": "052f4084-2c41-4cd7-a524-9e1a2ea2825c",
+  "kind": "weapon",
+  "slot": 3,
+  "rarity": 5,
+  "skills": {
+   "1500129152": 3
+  }
+ },
+ {
+  "id": "835856d8-9cd9-46b3-9d5e-58e72defe3a8",
+  "kind": "weapon",
+  "slot": 1,
+  "rarity": 3,
+  "skills": {
+   "1594792704": 1
+  }
+ },
+ {
+  "id": "a653d645-d31b-49ff-b7e1-bbbd2437a4a9",
+  "kind": "weapon",
+  "slot": 2,
+  "rarity": 4,
+  "skills": {
+   "1594792704": 2
+  }
+ },
+ {
+  "id": "762637b3-7fd9-46f0-b6c6-c3fd43e43335",
+  "kind": "weapon",
+  "slot": 3,
+  "rarity": 5,
+  "skills": {
+   "1594792704": 3
+  }
+ },
+ {
+  "id": "bcc17366-7df1-4897-a232-accf0fff9ea8",
+  "kind": "weapon",
+  "slot": 1,
+  "rarity": 3,
+  "skills": {
+   "397306144": 1
+  }
+ },
+ {
+  "id": "890c3739-7f71-40ca-a010-182a77b074b5",
+  "kind": "weapon",
+  "slot": 2,
+  "rarity": 4,
+  "skills": {
+   "397306144": 2
+  }
+ },
+ {
+  "id": "42119bd9-da01-4947-83d7-e924df2b1f7d",
+  "kind": "weapon",
+  "slot": 3,
+  "rarity": 5,
+  "skills": {
+   "397306144": 3
+  }
+ },
+ {
+  "id": "0449e3a9-7219-4213-a35e-49d7509b7780",
+  "kind": "weapon",
+  "slot": 3,
+  "rarity": 5,
+  "skills": {
+   "1389859584": 1
+  }
+ },
+ {
+  "id": "51987036-e0e8-4af6-afc3-a4aca6949d82",
+  "kind": "weapon",
+  "slot": 3,
+  "rarity": 5,
+  "skills": {
+   "-1961297152": 1
+  }
+ },
+ {
+  "id": "86838755-4dc6-42bd-862c-15235dc1dd56",
+  "kind": "weapon",
+  "slot": 3,
+  "rarity": 5,
+  "skills": {
+   "552982656": 1
+  }
+ },
+ {
+  "id": "cac8d4d4-c1cc-4cb9-beea-5b5bb0080750",
+  "kind": "weapon",
+  "slot": 3,
+  "rarity": 5,
+  "skills": {
+   "-2123993856": 1
+  }
+ },
+ {
+  "id": "72ef3085-2d76-4504-9a91-a948ed921a24",
+  "kind": "weapon",
+  "slot": 1,
+  "rarity": 3,
+  "skills": {
+   "-420608864": 1
+  }
+ },
+ {
+  "id": "07df2e47-6a12-4e1b-96a2-fa58be7f5561",
+  "kind": "weapon",
+  "slot": 2,
+  "rarity": 4,
+  "skills": {
+   "-420608864": 2
+  }
+ },
+ {
+  "id": "212b30e9-69c0-46da-8f07-6877d9cb75de",
+  "kind": "weapon",
+  "slot": 3,
+  "rarity": 5,
+  "skills": {
+   "-420608864": 3
+  }
+ },
+ {
+  "id": "a83f9ac7-68c9-4e82-a696-b21fefe3db59",
+  "kind": "weapon",
+  "slot": 3,
+  "rarity": 5,
+  "skills": {
+   "-1507579776": 1
+  }
+ },
+ {
+  "id": "98317ce9-b1e2-421f-be5e-ed3cebbef6f0",
+  "kind": "weapon",
+  "slot": 1,
+  "rarity": 3,
+  "skills": {
+   "1711950720": 1
+  }
+ },
+ {
+  "id": "2b1d6d17-ec38-4ad4-b1db-406ff0837410",
+  "kind": "weapon",
+  "slot": 2,
+  "rarity": 4,
+  "skills": {
+   "1711950720": 2
+  }
+ },
+ {
+  "id": "cc039f78-2c92-43ea-887b-bc2889ab841c",
+  "kind": "weapon",
+  "slot": 3,
+  "rarity": 5,
+  "skills": {
+   "1711950720": 3
+  }
+ },
+ {
+  "id": "d3804644-036a-4806-9a25-07fc150c5419",
+  "kind": "weapon",
+  "slot": 3,
+  "rarity": 7,
+  "skills": {
+   "1711950720": 3,
+   "-562534336": 1
+  }
+ },
+ {
+  "id": "cedc1e3b-244e-4b8a-9fae-d197741d0c98",
+  "kind": "weapon",
+  "slot": 3,
+  "rarity": 7,
+  "skills": {
+   "1711950720": 3,
+   "508916704": 1
+  }
+ },
+ {
+  "id": "2ccbff30-4ab7-4d0b-9f6f-59aadbc77e34",
+  "kind": "weapon",
+  "slot": 3,
+  "rarity": 7,
+  "skills": {
+   "1711950720": 3,
+   "1268070400": 1
+  }
+ },
+ {
+  "id": "2415de00-736a-434f-a9ba-278d1186a0b5",
+  "kind": "weapon",
+  "slot": 3,
+  "rarity": 7,
+  "skills": {
+   "1711950720": 3,
+   "1452140672": 1
+  }
+ },
+ {
+  "id": "543cadb9-49bd-4d13-828b-6ed9dd8c1967",
+  "kind": "weapon",
+  "slot": 3,
+  "rarity": 7,
+  "skills": {
+   "1711950720": 3,
+   "-776946176": 1
+  }
+ },
+ {
+  "id": "0599d058-7893-44dd-bbb7-06501f74b2da",
+  "kind": "weapon",
+  "slot": 3,
+  "rarity": 7,
+  "skills": {
+   "1711950720": 3,
+   "-420608864": 1
+  }
+ },
+ {
+  "id": "ef3e365a-0e9a-4b70-93a1-8d0a339ce599",
+  "kind": "weapon",
+  "slot": 3,
+  "rarity": 7,
+  "skills": {
+   "1711950720": 3,
+   "-307644128": 1
+  }
+ },
+ {
+  "id": "ca996101-34fb-43e1-b41b-25c4cb8b925c",
+  "kind": "weapon",
+  "slot": 1,
+  "rarity": 3,
+  "skills": {
+   "1613139840": 1
+  }
+ },
+ {
+  "id": "89453d97-389f-4e99-a1db-d51d70c4ecda",
+  "kind": "weapon",
+  "slot": 2,
+  "rarity": 4,
+  "skills": {
+   "1613139840": 2
+  }
+ },
+ {
+  "id": "d6697eeb-c636-48aa-975f-b1231c135f6e",
+  "kind": "weapon",
+  "slot": 3,
+  "rarity": 5,
+  "skills": {
+   "1613139840": 3
+  }
+ },
+ {
+  "id": "49def684-faec-484a-a809-cda8af8d95de",
+  "kind": "weapon",
+  "slot": 3,
+  "rarity": 7,
+  "skills": {
+   "1613139840": 3,
+   "-562534336": 1
+  }
+ },
+ {
+  "id": "755ea468-553b-43f6-b1a9-ff4bfdb7e972",
+  "kind": "weapon",
+  "slot": 3,
+  "rarity": 7,
+  "skills": {
+   "1613139840": 3,
+   "508916704": 1
+  }
+ },
+ {
+  "id": "37c7172d-5459-4ddd-b994-19da1182cc9a",
+  "kind": "weapon",
+  "slot": 3,
+  "rarity": 7,
+  "skills": {
+   "1613139840": 3,
+   "1268070400": 1
+  }
+ },
+ {
+  "id": "267e83b7-7c5f-4f3e-b2ae-60f68be94bd0",
+  "kind": "weapon",
+  "slot": 3,
+  "rarity": 7,
+  "skills": {
+   "1613139840": 3,
+   "1452140672": 1
+  }
+ },
+ {
+  "id": "24680cce-8813-4292-a8ec-b6227929a80e",
+  "kind": "weapon",
+  "slot": 3,
+  "rarity": 7,
+  "skills": {
+   "1613139840": 3,
+   "-776946176": 1
+  }
+ },
+ {
+  "id": "49a9d6c4-ce68-46f1-9242-910c47505655",
+  "kind": "weapon",
+  "slot": 3,
+  "rarity": 7,
+  "skills": {
+   "1613139840": 3,
+   "-420608864": 1
+  }
+ },
+ {
+  "id": "bf61ade6-50e0-45ac-8a33-03cc4a999cff",
+  "kind": "weapon",
+  "slot": 3,
+  "rarity": 7,
+  "skills": {
+   "1613139840": 3,
+   "-307644128": 1
+  }
+ },
+ {
+  "id": "a7d70150-875e-4d3b-9b8d-b05859c5deca",
+  "kind": "weapon",
+  "slot": 1,
+  "rarity": 3,
+  "skills": {
+   "-160562336": 1
+  }
+ },
+ {
+  "id": "241bfc28-b8fd-409c-a3fc-2f85eb7c7476",
+  "kind": "weapon",
+  "slot": 2,
+  "rarity": 4,
+  "skills": {
+   "-160562336": 2
+  }
+ },
+ {
+  "id": "663c75db-78a9-4390-bc48-bd2b8153ee93",
+  "kind": "weapon",
+  "slot": 2,
+  "rarity": 4,
+  "skills": {
+   "919683456": 1
+  }
+ },
+ {
+  "id": "d8bdaef2-d609-4c86-ab9f-a3db5f28d604",
+  "kind": "weapon",
+  "slot": 3,
+  "rarity": 5,
+  "skills": {
+   "-676967744": 1
+  }
+ },
+ {
+  "id": "9aa506a3-5360-40f5-b044-0336f25d74e3",
+  "kind": "weapon",
+  "slot": 3,
+  "rarity": 5,
+  "skills": {
+   "169998480": 1
+  }
+ },
+ {
+  "id": "d318b375-59ea-4ee9-acb9-3c09515f02d2",
+  "kind": "weapon",
+  "slot": 2,
+  "rarity": 4,
+  "skills": {
+   "-2022542848": 1
+  }
+ },
+ {
+  "id": "a03d6ee2-2946-41da-92ad-901db2cd62a3",
+  "kind": "weapon",
+  "slot": 2,
+  "rarity": 4,
+  "skills": {
+   "-181774400": 1
+  }
+ },
+ {
+  "id": "6acce745-6eea-4500-ab9f-6d9e388eba37",
+  "kind": "armor",
+  "slot": 1,
+  "rarity": 3,
+  "skills": {
+   "1077686656": 1
+  }
+ },
+ {
+  "id": "89a8d261-74fb-49c9-b3b6-e3eda412c863",
+  "kind": "armor",
+  "slot": 1,
+  "rarity": 3,
+  "skills": {
+   "1346775424": 1
+  }
+ },
+ {
+  "id": "f785ec25-3674-46cb-a655-532e0d2f4a14",
+  "kind": "armor",
+  "slot": 1,
+  "rarity": 3,
+  "skills": {
+   "1425756032": 1
+  }
+ },
+ {
+  "id": "f5d8abdc-f8dd-4b6d-9ef0-1d07bc3de3fd",
+  "kind": "armor",
+  "slot": 1,
+  "rarity": 3,
+  "skills": {
+   "383104832": 1
+  }
+ },
+ {
+  "id": "6e0dc9fb-0d42-4e54-8d9b-db0ae82827c5",
+  "kind": "armor",
+  "slot": 1,
+  "rarity": 3,
+  "skills": {
+   "2143068800": 1
+  }
+ },
+ {
+  "id": "ee9cdcc5-4e11-434d-a393-c67a638e05c2",
+  "kind": "armor",
+  "slot": 1,
+  "rarity": 3,
+  "skills": {
+   "652161472": 1
+  }
+ },
+ {
+  "id": "87ef6cea-00e6-4ad6-a306-1777c5dc4349",
+  "kind": "armor",
+  "slot": 1,
+  "rarity": 3,
+  "skills": {
+   "-2125233152": 1
+  }
+ },
+ {
+  "id": "1769eca6-8f4a-4122-bbac-673235de25cd",
+  "kind": "armor",
+  "slot": 1,
+  "rarity": 3,
+  "skills": {
+   "1459579264": 1
+  }
+ },
+ {
+  "id": "0cc051dc-293e-462d-90c1-8db054e252ef",
+  "kind": "armor",
+  "slot": 1,
+  "rarity": 3,
+  "skills": {
+   "522288832": 1
+  }
+ },
+ {
+  "id": "3c01fd2c-c5d5-4ab1-a66d-566d5952b2a3",
+  "kind": "armor",
+  "slot": 1,
+  "rarity": 3,
+  "skills": {
+   "-193031552": 1
+  }
+ },
+ {
+  "id": "4f350fc8-8a92-4773-8930-e96f5051b47e",
+  "kind": "armor",
+  "slot": 1,
+  "rarity": 3,
+  "skills": {
+   "1522518528": 1
+  }
+ },
+ {
+  "id": "aad943a9-f15b-442f-ac2c-a38e10b000b4",
+  "kind": "armor",
+  "slot": 1,
+  "rarity": 3,
+  "skills": {
+   "705317568": 1
+  }
+ },
+ {
+  "id": "03e74ca8-849a-41e6-926c-b924147284a2",
+  "kind": "armor",
+  "slot": 1,
+  "rarity": 3,
+  "skills": {
+   "1940820864": 1
+  }
+ },
+ {
+  "id": "2ec12dcd-56e6-4b16-8045-918c831f31b6",
+  "kind": "armor",
+  "slot": 1,
+  "rarity": 3,
+  "skills": {
+   "1966172160": 1
+  }
+ },
+ {
+  "id": "c64d630a-b8bf-401a-8cdb-e94d3bf04e64",
+  "kind": "armor",
+  "slot": 1,
+  "rarity": 3,
+  "skills": {
+   "820385792": 1
+  }
+ },
+ {
+  "id": "962cfe7c-8415-4362-9f9f-3659be962f2e",
+  "kind": "armor",
+  "slot": 1,
+  "rarity": 3,
+  "skills": {
+   "-411441344": 1
+  }
+ },
+ {
+  "id": "29e2ade8-2d3e-48b3-8667-f7e3600a2b3a",
+  "kind": "armor",
+  "slot": 1,
+  "rarity": 3,
+  "skills": {
+   "424768352": 1
+  }
+ },
+ {
+  "id": "6389ebe6-27e2-4f93-a543-5c02e1604b2f",
+  "kind": "armor",
+  "slot": 1,
+  "rarity": 3,
+  "skills": {
+   "-1235658624": 1
+  }
+ },
+ {
+  "id": "4f437e47-d496-4264-986c-cba706986a22",
+  "kind": "armor",
+  "slot": 1,
+  "rarity": 3,
+  "skills": {
+   "-1121468544": 1
+  }
+ },
+ {
+  "id": "78fbba2b-46ef-4ecc-b3eb-8d12078e5765",
+  "kind": "armor",
+  "slot": 1,
+  "rarity": 3,
+  "skills": {
+   "-593005376": 1
+  }
+ },
+ {
+  "id": "92b82ebb-fcd4-432b-8cc4-f112e55a0351",
+  "kind": "armor",
+  "slot": 1,
+  "rarity": 3,
+  "skills": {
+   "-1689391744": 1
+  }
+ },
+ {
+  "id": "eb8fd120-690e-46d0-9116-86257b6c0fc2",
+  "kind": "armor",
+  "slot": 2,
+  "rarity": 4,
+  "skills": {
+   "-315492576": 1
+  }
+ },
+ {
+  "id": "57125e3b-9b49-4df4-a3e3-8b9e7f10f08a",
+  "kind": "armor",
+  "slot": 1,
+  "rarity": 3,
+  "skills": {
+   "-682586176": 1
+  }
+ },
+ {
+  "id": "907aa332-0405-4708-8f59-dc8b3b64fbaf",
+  "kind": "armor",
+  "slot": 1,
+  "rarity": 3,
+  "skills": {
+   "2045149568": 1
+  }
+ },
+ {
+  "id": "1c705562-69ce-4c44-9381-c990b48f195b",
+  "kind": "armor",
+  "slot": 3,
+  "rarity": 5,
+  "skills": {
+   "1865909632": 1
+  }
+ },
+ {
+  "id": "3ee0dd3d-536b-4d0b-8e9d-50de669d752d",
+  "kind": "armor",
+  "slot": 3,
+  "rarity": 5,
+  "skills": {
+   "1763191040": 1
+  }
+ },
+ {
+  "id": "075f5142-79f6-4364-a6c1-d0e26600fd99",
+  "kind": "armor",
+  "slot": 2,
+  "rarity": 4,
+  "skills": {
+   "422666624": 1
+  }
+ },
+ {
+  "id": "aaebdb67-795d-45a0-8a93-d3e0275fe013",
+  "kind": "armor",
+  "slot": 3,
+  "rarity": 5,
+  "skills": {
+   "565867136": 1
+  }
+ },
+ {
+  "id": "0352eb15-5c78-4f76-bbdc-e93593fafaf0",
+  "kind": "armor",
+  "slot": 3,
+  "rarity": 5,
+  "skills": {
+   "27684744": 1
+  }
+ },
+ {
+  "id": "b8cf2bde-c1ad-4022-9810-11d7f430f891",
+  "kind": "armor",
+  "slot": 3,
+  "rarity": 5,
+  "skills": {
+   "-856322816": 1
+  }
+ },
+ {
+  "id": "8d56e64b-e2f3-41c7-8bec-59186414d0d0",
+  "kind": "weapon",
+  "slot": 1,
+  "rarity": 3,
+  "skills": {
+   "-283334048": 1
+  }
+ },
+ {
+  "id": "3ca5db11-23e7-487c-8590-ac54bb871be5",
+  "kind": "weapon",
+  "slot": 2,
+  "rarity": 4,
+  "skills": {
+   "-283334048": 2
+  }
+ },
+ {
+  "id": "39b987cc-b5d9-4cc2-89b8-3c9893e0bead",
+  "kind": "weapon",
+  "slot": 3,
+  "rarity": 5,
+  "skills": {
+   "-283334048": 3
+  }
+ },
+ {
+  "id": "a31d3f07-c92d-449d-864c-7bb5043464cc",
+  "kind": "weapon",
+  "slot": 3,
+  "rarity": 7,
+  "skills": {
+   "-283334048": 3,
+   "-562534336": 1
+  }
+ },
+ {
+  "id": "8769403c-86fa-42e2-a700-5c0ce40b170e",
+  "kind": "weapon",
+  "slot": 3,
+  "rarity": 7,
+  "skills": {
+   "-283334048": 3,
+   "508916704": 1
+  }
+ },
+ {
+  "id": "62d0ff25-9754-4c5d-b20e-435b822b0418",
+  "kind": "weapon",
+  "slot": 3,
+  "rarity": 7,
+  "skills": {
+   "-283334048": 3,
+   "1268070400": 1
+  }
+ },
+ {
+  "id": "aff4308d-5cfd-430b-807d-081df79ab8c2",
+  "kind": "weapon",
+  "slot": 3,
+  "rarity": 7,
+  "skills": {
+   "-283334048": 3,
+   "1452140672": 1
+  }
+ },
+ {
+  "id": "87c14279-4853-41c2-8f0e-ec33b927d4f7",
+  "kind": "weapon",
+  "slot": 3,
+  "rarity": 7,
+  "skills": {
+   "-283334048": 3,
+   "-776946176": 1
+  }
+ },
+ {
+  "id": "a4745fb4-8e0e-47e2-900e-2406d19f9022",
+  "kind": "weapon",
+  "slot": 3,
+  "rarity": 7,
+  "skills": {
+   "-283334048": 3,
+   "1160639488": 1
+  }
+ },
+ {
+  "id": "7cc5fb14-db4e-4ca4-b9c4-0868af8da494",
+  "kind": "weapon",
+  "slot": 3,
+  "rarity": 7,
+  "skills": {
+   "-283334048": 3,
+   "-420608864": 1
+  }
+ },
+ {
+  "id": "51666398-87fc-46a9-87a6-7288b6787f21",
+  "kind": "weapon",
+  "slot": 3,
+  "rarity": 7,
+  "skills": {
+   "-283334048": 3,
+   "-893407296": 1
+  }
+ },
+ {
+  "id": "abfa6efd-3cea-4f52-b7de-73a9df7ecb81",
+  "kind": "weapon",
+  "slot": 1,
+  "rarity": 3,
+  "skills": {
+   "691199232": 1
+  }
+ },
+ {
+  "id": "84a8cef2-035a-4ff4-bf9d-232d30f90856",
+  "kind": "weapon",
+  "slot": 2,
+  "rarity": 4,
+  "skills": {
+   "691199232": 2
+  }
+ },
+ {
+  "id": "19fdeee8-6a52-4d70-841a-722551e84fdb",
+  "kind": "weapon",
+  "slot": 3,
+  "rarity": 5,
+  "skills": {
+   "691199232": 3
+  }
+ },
+ {
+  "id": "2abdf949-ac12-45d1-bc67-b9c5f1e9b293",
+  "kind": "weapon",
+  "slot": 3,
+  "rarity": 7,
+  "skills": {
+   "691199232": 3,
+   "-562534336": 1
+  }
+ },
+ {
+  "id": "76baa5e3-e22e-4c25-aecf-8c39c38acb6b",
+  "kind": "weapon",
+  "slot": 3,
+  "rarity": 7,
+  "skills": {
+   "691199232": 3,
+   "508916704": 1
+  }
+ },
+ {
+  "id": "2f9d5feb-f394-4c94-8bf6-93ff6e253b20",
+  "kind": "weapon",
+  "slot": 3,
+  "rarity": 7,
+  "skills": {
+   "691199232": 3,
+   "1268070400": 1
+  }
+ },
+ {
+  "id": "51ce9de2-c0f0-4f0e-bbc5-7ec19514de51",
+  "kind": "weapon",
+  "slot": 3,
+  "rarity": 7,
+  "skills": {
+   "691199232": 3,
+   "1452140672": 1
+  }
+ },
+ {
+  "id": "7981c85a-bcc1-4c7e-b5ea-358f9271090e",
+  "kind": "weapon",
+  "slot": 3,
+  "rarity": 7,
+  "skills": {
+   "691199232": 3,
+   "-776946176": 1
+  }
+ },
+ {
+  "id": "fa76bf2b-e6da-4d06-b55c-6063febb3798",
+  "kind": "weapon",
+  "slot": 3,
+  "rarity": 7,
+  "skills": {
+   "691199232": 3,
+   "1160639488": 1
+  }
+ },
+ {
+  "id": "87c1b472-356c-4019-aab2-84c9977adf5b",
+  "kind": "weapon",
+  "slot": 1,
+  "rarity": 3,
+  "skills": {
+   "-1946345856": 1
+  }
+ },
+ {
+  "id": "46284c45-6f6e-4c25-899f-d7d6d8e6146e",
+  "kind": "weapon",
+  "slot": 2,
+  "rarity": 4,
+  "skills": {
+   "-1946345856": 2
+  }
+ },
+ {
+  "id": "09ba02f0-e444-4f45-8f85-4d82a7439796",
+  "kind": "weapon",
+  "slot": 3,
+  "rarity": 5,
+  "skills": {
+   "-1946345856": 3
+  }
+ },
+ {
+  "id": "3246df43-6095-4d47-b081-2a1563fd657b",
+  "kind": "weapon",
+  "slot": 3,
+  "rarity": 7,
+  "skills": {
+   "-1946345856": 3,
+   "1160639488": 1
+  }
+ },
+ {
+  "id": "e660ab27-697d-4a0d-8a3b-322721fa09f4",
+  "kind": "weapon",
+  "slot": 3,
+  "rarity": 7,
+  "skills": {
+   "-1946345856": 3,
+   "-893407296": 1
+  }
+ },
+ {
+  "id": "72afcffc-72f8-405e-a4be-dea45095a891",
+  "kind": "weapon",
+  "slot": 3,
+  "rarity": 7,
+  "skills": {
+   "-1946345856": 3,
+   "-307644128": 1
+  }
+ },
+ {
+  "id": "c95ff7ab-0637-4cb4-b65d-dcb3eda26944",
+  "kind": "weapon",
+  "slot": 1,
+  "rarity": 3,
+  "skills": {
+   "-893407296": 1
+  }
+ },
+ {
+  "id": "ba2f4e44-700e-47bc-8fba-597dff9c529c",
+  "kind": "weapon",
+  "slot": 2,
+  "rarity": 4,
+  "skills": {
+   "-893407296": 2
+  }
+ },
+ {
+  "id": "037d6f7b-1da3-4f7f-ac03-c18d20ef2edc",
+  "kind": "weapon",
+  "slot": 3,
+  "rarity": 5,
+  "skills": {
+   "-893407296": 3
+  }
+ },
+ {
+  "id": "e3a39900-9591-40c5-acc5-7c7b4799faa8",
+  "kind": "weapon",
+  "slot": 1,
+  "rarity": 3,
+  "skills": {
+   "1758661504": 1
+  }
+ },
+ {
+  "id": "9197aa3f-7241-4714-89eb-1cd4aa252660",
+  "kind": "weapon",
+  "slot": 2,
+  "rarity": 4,
+  "skills": {
+   "1758661504": 2
+  }
+ },
+ {
+  "id": "85aedbf0-9343-473e-aecb-73139534bd2f",
+  "kind": "weapon",
+  "slot": 3,
+  "rarity": 5,
+  "skills": {
+   "1758661504": 3
+  }
+ },
+ {
+  "id": "3fcd1ff9-496c-4f51-80ed-621d13ada61a",
+  "kind": "weapon",
+  "slot": 1,
+  "rarity": 3,
+  "skills": {
+   "-596764096": 1
+  }
+ },
+ {
+  "id": "217b9d24-7826-42b1-b299-978d8fc53b3b",
+  "kind": "weapon",
+  "slot": 2,
+  "rarity": 4,
+  "skills": {
+   "-596764096": 2
+  }
+ },
+ {
+  "id": "7bdd899b-e996-466c-a572-f966fdc88838",
+  "kind": "weapon",
+  "slot": 3,
+  "rarity": 5,
+  "skills": {
+   "-596764096": 3
+  }
+ },
+ {
+  "id": "e8a7bcc3-a1f0-4a62-b297-f804a2bd6f7a",
+  "kind": "weapon",
+  "slot": 1,
+  "rarity": 3,
+  "skills": {
+   "-1961116288": 1
+  }
+ },
+ {
+  "id": "4a74115d-48bd-4ef1-adbf-fc56794c17f2",
+  "kind": "weapon",
+  "slot": 2,
+  "rarity": 4,
+  "skills": {
+   "-1961116288": 2
+  }
+ },
+ {
+  "id": "ad8de6e3-545a-4b86-97d1-dfc5d630cc2e",
+  "kind": "weapon",
+  "slot": 3,
+  "rarity": 5,
+  "skills": {
+   "-1961116288": 3
+  }
+ },
+ {
+  "id": "f7daaa98-bb09-4371-bd4f-534ff311b0eb",
+  "kind": "weapon",
+  "slot": 3,
+  "rarity": 7,
+  "skills": {
+   "-1961116288": 3,
+   "-562534336": 1
+  }
+ },
+ {
+  "id": "abbbf140-4e1c-44af-b6ff-74a28c3d72c2",
+  "kind": "weapon",
+  "slot": 3,
+  "rarity": 7,
+  "skills": {
+   "-1961116288": 3,
+   "508916704": 1
+  }
+ },
+ {
+  "id": "f86b91fb-1544-4351-9248-e2c42d11a89a",
+  "kind": "weapon",
+  "slot": 3,
+  "rarity": 7,
+  "skills": {
+   "-1961116288": 3,
+   "1268070400": 1
+  }
+ },
+ {
+  "id": "a3205fef-b628-489a-9c8a-47e4c6205095",
+  "kind": "weapon",
+  "slot": 3,
+  "rarity": 7,
+  "skills": {
+   "-1961116288": 3,
+   "1452140672": 1
+  }
+ },
+ {
+  "id": "56400845-9bab-4414-bdeb-d654b36ec8b8",
+  "kind": "weapon",
+  "slot": 3,
+  "rarity": 7,
+  "skills": {
+   "-1961116288": 3,
+   "-776946176": 1
+  }
+ },
+ {
+  "id": "6e142c55-7f4c-4e37-9543-74fad29ea8c3",
+  "kind": "weapon",
+  "slot": 3,
+  "rarity": 7,
+  "skills": {
+   "-1961116288": 3,
+   "1160639488": 1
+  }
+ },
+ {
+  "id": "58e9bdfd-4cad-4408-84b6-4916fc134ec0",
+  "kind": "weapon",
+  "slot": 3,
+  "rarity": 7,
+  "skills": {
+   "-1961116288": 3,
+   "-893407296": 1
+  }
+ },
+ {
+  "id": "3c2a49c0-ccab-4953-9607-b07f95a40008",
+  "kind": "weapon",
+  "slot": 3,
+  "rarity": 7,
+  "skills": {
+   "-1961116288": 3,
+   "-307644128": 1
+  }
+ },
+ {
+  "id": "3d1213f7-94ab-453f-8451-263e8e8d3b44",
+  "kind": "armor",
+  "slot": 2,
+  "rarity": 4,
+  "skills": {
+   "1470960256": 1
+  }
+ },
+ {
+  "id": "246cf2dd-69db-42f2-aba9-cd9faa4249f6",
+  "kind": "armor",
+  "slot": 2,
+  "rarity": 7,
+  "skills": {
+   "-1700743296": 1
+  }
+ },
+ {
+  "id": "cc2f52fb-83af-4629-8b1f-6f4db480e1d3",
+  "kind": "armor",
+  "slot": 2,
+  "rarity": 4,
+  "skills": {
+   "-171796848": 1
+  }
+ },
+ {
+  "id": "a396ba60-2907-4753-a0de-e89c6e62d433",
+  "kind": "armor",
+  "slot": 1,
+  "rarity": 5,
+  "skills": {
+   "-1662120192": 1
+  }
+ },
+ {
+  "id": "2601248e-6f99-4f4e-b67d-33323804dce1",
+  "kind": "weapon",
+  "slot": 2,
+  "rarity": 4,
+  "skills": {
+   "-1237438336": 1
+  }
+ },
+ {
+  "id": "57ddb44f-a210-4f2d-812d-d42daf16898f",
+  "kind": "weapon",
+  "slot": 3,
+  "rarity": 5,
+  "skills": {
+   "-1237438336": 2,
+   "1": 1
+  }
+ },
+ {
+  "id": "bd2c813d-90b0-4095-8866-a290187c9c3a",
+  "kind": "weapon",
+  "slot": 3,
+  "rarity": 5,
+  "skills": {
+   "-1237438336": 2,
+   "-2096489472": 1
+  }
+ },
+ {
+  "id": "248710c0-f987-447d-8883-2da4fbb1be78",
+  "kind": "weapon",
+  "slot": 3,
+  "rarity": 5,
+  "skills": {
+   "-1237438336": 2,
+   "686533440": 1
+  }
+ },
+ {
+  "id": "2fdcfa51-fec1-40ef-a926-aee40caadfe6",
+  "kind": "weapon",
+  "slot": 3,
+  "rarity": 5,
+  "skills": {
+   "-1237438336": 2,
+   "1160639488": 1
+  }
+ },
+ {
+  "id": "12331e57-6ac1-43a9-b390-4a3f51110bd2",
+  "kind": "weapon",
+  "slot": 3,
+  "rarity": 5,
+  "skills": {
+   "-1237438336": 2,
+   "-893407296": 1
+  }
+ },
+ {
+  "id": "add98000-a32a-468d-b4e8-634425a8c720",
+  "kind": "weapon",
+  "slot": 2,
+  "rarity": 4,
+  "skills": {
+   "353114912": 1
+  }
+ },
+ {
+  "id": "877eead1-30b8-4ecd-a0ae-c5249bb32c33",
+  "kind": "weapon",
+  "slot": 3,
+  "rarity": 5,
+  "skills": {
+   "353114912": 1,
+   "1": 1
+  }
+ },
+ {
+  "id": "97497534-8115-41a8-94f8-d21e8d2a97fa",
+  "kind": "weapon",
+  "slot": 3,
+  "rarity": 5,
+  "skills": {
+   "353114912": 1,
+   "-2096489472": 1
+  }
+ },
+ {
+  "id": "23990b74-6b60-4b8f-9091-ba7b986c2efa",
+  "kind": "weapon",
+  "slot": 3,
+  "rarity": 5,
+  "skills": {
+   "353114912": 1,
+   "686533440": 1
+  }
+ },
+ {
+  "id": "71827907-784a-4f5c-87e4-d2004bdda83e",
+  "kind": "weapon",
+  "slot": 3,
+  "rarity": 5,
+  "skills": {
+   "353114912": 1,
+   "1160639488": 1
+  }
+ },
+ {
+  "id": "451ba167-6d0a-47b2-b7d0-5e74d2dcb235",
+  "kind": "weapon",
+  "slot": 3,
+  "rarity": 5,
+  "skills": {
+   "353114912": 1,
+   "-893407296": 1
+  }
+ },
+ {
+  "id": "73305315-85e1-4558-ac98-9b0d177abb52",
+  "kind": "weapon",
+  "slot": 2,
+  "rarity": 4,
+  "skills": {
+   "402237312": 1
+  }
+ },
+ {
+  "id": "a583941c-fbe4-4bdf-bf03-00c7967f4e29",
+  "kind": "weapon",
+  "slot": 3,
+  "rarity": 5,
+  "skills": {
+   "402237312": 1,
+   "1": 1
+  }
+ },
+ {
+  "id": "bce1f141-49e6-496b-a646-5050a2e4f420",
+  "kind": "weapon",
+  "slot": 3,
+  "rarity": 5,
+  "skills": {
+   "402237312": 1,
+   "-2096489472": 1
+  }
+ },
+ {
+  "id": "7c286f8d-8050-4cf4-b2c2-12f52acfee89",
+  "kind": "weapon",
+  "slot": 3,
+  "rarity": 5,
+  "skills": {
+   "402237312": 1,
+   "686533440": 1
+  }
+ },
+ {
+  "id": "aeded0f7-079a-4f06-822e-5e4166b64d49",
+  "kind": "weapon",
+  "slot": 3,
+  "rarity": 5,
+  "skills": {
+   "402237312": 1,
+   "1160639488": 1
+  }
+ },
+ {
+  "id": "1312cc24-e7f1-409c-aef4-fb06d5fda547",
+  "kind": "armor",
+  "slot": 1,
+  "rarity": 3,
+  "skills": {
+   "1639440000": 1
+  }
+ },
+ {
+  "id": "4d59ab2e-44fe-42be-bc04-00f6d60dcf5c",
+  "kind": "weapon",
+  "slot": 2,
+  "rarity": 5,
+  "skills": {
+   "-1629629184": 1
+  }
+ },
+ {
+  "id": "6d667c59-edf4-4595-baae-f3f34b011df7",
+  "kind": "weapon",
+  "slot": 3,
+  "rarity": 6,
+  "skills": {
+   "-1629629184": 1,
+   "1": 1
+  }
+ },
+ {
+  "id": "a592b08c-1d8d-4116-af79-2c085397d7fc",
+  "kind": "weapon",
+  "slot": 3,
+  "rarity": 6,
+  "skills": {
+   "-1629629184": 1,
+   "-2096489472": 1
+  }
+ },
+ {
+  "id": "a74af117-7db6-4cee-98bc-b3b10e277124",
+  "kind": "weapon",
+  "slot": 3,
+  "rarity": 6,
+  "skills": {
+   "-1629629184": 1,
+   "686533440": 1
+  }
+ },
+ {
+  "id": "d95063c0-ef6f-4137-9de9-73f12654341d",
+  "kind": "weapon",
+  "slot": 3,
+  "rarity": 6,
+  "skills": {
+   "-1629629184": 1,
+   "1160639488": 1
+  }
+ },
+ {
+  "id": "36df11e8-6a01-4256-8f16-20934034fb51",
+  "kind": "weapon",
+  "slot": 3,
+  "rarity": 6,
+  "skills": {
+   "-1629629184": 1,
+   "-420608864": 1
+  }
+ },
+ {
+  "id": "830678d0-5d14-4020-8d59-feae9435b1b8",
+  "kind": "weapon",
+  "slot": 3,
+  "rarity": 6,
+  "skills": {
+   "-1629629184": 1,
+   "-893407296": 1
+  }
+ },
+ {
+  "id": "2b80cec5-0b39-40b1-9052-5a1d67508bc3",
+  "kind": "weapon",
+  "slot": 3,
+  "rarity": 6,
+  "skills": {
+   "-1629629184": 1,
+   "-307644128": 1
+  }
+ },
+ {
+  "id": "ded15ac3-a8cc-41d9-bcaa-d15325a39d0f",
+  "kind": "weapon",
+  "slot": 1,
+  "rarity": 3,
+  "skills": {
+   "-307644128": 1
+  }
+ },
+ {
+  "id": "ea58742c-87a0-457c-8079-3ffe7b083238",
+  "kind": "weapon",
+  "slot": 2,
+  "rarity": 4,
+  "skills": {
+   "-307644128": 2
+  }
+ },
+ {
+  "id": "d6086750-71cb-4a37-94bc-afe2ecf809aa",
+  "kind": "weapon",
+  "slot": 3,
+  "rarity": 5,
+  "skills": {
+   "-307644128": 3
+  }
+ },
+ {
+  "id": "f1bd8fc1-0352-4e76-902d-5f1ace25d044",
+  "kind": "armor",
+  "slot": 2,
+  "rarity": 4,
+  "skills": {
+   "144660544": 1
+  }
+ },
+ {
+  "id": "7ddfdd4c-2814-431e-84a5-280bb6538fa2",
+  "kind": "armor",
+  "slot": 2,
+  "rarity": 4,
+  "skills": {
+   "673822976": 1
+  }
+ },
+ {
+  "id": "013e8816-a01d-438c-aea0-c774086feaf6",
+  "kind": "armor",
+  "slot": 2,
+  "rarity": 4,
+  "skills": {
+   "192746944": 1
+  }
+ },
+ {
+  "id": "23e5204a-0829-4c8c-8abe-413808ffd75e",
+  "kind": "weapon",
+  "slot": 1,
+  "rarity": 3,
+  "skills": {
+   "-1674114176": 1
+  }
+ },
+ {
+  "id": "efe4d7da-7040-4faa-9ce2-cc7e9d966ebe",
+  "kind": "weapon",
+  "slot": 2,
+  "rarity": 4,
+  "skills": {
+   "-1674114176": 2
+  }
+ },
+ {
+  "id": "6153863c-d45c-4003-b652-1f60c88e5463",
+  "kind": "weapon",
+  "slot": 3,
+  "rarity": 5,
+  "skills": {
+   "-1674114176": 3
+  }
+ },
+ {
+  "id": "edc44d8e-d238-4a07-8d96-0c45e7da7a46",
+  "kind": "weapon",
+  "slot": 3,
+  "rarity": 6,
+  "skills": {
+   "-1674114176": 3,
+   "-562534336": 1
+  }
+ },
+ {
+  "id": "379276a6-07b4-4dbc-804c-a869521b1104",
+  "kind": "weapon",
+  "slot": 3,
+  "rarity": 6,
+  "skills": {
+   "-1674114176": 3,
+   "508916704": 1
+  }
+ },
+ {
+  "id": "c3c586ff-0051-4784-b97d-4f31314080b6",
+  "kind": "weapon",
+  "slot": 3,
+  "rarity": 6,
+  "skills": {
+   "-1674114176": 3,
+   "1268070400": 1
+  }
+ },
+ {
+  "id": "21b67d81-8309-4899-a1fc-a64660eb691b",
+  "kind": "weapon",
+  "slot": 3,
+  "rarity": 6,
+  "skills": {
+   "-1674114176": 3,
+   "1452140672": 1
+  }
+ },
+ {
+  "id": "e8cb8be4-307c-43c6-9a23-e1130c42f7f0",
+  "kind": "weapon",
+  "slot": 3,
+  "rarity": 6,
+  "skills": {
+   "-1674114176": 3,
+   "-776946176": 1
+  }
+ },
+ {
+  "id": "5c2358cf-2e35-47f8-8232-50cdfb0fdde0",
+  "kind": "weapon",
+  "slot": 3,
+  "rarity": 6,
+  "skills": {
+   "-1674114176": 3,
+   "1160639488": 1
+  }
+ },
+ {
+  "id": "928a4dec-bcff-4cd1-8e97-42f4a66a7a2d",
+  "kind": "weapon",
+  "slot": 3,
+  "rarity": 6,
+  "skills": {
+   "-1674114176": 3,
+   "-307644128": 1
+  }
+ },
+ {
+  "id": "99de764b-c84c-4cd7-b67b-4d81b985fa0e",
+  "kind": "armor",
+  "slot": 1,
+  "rarity": 3,
+  "skills": {
+   "-1073401280": 1
+  }
+ },
+ {
+  "id": "9a55f8c3-5672-43e8-ba3a-b3b934070a69",
+  "kind": "armor",
+  "slot": 1,
+  "rarity": 3,
+  "skills": {
+   "-895828480": 1
+  }
+ },
+ {
+  "id": "67e6d357-499f-4ed8-9dc4-efb4fce4b78a",
+  "kind": "armor",
+  "slot": 1,
+  "rarity": 3,
+  "skills": {
+   "-609509888": 1
+  }
+ },
+ {
+  "id": "1b66b6c8-f084-4602-9865-8b4e723ea0eb",
+  "kind": "armor",
+  "slot": 1,
+  "rarity": 3,
+  "skills": {
+   "742695104": 1
+  }
+ },
+ {
+  "id": "1b4b9e8f-ce21-4327-96f3-1f3c2bd714cc",
+  "kind": "armor",
+  "slot": 1,
+  "rarity": 3,
+  "skills": {
+   "1472632704": 1
+  }
+ },
+ {
+  "id": "44c09b86-e8fb-4fec-baa8-03e5022839c6",
+  "kind": "armor",
+  "slot": 1,
+  "rarity": 3,
+  "skills": {
+   "634068352": 1
+  }
+ },
+ {
+  "id": "8723c64f-de50-4eab-a125-a2bc06ce16e2",
+  "kind": "weapon",
+  "slot": 1,
+  "rarity": 3,
+  "skills": {
+   "802725120": 1
+  }
+ },
+ {
+  "id": "1fc64d70-47c4-4b01-844e-41ca5fa7c413",
+  "kind": "weapon",
+  "slot": 2,
+  "rarity": 4,
+  "skills": {
+   "802725120": 2
+  }
+ },
+ {
+  "id": "d23a62d4-1332-42ce-97cc-5d6104d49f54",
+  "kind": "weapon",
+  "slot": 3,
+  "rarity": 5,
+  "skills": {
+   "802725120": 2,
+   "1": 1
+  }
+ },
+ {
+  "id": "fa1036ab-03bc-4ffb-9a1b-06624cc5f541",
+  "kind": "weapon",
+  "slot": 3,
+  "rarity": 5,
+  "skills": {
+   "802725120": 2,
+   "-2096489472": 1
+  }
+ },
+ {
+  "id": "18b8c374-e355-496d-95e0-851333ad30dc",
+  "kind": "weapon",
+  "slot": 3,
+  "rarity": 5,
+  "skills": {
+   "802725120": 2,
+   "686533440": 1
+  }
+ },
+ {
+  "id": "8206c2bb-0656-479d-9919-a303ebb2d45b",
+  "kind": "weapon",
+  "slot": 3,
+  "rarity": 5,
+  "skills": {
+   "802725120": 2,
+   "1160639488": 1
+  }
+ },
+ {
+  "id": "221e624d-5fbf-4544-af2d-3b8e91de034f",
+  "kind": "weapon",
+  "slot": 3,
+  "rarity": 5,
+  "skills": {
+   "802725120": 2,
+   "-307644128": 1
+  }
+ },
+ {
+  "id": "0141e0d5-1922-4b67-8764-ec50f2eccf27",
+  "kind": "armor",
+  "slot": 1,
+  "rarity": 3,
+  "skills": {
+   "-201445760": 1
+  }
+ },
+ {
+  "id": "b74bc7bb-6798-450a-b2a3-153ebdd3dd14",
+  "kind": "armor",
+  "slot": 1,
+  "rarity": 3,
+  "skills": {
+   "-632440576": 1
+  }
+ },
+ {
+  "id": "10737a53-1d26-4f6c-ad82-0a48bedcfca7",
+  "kind": "armor",
+  "slot": 1,
+  "rarity": 3,
+  "skills": {
+   "-1304512512": 1
+  }
+ },
+ {
+  "id": "2b0a2d68-9fe8-42f1-b43b-bf37ebfb2ce1",
+  "kind": "armor",
+  "slot": 1,
+  "rarity": 3,
+  "skills": {
+   "78208296": 1
+  }
+ },
+ {
+  "id": "f6344f30-8e94-4726-b886-a1e4c65c7808",
+  "kind": "armor",
+  "slot": 1,
+  "rarity": 3,
+  "skills": {
+   "-692636288": 1
+  }
+ },
+ {
+  "id": "887f39a7-3261-4800-a855-816d1ad844ec",
+  "kind": "armor",
+  "slot": 1,
+  "rarity": 3,
+  "skills": {
+   "894530496": 1
+  }
+ },
+ {
+  "id": "6405a17a-53fd-4438-8564-b7bd122d465a",
+  "kind": "armor",
+  "slot": 2,
+  "rarity": 4,
+  "skills": {
+   "469540352": 1
+  }
+ },
+ {
+  "id": "9b9e48c6-1da0-4f2c-9e3e-5f0c800a2857",
+  "kind": "armor",
+  "slot": 1,
+  "rarity": 3,
+  "skills": {
+   "-857543744": 1
+  }
+ },
+ {
+  "id": "f396c164-7ebc-49e3-8348-b4e7b0363ad2",
+  "kind": "armor",
+  "slot": 2,
+  "rarity": 4,
+  "skills": {
+   "-481419552": 1
+  }
+ },
+ {
+  "id": "f1c30f76-0577-4826-b790-7cb034edbab8",
+  "kind": "armor",
+  "slot": 1,
+  "rarity": 3,
+  "skills": {
+   "-1684613760": 1
+  }
+ },
+ {
+  "id": "576fa269-7eb6-4be7-bd67-f183be9897b5",
+  "kind": "armor",
+  "slot": 1,
+  "rarity": 3,
+  "skills": {
+   "850626240": 1
+  }
+ },
+ {
+  "id": "99211231-12a9-4742-90bd-40aa0bff45a5",
+  "kind": "weapon",
+  "slot": 1,
+  "rarity": 3,
+  "skills": {
+   "1444935552": 1
+  }
+ },
+ {
+  "id": "25f95afd-bb78-42e8-b094-e54fb68f5bd8",
+  "kind": "weapon",
+  "slot": 2,
+  "rarity": 4,
+  "skills": {
+   "1444935552": 2
+  }
+ },
+ {
+  "id": "1a912cd9-030d-4ba6-b184-49a6d5b452da",
+  "kind": "weapon",
+  "slot": 3,
+  "rarity": 5,
+  "skills": {
+   "1444935552": 2,
+   "1": 1
+  }
+ },
+ {
+  "id": "064d4d7f-97b2-44cc-b86e-2eb3aff70dd3",
+  "kind": "weapon",
+  "slot": 3,
+  "rarity": 5,
+  "skills": {
+   "1444935552": 2,
+   "-2096489472": 1
+  }
+ },
+ {
+  "id": "edfb21f9-09a6-4f76-89b0-b3768827bc15",
+  "kind": "weapon",
+  "slot": 3,
+  "rarity": 5,
+  "skills": {
+   "1444935552": 2,
+   "686533440": 1
+  }
+ },
+ {
+  "id": "d93b41be-9d86-46dd-94ce-c13f7f3eb707",
+  "kind": "weapon",
+  "slot": 3,
+  "rarity": 5,
+  "skills": {
+   "1444935552": 2,
+   "1160639488": 1
+  }
+ },
+ {
+  "id": "10708512-bd45-41f2-9986-51d91e0a78af",
+  "kind": "weapon",
+  "slot": 3,
+  "rarity": 5,
+  "skills": {
+   "1444935552": 2,
+   "-893407296": 1
+  }
+ },
+ {
+  "id": "f37ff917-8704-416b-b6b8-9dc6cb00a578",
+  "kind": "weapon",
+  "slot": 3,
+  "rarity": 5,
+  "skills": {
+   "1444935552": 2,
+   "-307644128": 1
+  }
+ },
+ {
+  "id": "f126af2c-5383-4b48-bf9d-8446ddff4149",
+  "kind": "armor",
+  "slot": 1,
+  "rarity": 3,
+  "skills": {
+   "-257693696": 1
+  }
+ },
+ {
+  "id": "5600ae82-a40a-4a4e-a0b0-0fde2e2688aa",
+  "kind": "armor",
+  "slot": 1,
+  "rarity": 3,
+  "skills": {
+   "860517760": 1
+  }
+ },
+ {
+  "id": "da1da9f6-cff5-400e-83ea-73ee1c9bb29f",
+  "kind": "armor",
+  "slot": 1,
+  "rarity": 3,
+  "skills": {
+   "595870656": 1
+  }
+ },
+ {
+  "id": "c707cc13-2026-4cca-85c6-85c23c423500",
+  "kind": "armor",
+  "slot": 1,
+  "rarity": 3,
+  "skills": {
+   "898284480": 1
+  }
+ },
+ {
+  "id": "f1316168-38af-4476-8218-d944515b4003",
+  "kind": "armor",
+  "slot": 1,
+  "rarity": 3,
+  "skills": {
+   "1845834112": 1
+  }
+ }
+]

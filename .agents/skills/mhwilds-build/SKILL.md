@@ -1,0 +1,172 @@
+---
+name: mhwilds-build
+description: Build a Monster Hunter Wilds armor set for the weapon or playstyle the user names - research the current endgame build, rank the appraised talismans (鑑定護石) that are legal under the talisman rule table, and solve the sets locally from the game tables in data/ and i18n/, printing each set as a weapon-to-talisman table with defense, recommended decorations in the free slots, its skills and set bonuses, then a closing assessment, in the user's language. Also looks up what unlocks a piece of gear, the materials it is made from, which monsters drop a material and which quests reward it, and a quest's targets, prerequisites and rewards. Use when the user says 配裝, 幫我配, 我要玩, 終局裝備, 護石, 鑑定護石, 盾斧, 電鋸流, 狩獵笛, 素材, 掉落, 哪裡拿, 怎麼製作, 解鎖, 任務獎勵, or names an MH Wilds weapon, build, material or quest.
+---
+
+# MH Wilds build
+
+Every set is solved on this machine by `scripts/solve.py` from the game tables in `data/` and `i18n/`; no armor-set website is used to search. The web is only for researching what a playstyle wants.
+
+## When to use
+
+- The user wants a set (「幫我配一套裝備」, 「請幫我配出一套終局的盾斧裝備」, 「我要玩電鋸流」): run the Workflow, which starts by settling what is missing from the request.
+- The user asks which talisman to farm or to use for a build, or what to put in the free slots.
+- The user asks how to make, upgrade or reroll an Artian (機械) or 巨戟 weapon: answer from `references/artian.md`.
+- The user asks what unlocks a piece of gear or which quest gives it (「γ 裝要打什麼」「這個護石怎麼解鎖」): answer with `scripts/progress.py --gear` and `references/progression.md`.
+- The user asks what a piece of gear is made from or where a material comes from (「合金充能斧要什麼素材」「雌火龍的紅玉哪裡拿」): answer with `scripts/progress.py --gear` for the recipe and `--item` for one material.
+- The user asks about a quest: its targets, what to clear first, what it opens or what it rewards (「擊退護鎖刃龍有什麼獎勵」): answer with `scripts/progress.py --quest`.
+- The user asks about, saves or changes a build recorded for them: `scripts/sets.py` and `local/sets.json`.
+- The user asks for a build from their own talismans (用我的存檔配, 用我現有的護石, 看我現在的護石能配出什麼): the Workflow with the talisman answer set to their own; the `mhwilds-sync` skill syncs first.
+- The user asks how far they are: `progress.py --reach` (Steam only). Builds already follow the save's progress by default (Workflow step 1).
+- Not for refreshing `data/` and `i18n/`: that is the `update` skill.
+
+## Language
+
+Output follows the display language: Traditional Chinese (`zh-Hant`) by default, or Japanese (`ja`) or English (`en`). The setting is changeable: when the user asks for another language (「改成英文」, "switch to Japanese"), set the `lang` key of `local/settings.json` to the code, keeping every other key of the file (the platform, save folder and account live there too; format in `references/data-format.md`), and answer in that language from then on; `--lang` overrides it for one run. Skill, armor, weapon, element, monster and talisman names may be typed in any of the three languages; the scripts print them, and the Artian crafting and horn melody rows, in the display language. Your own prose (the 評語, the research summary) follows the same language. `references/` stays in English with Traditional Chinese game names.
+
+## Workflow
+
+In every command in this file and in `references/`, `<skill-dir>` is the folder that holds this `SKILL.md` (the skill's base directory): substitute its absolute path.
+
+On Steam with a configured save (`platform: steam` and `read_save: true`, with `save_dir` and `account`, in `local/settings.json`), `solve.py`, `sets.py show` and `progress.py --reach` each copy the save fresh on every run (never the original), read the item box and list what a set still lacks. On PS5, another platform, no platform set or no `read_save: true`, they read no save: `solve.py` and `sets.py show` say nothing about it, and `progress.py --reach` prints one line.
+
+Everything the user reads, the questions, the sets and the 評語, is in plain words in the display language. Never name a script, an option, a flag or a file path to the user; say what the build does instead (「只用你現在做得出來的裝備」, not the option that does it).
+
+1. **Settle the request.** A build needs four answers. Take each one the user's words already give, then ask the rest together in one short message, each with a few example answers, and ask only once. Whatever the user leaves unanswered takes its default; say in one line which defaults were used.
+   - **Weapon**: 「想用哪種武器？說武器種類就好，也可以指定某一把。」 No default: without a weapon nothing can be solved.
+   - **Direction**: 「想走什麼方向？例如：打得痛、輔助隊友、耐打好活，或某種打法（電鋸流）。有主要想打的魔物也可以說。」 Default: the strongest general build for that weapon.
+   - **Talismans**: 「護石要用最好的，還是只用你身上有的？」 Default, the best: the fixed talismans plus the top appraised talismans of step 4 (appraised ones only from HR100). Their own: run `mhwilds-sync` first, then solve on the talismans and decorations their save holds; this needs Steam with reading the save allowed, and without it say so in one line and use the best.
+   - **Progress**: on Steam with a configured save the default is only the armor and fixed talismans the save can craft now. Ask only when the request points past that (終局, 最強, 畢業), with two choices: 「要照目前階段做得出來的配，還是不管進度、直接配終局？」. The answer picks one; a user who volunteers 「刷得到的也算」 gets gear craftable now or farmable. Without a save, ask 「HR 到 100 了嗎？打過歷戰王了嗎？」 when the answer changes the gear, and exclude what they cannot make yet (step 3).
+2. **Data and recorded builds.** `data/` and `i18n/` hold the game tables (`references/data-format.md`). When they are missing, or the user says the game updated, run the `update` skill first. When `local/sets.json` exists, read the builds recorded for the user with `sets.py show`.
+3. **Research the build.** Search the web for the current endgame build of what the user named, newest sources first (Game8 game8.jp/mhwilds, chasgamers, the links in `references/builds/`). Game8 and Altema refuse plain fetches; read them with `agent-browser open <url>` then `agent-browser get text body`. A video the user names is read from its burned-in subtitles: ffmpeg cuts the asked range into one-frame-per-second subtitle strips tiled into sheets, which are read as images. Where a source and the game tables in `data/` disagree, the tables win. Turn the research into:
+   - target skills with levels (names from `i18n/<lang>/names.json`; series and group bonuses by bonus name, such as `黑蝕一體Ⅰ`);
+   - the weapon: its game name, and its series and group skill when it has them (巨戟 weapons do). A game weapon brings its own slots and weapon skills; a custom name needs `--weapon-slots`. A Hunting Horn's melodies come from its three notes, and `solve.py --weapon` prints them for any game horn; pick horns by the melodies the build needs;
+   - for an Artian (機械) or 巨戟 weapon, how to craft and upgrade it, following `references/artian.md`: the weapon type's three parts with each one's 性能類型 and 基礎攻擊力增強 or 會心率增強, the five 復原加成 to aim for, and on a 巨戟 weapon the 激化 type and the series and group skills to reroll for. Give only which bonuses to aim for, not how the random 復元強化 works; when the user shows a weapon's bonuses, grade them against the table there;
+   - for a build against one monster, what that monster demands: resistance floors (巨戟龍: fire 20), counter skills (耐震, 心眼) and the elements it is weak to;
+   - the fill list: the comfort and survival skills worth putting in free slots for this style, in priority order (damage first where a free weapon slot allows it, then survival such as 精靈加護, then comfort);
+   - the player's progress, per the step 1 answer. On Steam with a configured save, `progress.py --reach` shows the HR, the open quests and which gear is craftable now, farmable or locked; the solve takes `--reach now` for the current stage, `--reach farm` for 刷得到的也算, and neither for no limit. Without a save, when the user is below a stage (for example before HR100), check what unlocks each candidate piece and which quests supply it with `progress.py --gear`, and exclude what they cannot craft yet with `--exclude`. `references/progression.md` gives the exclusions and what the game files leave out.
+
+   Name the sources and their dates. Start from `references/builds/<style>.md` when it covers the style, and write a new or changed template back there.
+4. **Rank talismans.** Skip this step when appraised talismans are not unlocked yet (before HR100), or when the user chose their own talismans.
+
+   ```bash
+   python3 -I <skill-dir>/scripts/charms.py --skills '<name:lv,...>' --top 5 [--weapon-weight 1.5] [--rarity 7,8] [--item 老舊護身符] [--lang en]
+   ```
+
+   Raise `--weapon-weight` when the weapon's slots are the bottleneck. The table gives each talisman's slot value, its chance per appraisal of the item `--item` names (default 發光護符) and its import line. Series and group bonuses in the list are skipped.
+5. **Solve.** With the best talismans, solve once on the fixed talismans and every decoration, then again with the top appraised talismans of step 4 added as `--charm` lines, and keep the better result. With their own talismans, solve once with `--owned local/owned.json` after `mhwilds-sync` has written it. Apply the progress answer of step 1 in both cases. The answer is exactly one set built from the step 1 answers: never add a second version for another progress stage, another talisman source or another target list unless the user asks for it. When the user asks for several sets, pass the count as `--top N`, at most 5, and tell the user 5 is the most when they ask for more. When the targets find no set, drop or lower the least important target skills, say which ones in plain words, and solve again.
+
+   ```bash
+   python3 -I <skill-dir>/scripts/solve.py --skills '<name:lv,...,bonus>' \
+     --weapon '<weapon name>' [--weapon-slots 3-3-3] [--weapon-skills '<series>,<group>'] \
+     [--artian '火:攻擊,攻擊,會心' --restore '<復原加成>' [--surge 屬性激化]] \
+     [--charm '<import line>' ...] [--owned FILE] \
+     --fill '<skill:cap,...>' [--exclude '<regex>' ...] [--min-resist '火:20'] [--reach now|farm] [--lang en] [--top N]
+   ```
+
+   It prints the best set, or with `--top N` the best N sets that differ in at least two parts (`--distinct`), best defense first. Each set has a heading with defense and free slots, a line with the five elemental resistances (armor plus resistance skills, food not counted), and a table from the weapon to the talisman (equipment, defense, slots, decorations, the piece's skills; the weapon row's skill cell lists its own skills, series skill, group skill and 復原加成); then the activated skills with their effects, the skills the armor brings beyond the targets marked （附帶） and those the fill raised marked （補珠）; then the active series and group bonuses with their effects; then, on Steam with a configured save, the missing materials.
+
+   Defense reads `base（fully upgraded）`, per piece and for the set; sets rank by the fully upgraded total. The set total includes the defense a resistance skill adds at Lv3 (+10, from the game's skill values). A name ending in `+` is the piece after limit breaking (HR100): its upgraded value includes the extra levels, and rarity 5 and 6 pieces gain slots. Before HR100 exclude them with `--exclude '\+$'`.
+
+   Weapon:
+   - A game weapon named by `--weapon` adds its slots (unless `--weapon-slots` is given), its weapon skills, which count toward the targets (ask for the level the set should end at), and its weapon type. A name that is not a game weapon needs `--weapon-slots`.
+   - `--weapon-skills` gives the weapon's series skill, group skill or both, in any order and any language (`黑蝕龍之力,霸主之魂`); each counts as one piece toward its set bonus. On a 巨戟 weapon they are the skills to reroll for.
+   - The game keeps each 巨戟 weapon as three rows, one per 激化 type (攻擊激化, 會心激化, 屬性激化), which differ in attack, affinity and element but not in slots or skills; the solver names them `<name>（<type>）`, and either that name or `--weapon '<name>' --surge <type>` picks one.
+   - An Artian or 巨戟 weapon gets `--artian` and `--restore`, which print a 武器製作 table under the part table, from `data/artian.json`: the weapon type's three parts in order, each with its 性能類型 and production bonus; the element and, on a Charge Blade, the phial; the production bonuses, with 屬性增強 at the weapon type's value when the three parts share one element or status; the 激化 type and the skills to reroll for; then the 復原加成 target. `--artian` takes the parts in that order, `'火:攻擊,攻擊,會心'` for one type or `'火:攻擊,火:攻擊,龍:會心'` per part, where a type is an element or status, or 無 for none, and a bonus 攻擊 or 會心 (any language). Write `--restore` with the game's bonus names (基礎攻擊力強化EX×2、銳利度/裝填強化EX).
+   - A game Hunting Horn adds a 狩獵笛旋律 table: its notes, the melodies they play, its special performance (連消帶打之曲, 響鳴之曲 or 生命之曲), 響玉 and 響周波, from the game's horn tables.
+
+   Decorations:
+   - Each armor decoration goes in the smallest free slot it fits, largest decoration first, so the free slot levels count every level left.
+   - `--fill` puts recommended decorations in the free slots, marked （補）, in priority order: exact-size slots first, then any slot that fits; the skills it raises are marked （補珠）.
+   - Every weapon slot ends with a decoration of its own level: a smaller decoration in a larger slot is swapped for a slot-sized one that keeps its skills, preferring one that adds a skill (增彈珠Ⅱ【2】 in a level-3 slot becomes 增彈・匠珠【3】), and an empty weapon slot gets the largest decoration that fits. The extra skill follows the fill list, then 匠, 攻擊, 看破, skipping skills already at their maximum. A swap can still push a skill past its maximum; `sets.py check` shows it once the set is recorded.
+
+   Options:
+   - `--charm '<import line>'` adds an appraised talisman, repeatable.
+   - `--owned FILE` limits the search to a player's inventory: only the decoration kinds and talismans the file lists (format in `references/data-format.md`; `mhwilds-sync` writes it from a PC save as `local/owned.json`). Decorations are limited by kind, not count. The fixed talisman table and the step 4 ranking are left out; `--charm` lines still add.
+   - `--exclude` drops armor and fixed talismans whose name in any language matches, for gear the player cannot craft yet (`'γ$'`, `'\+$'`, a series name, or `護石` for every fixed talisman). Repeatable.
+   - `--reach now|farm` is Steam only: it keeps the armor pieces and fixed talismans whose group in `progress.py --reach` is craftable now (`now`) or craftable now or farmable (`farm`), by game id; a `+` row also needs HR100. Appraised talismans, `--charm` lines and the named weapon are not filtered, and `--exclude` still applies on top. On another platform, or when the save cannot be read, the flag is ignored. When the progress allows no set, the exit code is 3.
+   - `--min-resist` sets resistance floors (`火:20` or `fire:20`); where the armor falls short the solver adds the resistance skill's decorations (Lv1/2/3 give +6/+12/+20) and marks that skill （耐性下限）.
+   - `--save KEY[:N]` records printed set N, default 1 (see Recorded builds).
+   - `--top N` prints N sets, 1 to 5 (default 1; any other count exits 1). Also `--distinct`, `--json` (the same data as JSON; on Steam with a read save each set also carries `missing`, a list of `{part, name, materials: [{item, name, num}]}` with one entry per row that lacks something, empty when nothing is missing, and absent when no save was read), `--time-limit` (search seconds, default 60).
+
+   Missing materials, Steam only: under each set, one line per row that lacks something, from the weapon to the talisman, as `part name: material ×count`. The item box is drawn down row by row, so a material two pieces share counts once; a piece the save already holds needs nothing; a weapon also lists the materials of the weapons it is upgraded from, back to the first one the save holds. Pieces with no recipe in the game files (Artian and 巨戟 weapons, a custom weapon name, appraised talismans) and the limit-break step of a `+` piece add nothing; armor upgrade materials and zenny are not in the data. Only counts are printed; where to get a material is asked for separately with `progress.py --item`. An account that disagrees with the save folder stops the run with an `error:` line (exit 1); any other read failure prints one `warning:` line on stderr, the sets print without the missing materials and the exit code is unchanged.
+
+   To find which extra series or group bonus a set can still take, solve once per bonus with it added to the targets (bonus names are under `bonuses` in `i18n/<lang>/names.json`), and compare defense and the bonuses lost.
+6. **Present.** Show the set in full as printed: the part table, the horn or Artian table, every activated skill with its effect, the （附帶） and （補珠） skills included, every series and group bonus with its effect, and on Steam the missing materials. Never shorten it to a summary. Then end with a `## 評語` section (in the display language) written by you, in plain words:
+   - one or two lines on the set: what it is strong at, what it gives up, and what its （補） decorations bought;
+   - the talisman it needs, whether the player has it or must make or appraise it, and whether the build works without an appraised talisman;
+   - with several sets the user asked for, which one you recommend and why;
+   - on Steam, what the set still lacks: the missing materials as the script printed them, counts only. Name where a material drops only when the user asks, and then look it up with `progress.py --item`; say nothing about materials on another platform;
+   - what to change for a different priority (for example more damage from free slots, or more survival).
+
+   To compare talismans, solve again with one more skill on top: the talisman that still finds sets is the better one.
+7. **Record the build.** When the user keeps a build made for them, wears or changes it, or reports a weapon roll or their progress, write it to `local/sets.json` as described in Recorded builds, run `sets.py check`, and show the set with `sets.py show <key>`. Nothing about the user's gear goes in a tracked file.
+
+## Recorded builds
+
+`local/sets.json` holds the builds made for the user, with their progress, weapons and appraised talismans, as game ids only; its format is in `references/data-format.md`. Every number is computed when shown, with the solver's own code, so a recorded set prints like a solved one and follows game updates and the display language.
+
+```bash
+python3 -I <skill-dir>/scripts/sets.py show [KEY ...] [--lang en]
+python3 -I <skill-dir>/scripts/sets.py check
+python3 -I <skill-dir>/scripts/sets.py ids armor 鎖刃龍頭盔γ+ [NAME ...]
+```
+
+- `show` prints the progress and every set, or the named ones, once per weapon the set lists: the part table, resistances, skills with effects, set bonuses, the Artian crafting table (rolled skills and 復原加成 on an owned weapon, targets on a target one) and the horn melodies, with the set's and the weapon's notes. On Steam with a configured save it reads the save once per run and adds each set's missing materials as `solve.py` prints them, so a recorded set shows what is still lacking. A record of the wrong shape prints `error:` lines naming its keys and exits 1; an account that disagrees with the save folder is an `error:` line and exit 1, and any other read failure a `warning:` line with the sets printed without the materials.
+- `check` checks every set with each weapon it lists, and on its own each weapon and appraised talisman no set uses, so every record is checked once. Within a set it stops at the first error (the weapon, then the armor, then the talisman), so fix and rerun until it is clean. It reports errors (a record of the wrong shape, a set with no weapon, an unknown id, a decoration that does not fit or is of the wrong kind, a piece in the wrong part, an Artian weapon without three parts, a bad status) and warnings (a skill past its maximum, 復原加成 past the game's limits for the weapon, a limit break the piece does not have). Exit 1 on errors. It reads no save.
+- `ids <kind> <name> ...` gives the game id of a name in any language, for writing the file: kinds `armor` (a name ending in `+` lists the limit-broken row), `decoration`, `talisman`, `weapon`, `skill`, `artian_bonus`, `performance`. It reads no save.
+- `solve.py ... --save KEY[:N]` records printed set N (default 1) as an `idea`, with its weapon (series and group skills included) and any appraised talisman under the same key as targets; a `--restore` target is not recorded, add its ids by hand. It refuses a key already in use, and a set solved with `--weapon-slots` different from the game weapon's own slots.
+
+Record what the user reports even when it breaks a game rule: the warning shows it, and the note says what is unconfirmed.
+
+## Progress lookup
+
+```bash
+python3 -I <skill-dir>/scripts/progress.py --gear '<armor, series, talisman or weapon>' [--gear ...] [--lang en]
+python3 -I <skill-dir>/scripts/progress.py --item '<material>' [--item ...]
+python3 -I <skill-dir>/scripts/progress.py --quest '<quest or mission>' [--quest ...]
+python3 -I <skill-dir>/scripts/progress.py --quests [--category free] [--star 9] [--enemy '<monster>']
+python3 -I <skill-dir>/scripts/progress.py --reach [--lang en]
+```
+
+- `--gear` prints each piece's crafting conditions (a monster, a key item to hold, a mission to clear, an HR) and the quests that meet them, with each key item's chance per reward draw; then the recipe's materials, each with at most three monsters that drop it and three quests that reward it (highest chance first) and a count of the rest; a weapon also prints the weapon it is made from.
+- `--item` takes a material and prints the monsters that drop it, as the monster, its rank, the game's reward type code (`RW004`), the part when the table is tied to one, and `×num chance%` for every draw the item appears in; then the quests that reward it with the reward table and chance. The reward type codes are the game's own and carry no name in the game files, so they are printed as they are and never read as a kind of drop. This is where the user goes after the build lists a missing material.
+- `--quest` takes a quest or mission and prints its own information (the target monsters, the quests to clear first, the monster to meet first), the quests it opens, the armor, talismans and weapons whose crafting condition is clearing it, and its reward tables in full.
+- `--quests` prints the quests by the game's categories (主要使命, 關鍵任務, 次要使命, 自由任務, 鬥技大會任務, and 線上任務 for the event and challenge quests whose only trace in the game files is a reward table).
+- `--reach` is Steam only. It reads the item box and progress of the configured save and prints the HR (with the points to the next rank), the rank, the story step, the open quests, the huntable large monsters (the monsters some quest targets, each name once; small creatures and the training barrel are left out), the obtainable materials (the rewards of the open quests and the drops of the huntable monsters, each named material once, with the count, in item id order), then the armor series, fixed talismans and weapons in three groups: craftable now, farmable, and locked with the step that blocks each. On another platform, with no save set or reading off, it prints one line saying so and exits 0.
+
+Online quests carry no name in the game files and the drop methods are unnamed codes; `references/progression.md` fills in what the game files leave out from other sources.
+
+## Files
+
+- `scripts/solve.py`: the local solver. It prunes pieces that cannot matter, searches the parts depth-first with skill, set and slot-value bounds, places decorations (armor decorations in armor slots, weapon decorations in the weapon's slots and the talisman's weapon slot), fills free slots with `--fill`, fills every weapon slot to its own level, prints the Artian crafting and horn melody tables, keeps only gear the save's progress allows with `--reach`, and lists each set's missing materials on Steam. Exit codes: 0 sets found, 1 bad input, missing data or an account that disagrees with the save folder, 3 no set fits.
+- `scripts/sets.py`: shows and checks the recorded builds in `local/sets.json`, through the solver's own describe and render code, and `show` adds the missing materials on Steam. Exit codes: 0 done, 1 bad input, missing data or a record with errors.
+- `scripts/reach.py`: the reachable scope, shared by `progress.py --reach`, `solve.py --reach` and the missing materials, so the three never disagree. `compute` turns one save snapshot into the open quests, the rank, the huntable monsters, the obtainable materials and a group (`now`, `farm`, `locked`) for every armor piece, `+` row, fixed talisman and weapon; `shortfall` lists the materials the item box lacks for the rows of a set; `configured_save` and `read_snapshot` open the configured Steam save through `savefile.py`. It reads `data/quests.json`, `unlocks.json`, `recipes.json`, `drops.json` and `hunter_rank.json`.
+- `scripts/charms.py`: enumerates every legal appraised talisman, scores it in equivalent slots, and prints the import line `solve.py --charm` takes: `skill,lv,skill,lv,skill,lv,a1,a2,a3,w1,w2,w3` (three skill pairs, three armor slot levels, three weapon slot levels; empty name and 0 for none).
+- `scripts/progress.py`: what unlocks a piece of gear, what it is made from, which monsters drop a material and which quests reward it, a quest's targets, prerequisites and rewards, the quest list, and the reachable scope of a Steam save, from `data/unlocks.json`, `data/recipes.json`, `data/drops.json` and `data/quests.json`. Exit codes: 0 done, 1 bad input, missing data or an unreadable save.
+- `scripts/gamedata.py`: loads `data/` and `i18n/` into name-keyed tables in the display language, keeping each row's game id, maps names typed in any language, names the 巨戟 rows by 激化 type, tells series skills from group skills, holds the UI strings, the item names, the limit-break slot rule (points per rarity from `data/upgrade.json`) and the resistance skill numbers (from `data/skills.json`). The UI strings are the scripts' own phrases; the game words in them (頭部防具, 裝飾品, 組合技能, …) are filled from the `terms` in `i18n/<lang>/names.json`, and only the words the game has no text for, such as the horn note colors and the missing-materials line, are written in the script.
+- `../mhwilds-sync/scripts/savefile.py`: the one save reader the build, the sync and the installer share, reached by that sibling path (the three skills always sit side by side, in a clone and in an install home). It reads `local/settings.json`, runs the account check, copies the save (never the original), decrypts it and turns one hunter into a snapshot of game ids.
+- `references/data-format.md`: the files in `data/` and `i18n/`, `local/settings.json`, `local/sets.json`, and the `--owned` inventory file (`local/owned.json`).
+- `references/artian.md`: how Artian and 巨戟 weapons are made and upgraded (parts per weapon type, bonus values and limits from `data/artian.json`), and the grades to judge a rolled weapon by.
+- `references/charm-rules.md`: the talisman rules and the scoring.
+- `references/progression.md`: how to use the progress lookup, which gear needs which progress (HR100, 歷戰王, events), the exclusions to use, and what the game files leave out.
+- `references/builds/`: one template per playstyle, with its targets, weapon, talisman advice and fill list. Templates are generic: they never record the user's own gear.
+- `local/`: gitignored because the repository is public. `settings.json` holds the display language (`lang`), the platform (`platform`), the consent to read the save (`read_save`) and, for a Steam save, the save folder (`save_dir`), the Steam account id (`account`) and the hunter slot (`hunter`) when the save has several; `sets.json` holds the builds made for the user; `owned.json` and `save-backup/` hold the save sync's inventory and save copies. Nothing read from the save is kept beyond those.
+
+## Checks
+
+With the game data of 2026-12-11:
+
+- The regression search in `references/builds/chargeblade-saw.md` gives exactly two sets, 276（454）, with 挑戰護石Ⅲ or 痛擊護石Ⅲ.
+- The endgame saw search with the R8 砲術3 talisman tops at 318（464） with 鎖刃龍頭盔γ+ / 護雷顎龍鎧甲β+ / 巨戟龍腕甲α+ / 凍峰龍腰甲γ+ / 女王靴α+, 11 free slot levels before the fill.
+- The Gogmazios search in `references/builds/chargeblade-gogmazios.md` tops at 328（424） with 渾身護石Ⅲ, 10 of it from 火耐性 Lv3.
+- The horn search in `references/builds/huntinghorn-support.md` tops at 340（470）, and its 狩獵笛旋律 table lists 紫、綠、水藍 with 體力回復【大】 and 生命之曲.
+- `charms.py --skills '砲術:3,挑戰者:5'` ranks R8 挑戰者1 / 砲術3 [W111] first at 9.0, with a chance of 1/576,000 per 發光護符.
+- `progress.py --gear 痛擊護石Ⅲ` names 鎖刃龍狩獵證γ and two online quests at 8% per draw.
+- `progress.py --gear 合金充能斧` lists 鎖刃龍 with four quests, the weapon it is made from (鍛鐵充能斧Ⅲ), and 歷戰狩獵之證Ⅰ ×5 with three quests and a count of 3 more.
+- `progress.py --item 雌火龍的紅玉` lists three sources, all 雌火龍 at high rank: `RW004` with ×1 100%、×1 7%、×1 3%、×1 3%, `RW001` with ×1 7% and `RW000` with ×1 5%, and no quest that rewards it.
+- `progress.py --quest 擊退護鎖刃龍` prints the target 護鎖刃龍, the three free quests it opens (怨嘆的白色夜叉, 不滅之王應否存在, 願你展開白羽雙翅) and a 基本報酬 table that starts with 上鎧玉 ×1 22%.
+- A set saved with `solve.py --save` prints the same parts, decorations, defense and free slot levels with `sets.py show`.
+- On a Steam machine the solver and `sets.py show` add the missing-materials lines under each set and nothing else changes; the numbers above are the same with or without a save.
+
+Rerun them after changing the solver or the data.

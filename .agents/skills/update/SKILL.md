@@ -1,0 +1,33 @@
+---
+name: update
+description: Update this repository's Monster Hunter Wilds tables (data/*.json - armor, upgrade rules, decorations, talismans, skills, weapons, appraised talisman rules, Artian rules, quests, gear unlocks, the hunter rank table and the save number map - and the names and effect texts in i18n/<lang>/) to the latest version published in the repository on GitHub. Use when the user says 更新, 更新資料, update the data, or when mhwilds-build or mhwilds-sync reports data/ or i18n/ missing or old.
+---
+
+# Update the data
+
+`data/` holds the game tables `mhwilds-build` solves from and `mhwilds-sync` maps a save with, and `i18n/<lang>/` their names and effect texts (format in `../mhwilds-build/references/data-format.md`). The repository owner refreshes them after a game patch and pushes them; this skill downloads that latest copy.
+
+## Command
+
+`<skill-dir>` is the folder that holds this `SKILL.md` (the skill's base directory): substitute its absolute path.
+
+```bash
+python3 -I <skill-dir>/scripts/pull_data.py
+```
+
+The source is the GitHub repository and branch from `--repo` and `--branch` when given, else from the `install.json` that `install.py` wrote in the root (its fields are in `../mhwilds-build/references/data-format.md`), else from the git remote.
+
+| Flag | Effect |
+| --- | --- |
+| (none) | Download from the repository and branch in the root's `install.json`; without that file, from the `origin` remote's GitHub repository, on `origin/HEAD` or else the current branch. |
+| `--repo owner/name` | Download from another GitHub repository; it wins over `install.json` and git. |
+| `--branch NAME` | Download from another branch; it wins over `install.json` and git. |
+| `--root DIR` | Use another repository root. |
+
+Exit codes: 0 done, 1 no GitHub source found (pass `--repo`), 2 a download, a check or a write failed.
+
+## What it changes
+
+Only the fourteen `data/*.json` files (the hunter rank table and the save number map among them) and `i18n/{zh-Hant,ja,en}/{names,effects}.json`. Every file is downloaded and checked first (each `names.json` must hold every name kind `data-format.md` lists, `terms` included; `save_ids.json` must hold all seven of its maps and `hunter_rank.json` a rank list whose points do not fall); nothing is replaced unless all of them pass. Every new file is then written to a temporary file beside its target before any is moved into place, and a write error removes all the temporary files, so a failed download, check or write leaves the old tables in place. Only an error while moving the written files into place can leave some of them replaced; rerun the update then. The summary prints each file as `same`, `updated` or `added`.
+
+In a clone, `git pull` brings the same files; this skill is for copies with local changes or without git.

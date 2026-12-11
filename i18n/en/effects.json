@@ -1,0 +1,722 @@
+{
+ "skills": {
+  "1": {
+   "1": "Attack +3",
+   "2": "Attack +5",
+   "3": "Attack +7",
+   "4": "Attack +2% Bonus: +8",
+   "5": "Attack +4% Bonus: +9"
+  },
+  "1359821952": {
+   "1": "Attack +5 while active.",
+   "2": "Attack +10 while active.",
+   "3": "Attack +15 while active.",
+   "4": "Attack +20 while active.",
+   "5": "Attack +25 while active."
+  },
+  "1174975744": {
+   "1": "Attack +10 while active.",
+   "2": "Attack +15 while active.",
+   "3": "Attack +20 while active.",
+   "4": "Attack +25 while active.",
+   "5": "Attack +30 while active."
+  },
+  "-181127504": {
+   "1": "Attack +5% while active.",
+   "2": "Attack +10% while active.",
+   "3": "Attack +15% while active."
+  },
+  "2106877312": {
+   "1": "Attack +3 while active.",
+   "2": "Attack +6 while active.",
+   "3": "Attack +10 while active.",
+   "4": "Attack +15 while active.",
+   "5": "Attack +20 while active."
+  },
+  "280489184": {
+   "1": "Attack +10 while active.",
+   "2": "Attack +15 while active. Moderately extends effect time.",
+   "3": "Attack +25 while active. Extends effect time."
+  },
+  "-1607763456": {
+   "1": "Increases damage dealt by critical hits to 28%.",
+   "2": "Increases damage dealt by critical hits to 31%.",
+   "3": "Increases damage dealt by critical hits to 34%.",
+   "4": "Increases damage dealt by critical hits to 37%.",
+   "5": "Increases damage dealt by critical hits to 40%."
+  },
+  "-2096489472": {
+   "1": "Affinity +4%",
+   "2": "Affinity +8%",
+   "3": "Affinity +12%",
+   "4": "Affinity +16%",
+   "5": "Affinity +20%"
+  },
+  "686533440": {
+   "1": "Affinity +50%",
+   "2": "Affinity +75%",
+   "3": "Affinity +100%"
+  },
+  "-397570464": {
+   "1": "Attacks that hit weak points gain affinity +5%, with an extra 3% on wounds.",
+   "2": "Attacks that hit weak points gain affinity +10%, with an extra 5% on wounds.",
+   "3": "Attacks that hit weak points gain affinity +15%, with an extra 10% on wounds.",
+   "4": "Attacks that hit weak points have 20% increased affinity, with an extra 15% on wounds.",
+   "5": "Attacks that hit weak points have 30% increased affinity, with an extra 20% on wounds."
+  },
+  "632127488": {
+   "1": "Affinity +10% while active",
+   "2": "Affinity +20% while active",
+   "3": "Affinity +30% while active"
+  },
+  "-562534336": {
+   "1": "Fire attack +40",
+   "2": "Fire attack +10% Bonus: +50",
+   "3": "Fire attack +20% Bonus: +60"
+  },
+  "508916704": {
+   "1": "Water attack +40",
+   "2": "Water attack +10% Bonus: +50",
+   "3": "Water attack +20% Bonus: +60"
+  },
+  "1452140672": {
+   "1": "Thunder attack +40",
+   "2": "Thunder attack +10% Bonus: +50",
+   "3": "Thunder attack +20% Bonus: +60"
+  },
+  "1268070400": {
+   "1": "Ice attack +40",
+   "2": "Ice attack +10% Bonus: +50",
+   "3": "Ice attack +20% Bonus: +60"
+  },
+  "-776946176": {
+   "1": "Dragon attack +40",
+   "2": "Dragon attack +10% Bonus: +50",
+   "3": "Dragon attack +20% Bonus: +60"
+  },
+  "-1716324608": {
+   "1": "Poison buildup +5% Bonus: +10",
+   "2": "Poison buildup +10% Bonus: +20",
+   "3": "Poison buildup +20% Bonus: +50"
+  },
+  "-1863702144": {
+   "1": "Paralysis buildup +5% Bonus: +10",
+   "2": "Paralysis buildup +10% Bonus: +20",
+   "3": "Paralysis buildup +20% Bonus: +50"
+  },
+  "166057120": {
+   "1": "Sleep buildup +5% Bonus: +10",
+   "2": "Sleep buildup +10% Bonus: +20",
+   "3": "Sleep buildup +20% Bonus: +50"
+  },
+  "-844978880": {
+   "1": "Blast buildup +5% Bonus: +10",
+   "2": "Blast buildup +10% Bonus: +20",
+   "3": "Blast buildup +20% Bonus: +50"
+  },
+  "313598432": {
+   "1": "Slightly increases elemental damage while active.",
+   "2": "Increases elemental damage while active.",
+   "3": "Greatly increases elemental damage while active."
+  },
+  "-168922880": {
+   "1": "Slightly increases abnormal status effects when landing critical hits.",
+   "2": "Increases abnormal status effects when landing critical hits.",
+   "3": "Greatly increases abnormal status effects when landing critical hits."
+  },
+  "-1475134080": {
+   "1": "Slightly increases elemental attack and status buildup for charged attacks.",
+   "2": "Increases elemental attack and status buildup for charged attacks.",
+   "3": "Greatly increases elemental attack and status buildup for charged attacks."
+  },
+  "2083363072": {
+   "1": "While active, deals extra dragon damage after dealing enough elemental damage. Slightly increases dragon attack.",
+   "2": "Increases additional dragon damage and increases dragon attack.",
+   "3": "Further increases additional dragon damage and greatly increases dragon attack."
+  },
+  "1160639488": {
+   "1": "Weapon sharpness +10",
+   "2": "Weapon sharpness +20",
+   "3": "Weapon sharpness +30",
+   "4": "Weapon sharpness +40",
+   "5": "Weapon sharpness +50"
+  },
+  "1050520384": {
+   "1": "Grants a 10% chance of no sharpness loss.",
+   "2": "Grants a 25% chance of no sharpness loss.",
+   "3": "Grants a 50% chance of no sharpness loss."
+  },
+  "1500129152": {
+   "1": "Grants no sharpness loss for 30 seconds after activation.",
+   "2": "Grants no sharpness loss for 60 seconds after activation.",
+   "3": "Grants no sharpness loss for 90 seconds after activation."
+  },
+  "1594792704": {
+   "1": "50% chance of your attacks not being deflected, +10% attack power against hard targets.",
+   "2": "100% chance of your attacks not being deflected, +15% attack power against hard targets.",
+   "3": "100% chance of your attacks not being deflected, +30% attack power against hard targets."
+  },
+  "1389859584": {
+   "1": "Grants an 80% chance of no sharpness loss while active."
+  },
+  "397306144": {
+   "1": "+5% damage dealt when your sharpness gauge is yellow or lower.",
+   "2": "+10% damage dealt when your sharpness gauge is yellow or lower.",
+   "3": "+10% damage dealt when your sharpness gauge is green or lower."
+  },
+  "-1961297152": {
+   "1": "Slightly increases the power of specified ammo and arrows."
+  },
+  "552982656": {
+   "1": "Slightly increases the power of specified ammo and arrows."
+  },
+  "-2123993856": {
+   "1": "Slightly increases the power of specified ammo and arrows."
+  },
+  "-420608864": {
+   "1": "Slightly extends range.",
+   "2": "Extends range.",
+   "3": "Greatly extends critical range, and boosts the power of attacks made within critical range."
+  },
+  "-1507579776": {
+   "1": "Rapid fire power +5%"
+  },
+  "-160562336": {
+   "1": "Moderately increases the power of specified ammo and arrows.",
+   "2": "Increases the power of specified ammo and arrows."
+  },
+  "919683456": {
+   "1": "Lets you use poison coatings."
+  },
+  "-676967744": {
+   "1": "Lets you use paralysis coatings."
+  },
+  "169998480": {
+   "1": "Lets you use sleep coatings."
+  },
+  "-2022542848": {
+   "1": "Lets you use blast coatings."
+  },
+  "1711950720": {
+   "1": "Moderately increases bowgun reload speed and attack power of ammo when certain conditions are met.",
+   "2": "Increases bowgun reload speed and attack power of ammo when certain conditions are met.",
+   "3": "Greatly increases bowgun reload speed and attack power of ammo when certain conditions are met."
+  },
+  "1613139840": {
+   "1": "Slightly increases the attack power and affinity of ammo after certain conditions are met.",
+   "2": "Moderately increases attack power and affinity of ammo after certain conditions are met.",
+   "3": "Increases the attack power and affinity of ammo after certain conditions are met."
+  },
+  "1077686656": {
+   "1": "Defense +5",
+   "2": "Defense +10",
+   "3": "Defense +5% Bonus: +10",
+   "4": "Defense +5% Bonus: +20 All elemental resistances +3",
+   "5": "Defense +8% Bonus: +20 All elemental resistances +3",
+   "6": "Defense +8% Bonus: +35 All elemental resistances +5",
+   "7": "Defense +10% Bonus: +35 All elemental resistances +5"
+  },
+  "1346775424": {
+   "1": "While active, reduces damage taken by 15%.",
+   "2": "While active, reduces damage taken by 30%.",
+   "3": "While active, reduces damage taken by 50%."
+  },
+  "1425756032": {
+   "1": "Fire resistance +6",
+   "2": "Fire resistance +12",
+   "3": "Fire resistance +20 Defense +10"
+  },
+  "383104832": {
+   "1": "Water resistance +6",
+   "2": "Water resistance +12",
+   "3": "Water resistance +20 Defense +10"
+  },
+  "2143068800": {
+   "1": "Thunder resistance +6",
+   "2": "Thunder resistance +12",
+   "3": "Thunder resistance +20 Defense +10"
+  },
+  "652161472": {
+   "1": "Ice resistance +6",
+   "2": "Ice resistance +12",
+   "3": "Ice resistance +20 Defense +10"
+  },
+  "-2125233152": {
+   "1": "Dragon resistance +6",
+   "2": "Dragon resistance +12",
+   "3": "Dragon resistance +20 Defense +10"
+  },
+  "1459579264": {
+   "1": "Reduces the number of times you take poison damage.",
+   "2": "Greatly reduces the number of times you take poison damage.",
+   "3": "Prevents poison."
+  },
+  "522288832": {
+   "1": "Reduces the duration of paralysis by 30%.",
+   "2": "Reduces the duration of paralysis by 60%.",
+   "3": "Prevents paralysis."
+  },
+  "-193031552": {
+   "1": "Reduces the duration of sleep by 30%.",
+   "2": "Reduces the duration of sleep by 60%.",
+   "3": "Prevents sleep."
+  },
+  "1522518528": {
+   "1": "Reduces the duration of defense down by 50%.",
+   "2": "Reduces the duration of defense down by 75%.",
+   "3": "Prevents defense down."
+  },
+  "-568838336": {
+   "1": "Reduces the duration of all elemental blights by 50%.",
+   "2": "Reduces the duration of all elemental blights by 75%.",
+   "3": "Nullifies all elemental blights."
+  },
+  "705317568": {
+   "1": "Reduces the duration of stun by 30%.",
+   "2": "Reduces the duration of stun by 60%.",
+   "3": "Prevents stun."
+  },
+  "1940820864": {
+   "1": "Reduces damage while bleeding.",
+   "2": "Greatly reduces damage while bleeding.",
+   "3": "Prevents bleeding."
+  },
+  "1966172160": {
+   "1": "Allows you to quickly recover from webbed status or frostblight.",
+   "2": "Allows you to very quickly recover from webbed status or frostblight.",
+   "3": "Prevents webbed status and frostblight."
+  },
+  "820385792": {
+   "1": "Delays blastblight and reduces blast damage.",
+   "2": "Greatly delays blastblight and greatly reduces blast damage.",
+   "3": "Prevents blastblight."
+  },
+  "424768352": {
+   "1": "Negates the effects of heat and cold.",
+   "2": "Negates environmental damage."
+  },
+  "-1235658624": {
+   "1": "Slightly increases recovery.",
+   "2": "Moderately increases recovery.",
+   "3": "Greatly increases recovery."
+  },
+  "-1121468544": {
+   "1": "Doubles the speed at which you heal recoverable damage.",
+   "2": "Triples the speed at which you heal recoverable damage.",
+   "3": "Quadruples the speed at which you heal recoverable damage."
+  },
+  "-593005376": {
+   "1": "Restores 50 health.",
+   "2": "Restores 80 health.",
+   "3": "Restores 100 health."
+  },
+  "-1689391744": {
+   "1": "Reduces fixed stamina depletion by 10%.",
+   "2": "Reduces fixed stamina depletion by 20%.",
+   "3": "Reduces fixed stamina depletion by 30%.",
+   "4": "Reduces fixed stamina depletion by 40%.",
+   "5": "Reduces fixed stamina depletion by 50%."
+  },
+  "-315492576": {
+   "1": "Stamina recovery speed +10%",
+   "2": "Stamina recovery speed +30%",
+   "3": "Stamina recovery speed +50%"
+  },
+  "-682586176": {
+   "1": "Reduces continuous stamina depletion by 15%.",
+   "2": "Reduces continuous stamina depletion by 30%.",
+   "3": "Reduces continuous stamina depletion by 50%."
+  },
+  "2045149568": {
+   "1": "Extends the time until your stamina cap reduces by 50%.",
+   "2": "Extends the time until your stamina cap reduces by 100%.",
+   "3": "Prevents your stamina cap from decreasing."
+  },
+  "1865909632": {
+   "1": "Attack +4 and affinity +3% while active.",
+   "2": "Attack +8 and affinity +5% while active.",
+   "3": "Attack +12 and affinity +7% while active.",
+   "4": "Attack +16 and affinity +10% while active.",
+   "5": "Attack +20 and affinity +15% while active."
+  },
+  "1763191040": {
+   "1": "While active, affinity +10% and reduces stamina depletion by 30%.",
+   "2": "While active, affinity +20% and reduces stamina depletion by 30%.",
+   "3": "While active, affinity +30% and reduces stamina depletion by 50%.",
+   "4": "While active, affinity +40% and reduces stamina depletion by 50%.",
+   "5": "While active, affinity +50% and reduces stamina depletion by 50%."
+  },
+  "565867136": {
+   "1": "On first hit, gain a small temporary attack and element boost, replaced by a larger boost after the fifth hit.",
+   "2": "Hit 5 successive times for a moderate stat boost.",
+   "3": "Hit 5 successive times for a bigger stat boost.",
+   "4": "Hit 5 successive times for an even bigger stat boost.",
+   "5": "Hit 5 successive times for a huge stat boost."
+  },
+  "-856322816": {
+   "1": "Makes it ever so slightly easier to inflict wounds. Also deals additional non-elemental damage.",
+   "2": "Makes it moderately easier to inflict wounds. Also deals slightly more additional non-elemental damage.",
+   "3": "Makes it easier to inflict wounds. Also deals moderately more additional non-elemental damage.",
+   "4": "Makes it much easier to inflict wounds. Also deals more additional non-elemental damage.",
+   "5": "Makes it significantly easier to inflict wounds. Also deals much more additional non-elemental damage."
+  },
+  "422666624": {
+   "1": "Defense +50 while active.",
+   "2": "Attack +5% and defense +50 while active.",
+   "3": "Attack +5% and defense +100 while active.",
+   "4": "Attack +10% and defense +100 while active.",
+   "5": "Attack +30% and defense-increasing effects are negated while active."
+  },
+  "1934955136": {
+   "1": "Increases Palico attack power and defense by 5%.",
+   "2": "Increases Palico attack power and defense by 10%.",
+   "3": "Increases Palico attack power and defense by 15%.",
+   "4": "Increases Palico attack power and defense by 20%.",
+   "5": "Increases Palico attack power and defense by 25%."
+  },
+  "-283334048": {
+   "1": "Slightly increases gauge fill rate and reduces charge times by 5%.",
+   "2": "Moderately increases gauge fill rate and reduces charge times by 10%.",
+   "3": "Increases gauge fill rate and reduces charge times by 15%."
+  },
+  "691199232": {
+   "1": "Moderately boosts the duration weapons are powered up.",
+   "2": "Boosts the duration weapons are powered up.",
+   "3": "Greatly boosts the duration weapons are powered up."
+  },
+  "-1946345856": {
+   "1": "Draw attacks deal a small amount of stun damage and gain attack +3.",
+   "2": "Draw attacks deal a medium amount of stun damage and gain attack +5.",
+   "3": "Draw attacks deal a large amount of stun damage and gain attack +7."
+  },
+  "-893407296": {
+   "1": "Stun power +20%",
+   "2": "Stun power +30%",
+   "3": "Stun power +40%"
+  },
+  "1758661504": {
+   "1": "Exhaust power +20%",
+   "2": "Exhaust power +30%",
+   "3": "Exhaust power +40%"
+  },
+  "-596764096": {
+   "1": "Moderately increases each attack and Wyvern's Fire firing speed. Shelling fire attack +30.",
+   "2": "Increases each attack and Wyvern's Fire firing speed. Shelling fire attack +60.",
+   "3": "Greatly increases each attack and Wyvern's Fire firing speed. Shelling fire attack +90."
+  },
+  "-1961116288": {
+   "1": "Speed +10%",
+   "2": "Speed +20% Morph attack power +10%",
+   "3": "Speed +30% Morph attack power +20%"
+  },
+  "1470960256": {
+   "1": "Increases part damage and damage dealt when conditions are met by 10%.",
+   "2": "Increases part damage and damage dealt when conditions are met by 20%.",
+   "3": "Increases part damage and damage dealt when conditions are met by 30%."
+  },
+  "27684744": {
+   "1": "Attack +6 against large monsters affected by poison or paralysis.",
+   "2": "Attack +8 and affinity +5% against large monsters affected by poison or paralysis.",
+   "3": "Attack +10 and affinity +10% against large monsters affected by poison or paralysis.",
+   "4": "Attack +12 and affinity +15% against large monsters affected by poison or paralysis.",
+   "5": "Attack +15 and affinity +20% against large monsters affected by poison or paralysis."
+  },
+  "-1700743296": {
+   "1": "When active, grants a slight increase to elemental attack and status buildup.",
+   "2": "When active, grants an increase to elemental attack and status buildup.",
+   "3": "When active, grants a large increase to elemental attack and status buildup."
+  },
+  "-171796848": {
+   "1": "Attack +5% while active.",
+   "2": "Attack +10% while active.",
+   "3": "Attack +15% while active."
+  },
+  "-1662120192": {
+   "1": "Slightly increases recovery rate after contracting the Frenzy. Affinity +3% if cured.",
+   "2": "Increases recovery rate after contracting the Frenzy. Affinity +6% if cured.",
+   "3": "Greatly increases recovery rate after contracting the Frenzy. Affinity +10% if cured."
+  },
+  "1489568384": {
+   "1": "While active, slightly increases elemental attack, and resistance to element taken at activation by 4.",
+   "2": "While active, moderately increases elemental attack, and resistance to element taken at activation by 6.",
+   "3": "While active, increases elemental attack, and resistance to element taken at activation by 8."
+  },
+  "-1237438336": {
+   "1": "Extends Melody Effect duration and increases the chance of larger heals from healing melodies.",
+   "2": "Greatly increases the effect duration of hunting horn melodies."
+  },
+  "353114912": {
+   "1": "Activates skill effect."
+  },
+  "402237312": {
+   "1": "Jumping attack power +10%"
+  },
+  "1639440000": {
+   "1": "Activates skill effect."
+  },
+  "-1629629184": {
+   "1": "Extends the duration of your poison's effect by 20%."
+  },
+  "-307644128": {
+   "1": "Slightly decreases the impact of attacks and reduces stamina depletion by 15%.",
+   "2": "Decreases the impact of attacks and reduces stamina depletion by 30%.",
+   "3": "Greatly decreases the impact of attacks and reduces stamina depletion by 50%."
+  },
+  "144660544": {
+   "1": "Very slightly increases invulnerability window.",
+   "2": "Slightly increases invulnerability window.",
+   "3": "Increases invulnerability window.",
+   "4": "Greatly increases invulnerability window.",
+   "5": "Massively increases invulnerability window."
+  },
+  "673822976": {
+   "1": "Slightly extends evasion distance.",
+   "2": "Extends evasion distance.",
+   "3": "Greatly extends evasion distance."
+  },
+  "192746944": {
+   "1": "Reduces the effects of weak monster roars.",
+   "2": "Nullifies weak monster roars and reduces the effects of strong monster roars.",
+   "3": "Nullifies weak and strong monster roars."
+  },
+  "-1674114176": {
+   "1": "Reduces damage taken by 10%, plus an additional 20% when conditions are met.",
+   "2": "Reduces damage taken by 20%, plus an additional 30% when conditions are met.",
+   "3": "Reduces damage taken by 30%, plus an additional 50% when conditions are met."
+  },
+  "-1073401280": {
+   "1": "Slightly increases sheathing speed.",
+   "2": "Increases sheathing speed.",
+   "3": "Greatly increases sheathing speed."
+  },
+  "-895828480": {
+   "1": "Negates minor wind pressure and halves the effects of major wind pressure.",
+   "2": "Negates minor and major wind pressure and halves the effects of dragon wind pressure.",
+   "3": "Negates all kinds of wind pressure."
+  },
+  "-609509888": {
+   "1": "Nullifies very minor ground tremors and halves effects of minor ground tremors.",
+   "2": "Nullifies up to minor ground tremors and greatly reduces the effects of major ground tremors.",
+   "3": "Nullifies all ground tremors."
+  },
+  "742695104": {
+   "1": "Prevents knockbacks.",
+   "2": "Prevents knockbacks. Tripping is reduced to a knockback instead.",
+   "3": "Prevents knockbacks and tripping."
+  },
+  "1472632704": {
+   "1": "Discourages monsters from engaging you even if you've been spotted.",
+   "2": "Highly discourages monsters from engaging you even if you've been spotted.",
+   "3": "Prevents monsters from engaging you even if you've been spotted."
+  },
+  "634068352": {
+   "1": "Moderately increases eating speed.",
+   "2": "Increases eating speed.",
+   "3": "Greatly increases eating speed."
+  },
+  "802725120": {
+   "1": "Increases shell and phial reloading speed.",
+   "2": "Increases shell/phial reloading speed. Gunlance loading capacity +1. Charge blade charges 5 phials on yellow gauge."
+  },
+  "-201445760": {
+   "1": "Negates the effects of muddy streams, nullifies slowing from water and oilsilt, and reduces slowing from drakesbone oil.",
+   "2": "Also negates the effects of waves."
+  },
+  "-632440576": {
+   "1": "Activates skill effect."
+  },
+  "-1304512512": {
+   "1": "Enables skill use."
+  },
+  "78208296": {
+   "1": "Negates knockback during jumps."
+  },
+  "-692636288": {
+   "1": "Reduces stamina depletion while climbing by 50%."
+  },
+  "894530496": {
+   "1": "Items affect nearby allies with 33% of their efficacy.",
+   "2": "Items affect nearby allies in a wider radius with 33% of their efficacy.",
+   "3": "Items affect nearby allies in a wider radius with 66% of their efficacy.",
+   "4": "Items affect nearby allies in a much wider radius with 66% of their efficacy.",
+   "5": "Items affect nearby allies in a much wider radius with full efficacy."
+  },
+  "469540352": {
+   "1": "Shortens recharge time by 10%.",
+   "2": "Shortens recharge time by 20%.",
+   "3": "Shortens recharge time by 30%.",
+   "4": "Shortens recharge time by 40%.",
+   "5": "Shortens recharge time by 50%."
+  },
+  "-857543744": {
+   "1": "Explosive power +10%",
+   "2": "Explosive power +20%",
+   "3": "Explosive power +30%"
+  },
+  "-481419552": {
+   "1": "Lets you digest blue mushrooms and toadstools.",
+   "2": "Additionally lets you digest nitroshrooms and parashrooms.",
+   "3": "Additionally lets you digest mandragoras, devil's blight, and exciteshrooms."
+  },
+  "-1684613760": {
+   "1": "Item effect duration +10%",
+   "2": "Item effect duration +25%",
+   "3": "Item effect duration +50%"
+  },
+  "850626240": {
+   "1": "Activates 10% of the time.",
+   "2": "Activates 25% of the time.",
+   "3": "Activates 45% of the time."
+  },
+  "1444935552": {
+   "1": "Removes one cycle from the sharpening process.",
+   "2": "Removes two cycles from the sharpening process."
+  },
+  "-411441344": {
+   "1": "Reduces stench duration by 50%.",
+   "2": "Prevents stench."
+  },
+  "-257693696": {
+   "1": "Improves the effectiveness of flash attacks and items."
+  },
+  "860517760": {
+   "1": "One extra consumable herb item per gather.",
+   "2": "Additionally adds one extra consumable fruit, nut, or seed item per gather.",
+   "3": "Additionally adds one extra consumable insect item per gather.",
+   "4": "Additionally adds one extra consumable mushroom item per gather."
+  },
+  "595870656": {
+   "1": "One extra item when gathering from bonepiles.",
+   "2": "Additionally adds one extra item when gathering special items.",
+   "3": "Additionally adds one extra item when gathering from mining outcrops."
+  },
+  "898284480": {
+   "1": "Activates skill effect."
+  },
+  "1845834112": {
+   "1": "Improves fishing, grilling, and transporting abilities."
+  },
+  "-181774400": {
+   "1": "Lets you use exhaust coatings."
+  },
+  "-847539392": {
+   "1": "Affinity +3% when wet, and +7% while afflicted with bubbleblight.",
+   "2": "Affinity +6% when wet, and +14% while afflicted with bubbleblight.",
+   "3": "Affinity +9% when wet, and +21% while afflicted with bubbleblight."
+  },
+  "576193792": {
+   "1": "Activates skill effect. (When used with Scorcher, does not stack but adds extra fire damage.)"
+  },
+  "10503": {
+   "1": "Activates skill effect."
+  },
+  "30201": {
+   "1": "Activates skill effect."
+  },
+  "25070": {
+   "1": "Activates skill effect."
+  },
+  "3504": {
+   "1": "Activates skill effect."
+  },
+  "28385": {
+   "1": "Mining particularly rare materials greatly increases attack. (Attack increase has a maximum limit.)"
+  },
+  "1826": {
+   "1": "Activates skill effect."
+  },
+  "16931": {
+   "1": "Activates skill effect."
+  },
+  "30828": {
+   "1": "Activates skill effect."
+  },
+  "3813": {
+   "1": "Activates skill effect. (Requires activation cooldown, but self-damage still occurs.)"
+  },
+  "7506": {
+   "1": "Activates skill effect."
+  },
+  "31998": {
+   "1": "Activates skill effect."
+  },
+  "30554": {
+   "1": "Activates skill effect."
+  },
+  "11481": {
+   "1": "Activates skill effect."
+  },
+  "12877": {
+   "1": "Activates skill effect."
+  }
+ },
+ "bonuses": {
+  "-555494336:2": "Allows the Health Gauge to continue to slowly recover up to the max value, even if there is no red portion.",
+  "-555494336:4": "Allows the Health Gauge to continue to recover up to the max value, even if there is no red portion.",
+  "1968728576:3": "Increases the amount of honey you gain from gathering points.",
+  "1685697920:3": "Increases movement speed while crouching, and makes it easier to escape large monsters' detection.",
+  "1487598336:3": "Makes it easier to mount monsters and to wound them once mounted.",
+  "-1664678272:3": "Temporarily reduces stamina depletion when health is at 40% or lower.",
+  "-1648695680:3": "Increases gathering speed, and prevents knock back when gathering or carving.",
+  "451472896:3": "Increases your affinity temporarily when sliding on terrain.",
+  "1998066176:3": "Increases attack and defense after fainting during a quest. (Can be used twice.)",
+  "583598144:3": "Increases the attention drawn to you when attacking a monster.",
+  "-1769550080:3": "Temporarily increases attack power when using effects like Melody Effects that affect companions in range.",
+  "2107855744:3": "Increases attack when inflicted with ailments.",
+  "-1305836672:3": "Increases recovery speed of stamina and red gauge when near Wylkrystals.",
+  "-2041451904:3": "Reduces elemental and unique damage while in the Ruins of Wyveria.",
+  "-1642078720:3": "Increases the chance of finding rare gathering points.",
+  "-62248528:2": "Temporarily grants attack +10 after a successful Power Clash or Offset attack",
+  "-62248528:4": "Temporarily grants attack +25 after a successful Power Clash or Offset attack",
+  "-3666104:2": "Chance to deal additional fire damage after landing an attack.",
+  "-3666104:4": "Increases additional fire damage after landing an attack.",
+  "-1768553344:2": "Grants an additional Stamina Gauge.",
+  "-1768553344:4": "Grants an additional long Stamina Gauge.",
+  "-418246240:2": "Reduces the damage you take by 20% when your health is full.",
+  "-418246240:4": "Reduces the damage you take by 35% when your health is full.",
+  "741102208:2": "Using the <BOLD>To Victory!</BOLD> gesture moderately  increases attack temporarily to nearby allies. Greatly effects Palicoes and Support Hunters.",
+  "741102208:4": "Using the <BOLD>To Victory!</BOLD> gesture increases attack temporarily to nearby allies. Greatly effects Palicoes and Support Hunters.",
+  "918165056:2": "Extends the duration of the Burst skill and grants attack +8 while Burst is active.",
+  "918165056:4": "Further extends the duration of the Burst skill and grants attack +18 while Burst is active.",
+  "-1468066176:2": "Temporarily grants attack +15 after eating items such as well-done steak.",
+  "-1468066176:4": "Temporarily grants attack +30 after eating items such as well-done steak.",
+  "2104075392:2": "Increases defense temporarily when using a specialized tool.",
+  "2104075392:4": "Greatly increases defense and resistance temporarily when using a specialized tool.",
+  "539707072:2": "Moderately extends the activation time of the Latent Power skill.",
+  "539707072:4": "Extends the activation time of the Latent Power skill.",
+  "1980404096:2": "Deals moderate additional damage while the Resentment skill is active.",
+  "1980404096:4": "Deals additional damage while the Resentment skill is active.",
+  "-215826112:2": "Increases attack after recovering from webbed status, frostblight, being pinned, or a Power Clash.",
+  "-215826112:4": "Greatly increases attack after recovering from webbed status, frostblight, being pinned, or a Power Clash.",
+  "722735744:2": "Infects you with Frenzy when against large monsters.",
+  "722735744:4": "Infects you with Frenzy and raises attack when against large monsters. Attack power increases upon recovery.",
+  "-1432692352:2": "Restores a moderate amount of health when destroying a wound on a large monster.",
+  "-1432692352:4": "Restores health when destroying a wound on a large monster.",
+  "-964369920:2": "Regenerates a small amount of your health as you continually attack a monster. Recovery varies by weapon.",
+  "-964369920:4": "Regenerates your health as you continually attack a monster. Recovery varies by weapon.",
+  "-403054144:2": "Prevents major bubbleblight and grants you minor bubbleblight after evading several times.",
+  "-403054144:4": "In addition to previous effects, also increases evasion while afflicted with bubbleblight.",
+  "1484575872:3": "Boosts attack and lowers defense but lets you survive one lethal hit. Afterwards, boosts defense and res.",
+  "13941:3": "Lets you carve one additional time from carcasses during quests. (No effect when joining mid-quest.)",
+  "-911441792:2": "During Blossomdance, adds special items to quest rewards. (No effect when joining mid-quest.)",
+  "-911441792:4": "During Blossomdance, adds special items to quest rewards, and greatly boosts attack and defense.",
+  "8694:2": "During Flamefete, adds special items to quest rewards. (No effect when joining mid-quest.)",
+  "8694:4": "During Flamefete, adds special items to quest rewards, and greatly boosts attack and defense.",
+  "11709:2": "During Dreamspell, adds special items to quest rewards. (No effect when joining mid-quest.)",
+  "11709:4": "During Dreamspell, adds special items to quest rewards, and greatly boosts attack and defense.",
+  "30815:2": "During Lumenhymn, adds special items to quest rewards. (No effect when joining mid-quest.)",
+  "30815:4": "During Lumenhymn, adds special items to quest rewards, and greatly boosts attack and defense.",
+  "4554:3": "Increases power of special actions. Drive Impacts can trigger offset attacks. Further increases power of offset attacks.",
+  "16835:2": "Temporarily increases affinity and can deal extra thunder damage upon buildup. (Excludes some attacks.)",
+  "16835:4": "Further increases additional thunder damage and moderately extends the duration affinity is increased.",
+  "30992:2": "Extends the duration of Adrenaline Rush. If triggered again while the skill is active, extends the effect duration once.",
+  "30992:4": "Additionally, if triggered again while the skill is active, further increases attack.",
+  "2237:3": "Increases quest target rewards. (No effect when joining mid-quest.)",
+  "24531:2": "Having recoverable damage increases elemental attack, and some great sword Lvl 3 charged slashes are strengthened.",
+  "24531:4": "Allows you to perform the special action: The Blackest Night.",
+  "31540:2": "(When quest starts) Local and Remote Resonance alternate, increasing attack or affinity when conditions are met.",
+  "31540:4": "Increases the effect of Resonance I, and the effect of the weapon skill Synthetic Shield or the effect of Synergy.",
+  "5590:2": "Increases elemental attack when large monsters become enraged.",
+  "5590:4": "Level I effect is increased, and you gain a temporary damage barrier. (Barrier reactivates after cooldown.)"
+ }
+}

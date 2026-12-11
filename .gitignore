@@ -1,0 +1,36 @@
+# Allowlist: everything is ignored except what is listed here.
+# A new top-level file or folder to publish must be added below.
+/*
+!/.gitignore
+!/README.md
+!/README.en.md
+!/README.ja.md
+!/AGENTS.md
+!/CLAUDE.md
+!/GEMINI.md
+!/install.py
+!/data/
+!/i18n/
+!/docs/
+
+# The public skills, without the user's own data.
+!/.agents/
+/.agents/*
+!/.agents/skills/
+/.agents/skills/*
+!/.agents/skills/mhwilds-build/
+!/.agents/skills/mhwilds-sync/
+!/.agents/skills/update/
+/.agents/skills/mhwilds-build/local/
+
+# Claude Code reads the public skills through these links only.
+!/.claude/
+/.claude/*
+!/.claude/skills/
+/.claude/skills/*
+!/.claude/skills/mhwilds-build
+!/.claude/skills/mhwilds-sync
+!/.claude/skills/update
+
+__pycache__/
+*.pyc

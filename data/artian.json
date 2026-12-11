@@ -1,0 +1,762 @@
+{
+ "weapon_types": {
+  "longsword": {
+   "parts": [
+    "231850144",
+    "231850144",
+    "13366026"
+   ],
+   "surge_part": "20790"
+  },
+  "shortsword": {
+   "parts": [
+    "231850144",
+    "13366026",
+    "1391939200"
+   ],
+   "surge_part": "20790"
+  },
+  "twinsword": {
+   "parts": [
+    "231850144",
+    "231850144",
+    "1391939200"
+   ],
+   "surge_part": "20790"
+  },
+  "tachi": {
+   "parts": [
+    "231850144",
+    "13366026",
+    "13366026"
+   ],
+   "surge_part": "20790"
+  },
+  "hammer": {
+   "parts": [
+    "1391939200",
+    "1391939200",
+    "13366026"
+   ],
+   "surge_part": "5762"
+  },
+  "whistle": {
+   "parts": [
+    "1391939200",
+    "1888600576",
+    "1888600576"
+   ],
+   "surge_part": "19835"
+  },
+  "lance": {
+   "parts": [
+    "231850144",
+    "1391939200",
+    "1391939200"
+   ],
+   "surge_part": "5762"
+  },
+  "gunlance": {
+   "parts": [
+    "1391939200",
+    "1391939200",
+    "1888600576"
+   ],
+   "surge_part": "5762"
+  },
+  "slashaxe": {
+   "parts": [
+    "231850144",
+    "231850144",
+    "1888600576"
+   ],
+   "surge_part": "19835"
+  },
+  "chargeaxe": {
+   "parts": [
+    "231850144",
+    "1391939200",
+    "1888600576"
+   ],
+   "surge_part": "19835"
+  },
+  "rod": {
+   "parts": [
+    "231850144",
+    "13366026",
+    "1888600576"
+   ],
+   "surge_part": "25193"
+  },
+  "bow": {
+   "parts": [
+    "13366026",
+    "13366026",
+    "1888600576"
+   ],
+   "surge_part": "25193"
+  },
+  "heavybowgun": {
+   "parts": [
+    "1391939200",
+    "13366026",
+    "1888600576"
+   ],
+   "surge_part": "25193"
+  },
+  "lightbowgun": {
+   "parts": [
+    "13366026",
+    "1888600576",
+    "1888600576"
+   ],
+   "surge_part": "25193"
+  }
+ },
+ "performances": {
+  "none": {
+   "element": null,
+   "chargeaxe_phial": "impact"
+  },
+  "fire": {
+   "element": "fire",
+   "chargeaxe_phial": "element"
+  },
+  "water": {
+   "element": "water",
+   "chargeaxe_phial": "element"
+  },
+  "thunder": {
+   "element": "thunder",
+   "chargeaxe_phial": "element"
+  },
+  "ice": {
+   "element": "ice",
+   "chargeaxe_phial": "element"
+  },
+  "dragon": {
+   "element": "dragon",
+   "chargeaxe_phial": "element"
+  },
+  "poison": {
+   "element": "poison",
+   "chargeaxe_phial": "impact"
+  },
+  "paralysis": {
+   "element": "paralysis",
+   "chargeaxe_phial": "impact"
+  },
+  "sleep": {
+   "element": "sleep",
+   "chargeaxe_phial": "impact"
+  },
+  "blast": {
+   "element": "blast",
+   "chargeaxe_phial": "impact"
+  }
+ },
+ "bonuses": {
+  "1": {
+   "category": "attack",
+   "rare": false,
+   "max": {
+    "artian": 0,
+    "surge": 0
+   },
+   "values": {
+    "artian": {
+     "longsword": 5,
+     "tachi": 5,
+     "shortsword": 5,
+     "twinsword": 5,
+     "hammer": 5,
+     "whistle": 5,
+     "lance": 5,
+     "gunlance": 5,
+     "slashaxe": 5,
+     "chargeaxe": 5,
+     "rod": 5,
+     "heavybowgun": 5,
+     "lightbowgun": 5,
+     "bow": 5
+    },
+    "surge": {
+     "longsword": 5,
+     "tachi": 5,
+     "shortsword": 5,
+     "twinsword": 5,
+     "hammer": 5,
+     "whistle": 5,
+     "lance": 5,
+     "gunlance": 5,
+     "slashaxe": 5,
+     "chargeaxe": 5,
+     "rod": 5,
+     "heavybowgun": 5,
+     "lightbowgun": 5,
+     "bow": 5
+    }
+   }
+  },
+  "2": {
+   "category": "affinity",
+   "rare": false,
+   "max": {
+    "artian": 0,
+    "surge": 0
+   },
+   "values": {
+    "artian": {
+     "longsword": 5,
+     "tachi": 5,
+     "shortsword": 5,
+     "twinsword": 5,
+     "hammer": 5,
+     "whistle": 5,
+     "lance": 5,
+     "gunlance": 5,
+     "slashaxe": 5,
+     "chargeaxe": 5,
+     "rod": 5,
+     "heavybowgun": 5,
+     "lightbowgun": 5,
+     "bow": 5
+    },
+    "surge": {
+     "longsword": 5,
+     "tachi": 5,
+     "shortsword": 5,
+     "twinsword": 5,
+     "hammer": 5,
+     "whistle": 5,
+     "lance": 5,
+     "gunlance": 5,
+     "slashaxe": 5,
+     "chargeaxe": 5,
+     "rod": 5,
+     "heavybowgun": 5,
+     "lightbowgun": 5,
+     "bow": 5
+    }
+   }
+  },
+  "3": {
+   "category": "element",
+   "rare": false,
+   "max": {
+    "artian": 0,
+    "surge": 0
+   },
+   "values": {
+    "artian": {
+     "longsword": 30,
+     "tachi": 30,
+     "shortsword": 20,
+     "twinsword": 20,
+     "hammer": 30,
+     "whistle": 30,
+     "lance": 30,
+     "gunlance": 30,
+     "slashaxe": 20,
+     "chargeaxe": 30,
+     "rod": 20,
+     "heavybowgun": 0,
+     "lightbowgun": 0,
+     "bow": 20
+    },
+    "surge": {
+     "longsword": 30,
+     "tachi": 30,
+     "shortsword": 20,
+     "twinsword": 20,
+     "hammer": 30,
+     "whistle": 30,
+     "lance": 30,
+     "gunlance": 30,
+     "slashaxe": 20,
+     "chargeaxe": 30,
+     "rod": 20,
+     "heavybowgun": 0,
+     "lightbowgun": 0,
+     "bow": 20
+    }
+   }
+  },
+  "4": {
+   "category": "attack",
+   "rare": false,
+   "max": {
+    "artian": 5,
+    "surge": 0
+   },
+   "values": {
+    "artian": {
+     "longsword": 5,
+     "tachi": 5,
+     "shortsword": 5,
+     "twinsword": 5,
+     "hammer": 5,
+     "whistle": 5,
+     "lance": 5,
+     "gunlance": 5,
+     "slashaxe": 5,
+     "chargeaxe": 5,
+     "rod": 5,
+     "heavybowgun": 5,
+     "lightbowgun": 5,
+     "bow": 5
+    },
+    "surge": {
+     "longsword": 5,
+     "tachi": 5,
+     "shortsword": 5,
+     "twinsword": 5,
+     "hammer": 5,
+     "whistle": 5,
+     "lance": 5,
+     "gunlance": 5,
+     "slashaxe": 5,
+     "chargeaxe": 5,
+     "rod": 5,
+     "heavybowgun": 5,
+     "lightbowgun": 5,
+     "bow": 5
+    }
+   }
+  },
+  "6": {
+   "category": "element",
+   "rare": false,
+   "max": {
+    "artian": 4,
+    "surge": 0
+   },
+   "values": {
+    "artian": {
+     "longsword": 80,
+     "tachi": 50,
+     "shortsword": 30,
+     "twinsword": 20,
+     "hammer": 50,
+     "whistle": 50,
+     "lance": 50,
+     "gunlance": 50,
+     "slashaxe": 30,
+     "chargeaxe": 50,
+     "rod": 30,
+     "heavybowgun": 0,
+     "lightbowgun": 0,
+     "bow": 30
+    },
+    "surge": {
+     "longsword": 80,
+     "tachi": 50,
+     "shortsword": 30,
+     "twinsword": 20,
+     "hammer": 50,
+     "whistle": 50,
+     "lance": 50,
+     "gunlance": 50,
+     "slashaxe": 30,
+     "chargeaxe": 50,
+     "rod": 30,
+     "heavybowgun": 0,
+     "lightbowgun": 0,
+     "bow": 30
+    }
+   }
+  },
+  "7": {
+   "category": "sharpness",
+   "rare": false,
+   "max": {
+    "artian": 2,
+    "surge": 2
+   },
+   "values": {
+    "artian": {
+     "longsword": 30,
+     "tachi": 30,
+     "shortsword": 30,
+     "twinsword": 30,
+     "hammer": 30,
+     "whistle": 30,
+     "lance": 30,
+     "gunlance": 30,
+     "slashaxe": 30,
+     "chargeaxe": 30,
+     "rod": 20,
+     "heavybowgun": 0,
+     "lightbowgun": 0,
+     "bow": 0
+    },
+    "surge": {
+     "longsword": 30,
+     "tachi": 30,
+     "shortsword": 30,
+     "twinsword": 30,
+     "hammer": 30,
+     "whistle": 30,
+     "lance": 30,
+     "gunlance": 30,
+     "slashaxe": 30,
+     "chargeaxe": 30,
+     "rod": 30,
+     "heavybowgun": 0,
+     "lightbowgun": 0,
+     "bow": 0
+    }
+   },
+   "ammo": {
+    "artian": {
+     "longsword": 0,
+     "tachi": 0,
+     "shortsword": 0,
+     "twinsword": 0,
+     "hammer": 0,
+     "whistle": 0,
+     "lance": 0,
+     "gunlance": 0,
+     "slashaxe": 0,
+     "chargeaxe": 0,
+     "rod": 0,
+     "heavybowgun": 1,
+     "lightbowgun": 1,
+     "bow": 0
+    },
+    "surge": {
+     "longsword": 0,
+     "tachi": 0,
+     "shortsword": 0,
+     "twinsword": 0,
+     "hammer": 0,
+     "whistle": 0,
+     "lance": 0,
+     "gunlance": 0,
+     "slashaxe": 0,
+     "chargeaxe": 0,
+     "rod": 0,
+     "heavybowgun": 1,
+     "lightbowgun": 1,
+     "bow": 0
+    }
+   }
+  },
+  "8": {
+   "category": "affinity",
+   "rare": false,
+   "max": {
+    "artian": 3,
+    "surge": 0
+   },
+   "values": {
+    "artian": {
+     "longsword": 5,
+     "tachi": 5,
+     "shortsword": 5,
+     "twinsword": 5,
+     "hammer": 5,
+     "whistle": 5,
+     "lance": 5,
+     "gunlance": 5,
+     "slashaxe": 5,
+     "chargeaxe": 5,
+     "rod": 5,
+     "heavybowgun": 5,
+     "lightbowgun": 5,
+     "bow": 5
+    },
+    "surge": {
+     "longsword": 5,
+     "tachi": 5,
+     "shortsword": 5,
+     "twinsword": 5,
+     "hammer": 5,
+     "whistle": 5,
+     "lance": 5,
+     "gunlance": 5,
+     "slashaxe": 5,
+     "chargeaxe": 5,
+     "rod": 5,
+     "heavybowgun": 5,
+     "lightbowgun": 5,
+     "bow": 5
+    }
+   }
+  },
+  "9": {
+   "category": "attack",
+   "rare": false,
+   "max": {
+    "artian": 0,
+    "surge": 5
+   },
+   "values": {
+    "surge": {
+     "longsword": 6,
+     "tachi": 6,
+     "shortsword": 6,
+     "twinsword": 6,
+     "hammer": 6,
+     "whistle": 6,
+     "lance": 6,
+     "gunlance": 6,
+     "slashaxe": 6,
+     "chargeaxe": 6,
+     "rod": 6,
+     "heavybowgun": 6,
+     "lightbowgun": 6,
+     "bow": 6
+    }
+   }
+  },
+  "10": {
+   "category": "affinity",
+   "rare": false,
+   "max": {
+    "artian": 0,
+    "surge": 5
+   },
+   "values": {
+    "surge": {
+     "longsword": 6,
+     "tachi": 6,
+     "shortsword": 6,
+     "twinsword": 6,
+     "hammer": 6,
+     "whistle": 6,
+     "lance": 6,
+     "gunlance": 6,
+     "slashaxe": 6,
+     "chargeaxe": 6,
+     "rod": 6,
+     "heavybowgun": 6,
+     "lightbowgun": 6,
+     "bow": 6
+    }
+   }
+  },
+  "11": {
+   "category": "sharpness",
+   "rare": true,
+   "max": {
+    "artian": 0,
+    "surge": 2
+   },
+   "values": {
+    "surge": {
+     "longsword": 50,
+     "tachi": 50,
+     "shortsword": 50,
+     "twinsword": 50,
+     "hammer": 50,
+     "whistle": 50,
+     "lance": 50,
+     "gunlance": 50,
+     "slashaxe": 50,
+     "chargeaxe": 50,
+     "rod": 50,
+     "heavybowgun": 0,
+     "lightbowgun": 0,
+     "bow": 0
+    }
+   },
+   "ammo": {
+    "artian": {
+     "longsword": 0,
+     "tachi": 0,
+     "shortsword": 0,
+     "twinsword": 0,
+     "hammer": 0,
+     "whistle": 0,
+     "lance": 0,
+     "gunlance": 0,
+     "slashaxe": 0,
+     "chargeaxe": 0,
+     "rod": 0,
+     "heavybowgun": 0,
+     "lightbowgun": 0,
+     "bow": 0
+    },
+    "surge": {
+     "longsword": 0,
+     "tachi": 0,
+     "shortsword": 0,
+     "twinsword": 0,
+     "hammer": 0,
+     "whistle": 0,
+     "lance": 0,
+     "gunlance": 0,
+     "slashaxe": 0,
+     "chargeaxe": 0,
+     "rod": 0,
+     "heavybowgun": 2,
+     "lightbowgun": 2,
+     "bow": 0
+    }
+   }
+  },
+  "12": {
+   "category": "element",
+   "rare": false,
+   "max": {
+    "artian": 0,
+    "surge": 5
+   },
+   "values": {
+    "surge": {
+     "longsword": 90,
+     "tachi": 60,
+     "shortsword": 50,
+     "twinsword": 30,
+     "hammer": 60,
+     "whistle": 60,
+     "lance": 60,
+     "gunlance": 60,
+     "slashaxe": 50,
+     "chargeaxe": 60,
+     "rod": 50,
+     "heavybowgun": 0,
+     "lightbowgun": 0,
+     "bow": 40
+    }
+   }
+  },
+  "13": {
+   "category": "attack",
+   "rare": false,
+   "max": {
+    "artian": 0,
+    "surge": 5
+   },
+   "values": {
+    "surge": {
+     "longsword": 9,
+     "tachi": 9,
+     "shortsword": 9,
+     "twinsword": 9,
+     "hammer": 9,
+     "whistle": 9,
+     "lance": 9,
+     "gunlance": 9,
+     "slashaxe": 9,
+     "chargeaxe": 9,
+     "rod": 9,
+     "heavybowgun": 9,
+     "lightbowgun": 9,
+     "bow": 9
+    }
+   }
+  },
+  "14": {
+   "category": "affinity",
+   "rare": false,
+   "max": {
+    "artian": 0,
+    "surge": 5
+   },
+   "values": {
+    "surge": {
+     "longsword": 8,
+     "tachi": 8,
+     "shortsword": 8,
+     "twinsword": 8,
+     "hammer": 8,
+     "whistle": 8,
+     "lance": 8,
+     "gunlance": 8,
+     "slashaxe": 8,
+     "chargeaxe": 8,
+     "rod": 8,
+     "heavybowgun": 8,
+     "lightbowgun": 8,
+     "bow": 8
+    }
+   }
+  },
+  "15": {
+   "category": "element",
+   "rare": true,
+   "max": {
+    "artian": 0,
+    "surge": 5
+   },
+   "values": {
+    "surge": {
+     "longsword": 110,
+     "tachi": 90,
+     "shortsword": 80,
+     "twinsword": 50,
+     "hammer": 90,
+     "whistle": 90,
+     "lance": 90,
+     "gunlance": 90,
+     "slashaxe": 80,
+     "chargeaxe": 80,
+     "rod": 80,
+     "heavybowgun": 0,
+     "lightbowgun": 0,
+     "bow": 60
+    }
+   }
+  },
+  "16": {
+   "category": "attack",
+   "rare": true,
+   "max": {
+    "artian": 0,
+    "surge": 5
+   },
+   "values": {
+    "surge": {
+     "longsword": 12,
+     "tachi": 12,
+     "shortsword": 12,
+     "twinsword": 12,
+     "hammer": 12,
+     "whistle": 12,
+     "lance": 12,
+     "gunlance": 12,
+     "slashaxe": 12,
+     "chargeaxe": 12,
+     "rod": 12,
+     "heavybowgun": 12,
+     "lightbowgun": 12,
+     "bow": 12
+    }
+   }
+  },
+  "17": {
+   "category": "affinity",
+   "rare": true,
+   "max": {
+    "artian": 0,
+    "surge": 5
+   },
+   "values": {
+    "surge": {
+     "longsword": 10,
+     "tachi": 10,
+     "shortsword": 10,
+     "twinsword": 10,
+     "hammer": 10,
+     "whistle": 10,
+     "lance": 10,
+     "gunlance": 10,
+     "slashaxe": 10,
+     "chargeaxe": 10,
+     "rod": 10,
+     "heavybowgun": 10,
+     "lightbowgun": 10,
+     "bow": 10
+    }
+   }
+  }
+ },
+ "category_max": {
+  "attack": 5,
+  "affinity": 5,
+  "sharpness": 2,
+  "element": 4
+ }
+}

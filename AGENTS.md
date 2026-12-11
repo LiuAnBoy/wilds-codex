@@ -1,0 +1,41 @@
+# wilds-codex — agent rules
+
+Agent skills for Monster Hunter Wilds armor builds, for Claude Code, Codex, Gemini CLI and Antigravity. The README (Traditional Chinese) says what the skills do, how to install them and what to say to the AI; `docs/commands.md` runs the scripts by hand and indexes every file. Read both, then the `SKILL.md` of the skill a task touches.
+
+## Layout
+
+- `.agents/skills/mhwilds-build/`: the build skill. `scripts/solve.py` solves sets locally from `data/` and `i18n/`, and on Steam with a configured save lists the materials each set still lacks (`--reach now|farm` also limits it to gear the save's progress allows); `scripts/sets.py` shows and checks the builds recorded for the user, `show` with the same missing materials; `scripts/reach.py` is the reachable scope (open quests, rank, huntable monsters, the craftable-now, farmable and locked groups of gear, and the missing materials of a set) that `progress.py --reach`, `solve.py` and `sets.py` share; `scripts/charms.py` ranks appraised talismans; `scripts/progress.py` looks up gear unlocks, the materials a piece of gear is made from, where a material comes from (monster drops and quest rewards), quests with their targets, prerequisites and rewards, and with `--reach` what a Steam save reaches; `scripts/gamedata.py` loads the tables and holds the UI phrases. `references/` holds the rules, the file formats (`data-format.md`) and the build templates.
+- `.agents/skills/mhwilds-sync/`: the save sync. `scripts/savefile.py` is the one save reader: the settings access and account check, the copy of the save (never the original) and its daily backup, decryption, and the snapshot of one hunter in game ids (item box, owned gear, cleared missions, monsters, hunter points and HR). `scripts/sync.py` reads a copy of the user's Steam (PC) save through it and writes the talismans and decorations they own to `local/owned.json`, mapped through `data/save_ids.json`; `solve.py --owned` reads it. The build scripts reach `savefile.py` by the sibling path `../mhwilds-sync/scripts`.
+- `.agents/skills/update/`: downloads the published `data/` and `i18n/`; its source is the `install.json` of an install, else the git remote.
+- `install.py` (repository root, standard library only): installs and uninstalls the skills. It copies the three skills, `data/`, `i18n/`, itself and `install.json` into the install home (`~/.wilds-codex/` global, `<project>/.wilds-codex/` project), which keeps this layout, and links each skill from the chosen tools' skill folders. `local/` inside the home survives install, reinstall and uninstall unless `--purge` is given. `docs/install.md` describes it for people.
+- `.agents/skills/` is the one copy of the three public skills. Codex, Gemini CLI and Antigravity read it directly. `.claude/skills/<name>` holds a relative symlink to each of them for Claude Code, so edit a skill only through its `.agents/skills/` path.
+- `CLAUDE.md` and `GEMINI.md`: each one line importing `AGENTS.md`, for Claude Code and Gemini CLI, so the project rules live in this file only.
+- `README.md`: the players' page, and only that: what the skills do, how to install and uninstall them (with the save-reading consent), and what to say to the AI tool. No script command or option goes in it. `README.en.md` and `README.ja.md` are its copies.
+- `docs/`: documents for people, in Traditional Chinese, one topic per file (`install.md`, `solver.md`, `save-sync.md`, `build-records.md`, `data.md`, `ai-tools.md`, `commands.md`), with English and Japanese copies in `docs/en/` and `docs/ja/`. `commands.md` holds the manual commands with their main options and the index of every document, skill, reference, data folder and script; a new document or script is added to it.
+- `data/`, `i18n/<lang>/`: game tables keyed by game id, and their names, effect texts and UI terms in zh-Hant, ja and en. Among them `recipes.json` holds the materials of each piece of gear, `drops.json` the monster drop tables, whose drop methods stay raw reward type codes with no names, `save_ids.json` the save-number maps (decorations, talismans, skills, armor series, weapons, missions) and `hunter_rank.json` the hunter points of each HR. They are generated from the game; never edit them by hand.
+- `.agents/skills/mhwilds-build/local/`: gitignored. The one user settings file `settings.json` (`lang`; `platform`, `steam`, `ps5` or `other`; `read_save`, whether the user allowed reading the save; for a Steam save `save_dir`, `account` and, with several hunters, `hunter`, which every script reads from there and nowhere else), the builds made for them (`sets.json`), the synced inventory (`owned.json`), save copies (`save-backup/`) and other personal data. Only a Steam platform with `read_save` true, a save folder and an account makes the build read the save; any other platform skips it without a word. An install home keeps its own `local/` at the same path inside `.wilds-codex/`.
+
+## Privacy
+
+- The repository is public. The user's own gear, progress and any personal data stay in `local/` and never go into a tracked file, a commit or an external request.
+- `.gitignore` is an allowlist: it ignores everything, then lists what is published (the root documents, `install.py`, `data/`, `i18n/`, `docs/`, the three public skills without `local/`, and their `.claude/skills/` links). A new top-level file or folder, or a new public skill, is published only when it is added there; anything not listed stays local without being named.
+- A save holds the user's Steam id. Work only on a copy of a save, never on the original in the Steam folder, and keep copies and anything read from them in `local/`.
+- A folder under `.claude/skills/` that carries its own `.gitignore` of `*` is private. Follow its own `SKILL.md`, and never name it, its scripts, its inputs or its outputs in a tracked file, `.gitignore` included. Before finishing, grep for any such name in every tracked file and every new file not yet staged, the set `git ls-files --cached --others --exclude-standard` lists; the README files, `docs/` and `.agents/` are included, and the list of places is not closed.
+- Examples in the documents use placeholders or invented values, never the user's own records, inventory, save times or counts.
+
+## Working rules
+
+- Run Python with `-I`. The scripts use the standard library only; keep it that way.
+- Data must be correct. A game fact written into a template, a reference or an answer is checked against `data/` (the game tables win over any website); what cannot be checked is marked as unverified, naming the source.
+- Game names are typed and printed in any of the three languages through `gamedata.py`; never hard-code a display name that the game text provides. UI phrases the game has no text for live in `gamedata.py`.
+- Templates under `references/builds/` are generic and never record the user's gear.
+- The installed game files are read-only.
+- Language: rules an agent follows (`AGENTS.md`, `SKILL.md`, `references/`) are English with Traditional Chinese game names; `README.md` and `docs/` are Traditional Chinese. The English and Japanese copies of `README.md` and `docs/` are translations of the Traditional Chinese source, written from it and updated in the same change whenever the source changes; the game names in them come from `i18n/`, never from a hand translation.
+
+## Checks
+
+There is no test suite. After changing a script or the data, run the commands under `## Checks` in `.agents/skills/mhwilds-build/SKILL.md` and compare with the numbers given there, plus `sets.py check` and `sets.py show` when `local/sets.json` exists. A changed number is either a bug or a data change that the checks and templates must be updated for, in the same change.
+
+## Documents
+
+Edit a document by rewriting whole `##` sections (or the whole file), as current-state prose. When behaviour, options or formats change, update `SKILL.md`, `references/data-format.md`, the templates, the README and the files under `docs/` in the same change, and carry the change into their English and Japanese copies (`README.en.md`, `README.ja.md`, `docs/en/`, `docs/ja/`), written from the Traditional Chinese source with game names taken from `i18n/`.

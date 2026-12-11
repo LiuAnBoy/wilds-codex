@@ -1,0 +1,27 @@
+# 対応する AI ツール
+
+[繁體中文](../ai-tools.md) | [English](../en/ai-tools.md) | 日本語
+繁體中文版（[ai-tools.md](../ai-tools.md)）が正本です。このページはその翻訳です。
+
+3 つの公開スキル（`mhwilds-build`、`mhwilds-sync`、`update`）はコピーが 1 つだけで、`.agents/skills/` にあります。各ツールは次の場所から読み込むので、ツールごとにコピーを用意する必要はありません。`install.py` でインストールすると、選んだツールの場所にこれらのリンクを作ります。説明は [`install.md`](install.md) を参照してください。
+
+## 各ツールが読み込む場所
+
+| ツール | グローバルのスキル（`install.py` がリンクを作成） | プロジェクトのスキル | プロジェクトルール |
+|---|---|---|---|
+| Claude Code | `~/.claude/skills/` | `.claude/skills/`：スキルごとに `.agents/skills/<名前>` を指す相対シンボリックリンクが 1 つ | `CLAUDE.md`。`AGENTS.md` を取り込む 1 行 `@AGENTS.md` だけです |
+| Codex | `~/.agents/skills/` | `.agents/skills/` | `AGENTS.md` |
+| Gemini CLI | `~/.gemini/skills/` | `.agents/skills/`（`.gemini/skills/` の別名）。`/skills enable`、`/skills disable` でスキルを切り替えられます | `GEMINI.md`。`AGENTS.md` を取り込む 1 行 `@AGENTS.md` だけです |
+| Antigravity | `~/.gemini/config/skills/` | `.agents/skills/` | `AGENTS.md` |
+
+グローバルの場所のリンクは `~/.wilds-codex/.agents/skills/<名前>` を指し、プロジェクトインストールのリンクはプロジェクトの `.wilds-codex/` にある同名のフォルダーを指します。Linux と macOS ではシンボリックリンク、Windows ではディレクトリジャンクションです。
+
+各スキルの内容とトリガーの言葉は [`mhwilds-build/SKILL.md`](../../.agents/skills/mhwilds-build/SKILL.md)、[`mhwilds-sync/SKILL.md`](../../.agents/skills/mhwilds-sync/SKILL.md)、[`update/SKILL.md`](../../.agents/skills/update/SKILL.md) を、プロジェクトルールは [`AGENTS.md`](../../AGENTS.md) を参照してください。
+
+## ツールがスキルを読み込んでいるかの確認
+
+このリポジトリのルート（またはインストールしたプロジェクト）でツールを開き、利用できるスキルを一覧するよう頼みます。一覧に `mhwilds-build`、`mhwilds-sync`、`update` があるはずです。Gemini CLI では `/skills` でもスキルを管理できます。無効にされているスキルは、先に `/skills enable` で有効にしてください。
+
+## Windows
+
+Claude Code はシンボリックリンクを通してスキルを読み込むため、clone する前に git がシンボリックリンクに対応するようにします：Windows の開発者モードをオンにし、`git config --global core.symlinks true` を実行します。設定せずに clone すると、`.claude/skills/` のリンクは通常のテキストファイルになり、Claude Code は公開スキルを 1 つも認識できません。ほかの 3 つのツールは `.agents/skills/` を直接読むので影響を受けません。`install.py` でインストールする場合はこの制限を受けません。Windows ではディレクトリジャンクションを作り、管理者権限は不要です。

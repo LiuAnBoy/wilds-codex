@@ -1,0 +1,52 @@
+{
+ "1": {
+  "max_level": 11,
+  "defense": 20,
+  "transcend_level": 0,
+  "transcend_defense": 0
+ },
+ "2": {
+  "max_level": 11,
+  "defense": 20,
+  "transcend_level": 0,
+  "transcend_defense": 0
+ },
+ "3": {
+  "max_level": 9,
+  "defense": 16,
+  "transcend_level": 0,
+  "transcend_defense": 0
+ },
+ "4": {
+  "max_level": 8,
+  "defense": 14,
+  "transcend_level": 0,
+  "transcend_defense": 0
+ },
+ "5": {
+  "max_level": 20,
+  "defense": 38,
+  "transcend_level": 28,
+  "transcend_defense": 16,
+  "transcend_slots": 3
+ },
+ "6": {
+  "max_level": 16,
+  "defense": 30,
+  "transcend_level": 22,
+  "transcend_defense": 12,
+  "transcend_slots": 2
+ },
+ "7": {
+  "max_level": 11,
+  "defense": 20,
+  "transcend_level": 16,
+  "transcend_defense": 10
+ },
+ "8": {
+  "max_level": 10,
+  "defense": 18,
+  "transcend_level": 14,
+  "transcend_defense": 8
+ }
+}
