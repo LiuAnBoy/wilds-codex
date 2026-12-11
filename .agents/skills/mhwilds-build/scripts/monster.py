@@ -154,7 +154,7 @@ def print_monster(d: Monsters, eid: str) -> None:
         print(f"\n### {ui['ranking']}\n")
         print(ui["ranking_head"])
         print("|" + " --- |" * 6)
-        for i, r in enumerate(rank_elements(m), 1):
+        for i, r in enumerate(rank_elements(m) if normal_parts(m) else [], 1):
             mark = ui["recommended_mark"] if r["element"] in m["recommended"] else ""
             print(f"| {i} | {el_name(r['element'])} | {r['best']} | {part(r['part'])} | {r['mean']} | {mark} |")
         print(f"\n### {ui['hitzones']}\n")

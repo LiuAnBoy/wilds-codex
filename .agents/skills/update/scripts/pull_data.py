@@ -101,16 +101,22 @@ def source(root: Path, repo: str | None, branch: str | None) -> tuple[str, str]:
     return repo, branch
 
 
-def numbers(value: object) -> bool:
-    """Tell whether a value is a dict of hitzone numbers keyed by name.
+HITZONE_KEYS = ("slash", "blunt", "shot", "fire", "water", "thunder", "ice", "dragon", "stun")
+GRADE_KEYS = HITZONE_KEYS[:-1]
+STATES = {"normal", "break", "custom1", "custom2", "custom3", "custom4", "custom5"}
+
+
+def numbers(value: object, keys: tuple[str, ...]) -> bool:
+    """Tell whether a value is a dict of whole numbers with exactly the given keys.
 
     Args:
         value: Parsed JSON.
+        keys: The keys the dict must have, no more and no fewer.
 
     Returns:
-        True for a dict whose keys are strings and whose values are ints.
+        True for a dict with exactly ``keys`` whose values are ints.
     """
-    return isinstance(value, dict) and all(isinstance(k, str) and type(v) is int for k, v in value.items())
+    return isinstance(value, dict) and value.keys() == set(keys) and all(type(v) is int for v in value.values())
 
 
 def monster_ok(m: object) -> bool:
@@ -127,10 +133,12 @@ def monster_ok(m: object) -> bool:
     parts, weak, inflicts, reco = (m.get(k) for k in ("parts", "weak_points", "inflicts", "recommended"))
     return (isinstance(parts, list) and all(
                 isinstance(p, dict) and isinstance(p.get("part"), str) and isinstance(p.get("states"), dict)
-                and all(isinstance(s, dict) and numbers(s.get("values")) and numbers(s.get("grades"))
-                        for s in p["states"].values()) for p in parts)
+                and p["states"].keys() <= STATES
+                and all(isinstance(s, dict) and numbers(s.get("values"), HITZONE_KEYS)
+                        and numbers(s.get("grades"), GRADE_KEYS) for s in p["states"].values()) for p in parts)
+            and (not parts or any("normal" in p["states"] for p in parts))
             and isinstance(weak, list) and all(
-                isinstance(w, dict) and numbers(w.get("values")) and isinstance(w.get("part", ""), str)
+                isinstance(w, dict) and numbers(w.get("values"), HITZONE_KEYS) and isinstance(w.get("part", ""), str)
                 for w in weak)
             and isinstance(inflicts, list) and all(
                 isinstance(a, dict) and isinstance(a.get("attack"), str)

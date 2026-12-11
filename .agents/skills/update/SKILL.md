@@ -28,6 +28,12 @@ Exit codes: 0 done, 1 no GitHub source found (pass `--repo`), 2 a download, a ch
 
 ## What it changes
 
-Only the fifteen `data/*.json` files (the monster table, the hunter rank table and the save number map among them) and `i18n/{zh-Hant,ja,en}/{names,effects}.json`. Every file is downloaded and checked first (each `names.json` must hold every name kind `data-format.md` lists, `terms` included; `save_ids.json` must hold all seven of its maps, `hunter_rank.json` a rank list whose points do not fall, and `monsters.json` a table whose rows hold `parts`, `weak_points`, `inflicts` and `recommended` in the shape `data-format.md` gives, down to each state's whole-number `values` and `grades`, each attack's `skills` and `items` and each recommended element key); nothing is replaced unless all of them pass. Every new file is then written to a temporary file beside its target before any is moved into place, and a write error removes all the temporary files, so a failed download, check or write leaves the old tables in place. Only an error while moving the written files into place can leave some of them replaced; rerun the update then. The summary prints each file as `same`, `updated` or `added`.
+Only the fifteen `data/*.json` files (the monster table, the hunter rank table and the save number map among them) and `i18n/{zh-Hant,ja,en}/{names,effects}.json`. Every file is downloaded and checked first; nothing is replaced unless all of them pass:
+
+- each `names.json` holds every name kind `data-format.md` lists, `terms` included;
+- `save_ids.json` holds all seven of its maps, and `hunter_rank.json` is a rank list whose points do not fall;
+- `monsters.json` is a table whose rows hold the lists `parts`, `weak_points`, `inflicts` and `recommended`. Each part has a name and states keyed `normal`, `break` or `custom1` to `custom5`, and a monster with parts has a `normal` state on at least one of them. Each state's `values` holds exactly the nine hitzone keys and its `grades` the eight without `stun`, all whole numbers, and so does each weak point's `values`. Each attack has a type string and string lists `skills` and `items`, and each recommended element is a string.
+
+Every new file is then written to a temporary file beside its target before any is moved into place, and a write error removes all the temporary files, so a failed download, check or write leaves the old tables in place. Only an error while moving the written files into place can leave some of them replaced; rerun the update then. The summary prints each file as `same`, `updated` or `added`.
 
 In a clone, `git pull` brings the same files; this skill is for copies with local changes or without git.
