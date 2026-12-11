@@ -430,6 +430,8 @@ def show(book: Book, keys: list[str], snap: dict | None = None) -> str:
                 [f"> ⚠ {w}" for w in warnings] + ([""] if warnings else [])
 
         got = [evaluate(book, key, weapon_key) for weapon_key in rec["weapons"]]
+        if not got:
+            raise ValueError(f"set {key}: lists no weapons")
         if len(got) == 1:
             desc, prob, wb, warnings = got[0]
             if snap is not None:
@@ -452,8 +454,13 @@ def show(book: Book, keys: list[str], snap: dict | None = None) -> str:
                                  [g[2]["weapon"]["id"] for g in got[1:]])
         prob.skills = {k: v for g in got for k, v in g[0]["skills"].items()}
         titles = [ui["sep"].join(g[2]["name"] for g in got)]
+        # Warnings every weapon shares (armor, talisman) print once under the set; the rest stay with their weapon.
+        shared = [w for w in dict.fromkeys(got[0][3]) if all(w in g[3] for g in got)]
+        set_lines = [f"> ⚠ {w}" for w in shared] + ([""] if shared else [])
         out.append(solve.render_multi([desc], book.data, prob, wb["detail"], wb["note"], wb["horn"], titles=titles,
-                                      extras=[extra_lines(k, g[3]) for k, g in zip(rec["weapons"], got)]))
+                                      extras=[extra_lines(k, [w for w in g[3] if w not in shared])
+                                              for k, g in zip(rec["weapons"], got)],
+                                      set_lines=set_lines))
     return "\n".join(out)
 
 

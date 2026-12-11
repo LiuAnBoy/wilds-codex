@@ -1025,6 +1025,9 @@ def set_head(ui: dict, s: dict, n: int, total: int, titles: list[str] | None) ->
         n: The set's number, from 1.
         total: How many sets are printed.
         titles: One title per set for recorded sets, or None.
+
+    Returns:
+        The heading text, without the ``## `` prefix.
     """
     free = ui["free"].format(n=s["free_slot_levels"])
     if s["filled_skills"]:
@@ -1045,6 +1048,9 @@ def part_row(ui: dict, r: dict, label: str, weapon_note: str = "") -> str:
         r: A row from ``describe``.
         label: The part cell.
         weapon_note: Text added to a weapon row's skill cell.
+
+    Returns:
+        The Markdown table row.
     """
     slots = "-".join(str(x) for x in r["slots"]) or "—"
     if r.get("weapon_slots"):
@@ -1124,13 +1130,21 @@ def render(sets: list[dict], data: Data, prob: Problem,
 
 
 def pairs(rows: list[dict]) -> list[tuple[str, str]]:
-    """``(item, value)`` tuples from the ``{"item", "value"}`` objects of the JSON output."""
+    """Turn the ``{"item", "value"}`` objects of the JSON output into tuples.
+
+    Args:
+        rows: Objects with ``item`` and ``value`` keys.
+
+    Returns:
+        The ``(item, value)`` tuples, in order.
+    """
     return [(r["item"], r["value"]) for r in rows]
 
 
 def render_multi(sets: list[dict], data: Data, prob: Problem, weapon_detail: list[tuple[str, str]] | None = None,
                  weapon_note: str = "", horn_detail: list[tuple[str, str]] | None = None,
-                 titles: list[str] | None = None, extras: list[list[str]] | None = None) -> str:
+                 titles: list[str] | None = None, extras: list[list[str]] | None = None,
+                 set_lines: list[str] | None = None) -> str:
     """Render sets whose ``weapons`` list holds later weapons beside the first one, as one set each.
 
     The layout is ``render``'s, with every weapon in the one part table (主武器 first, 副武器 after), a
@@ -1150,6 +1164,8 @@ def render_multi(sets: list[dict], data: Data, prob: Problem, weapon_detail: lis
         titles: One heading per set in place of the numbered one, for recorded sets.
         extras: For recorded sets: per weapon in order (the first, then ``weapons``), the Markdown lines (its
             note and warnings) printed under the weapon's name before the resistance line.
+        set_lines: For recorded sets: Markdown lines that belong to the whole set (the warnings every weapon
+            shares), printed under the heading before the weapons' own lines.
 
     Returns:
         Markdown: per set one heading, the part table, then crafting, melody, skill, set bonus and missing
@@ -1169,6 +1185,8 @@ def render_multi(sets: list[dict], data: Data, prob: Problem, weapon_detail: lis
                 "filled": w["filled_skills"], "note": w.get("note", ""), "detail": pairs(w.get("weapon_detail", [])),
                 "horn": pairs(w.get("horn", [])), "missing": w.get("missing", [])} for w in later]
         out.append("## " + set_head(ui, s, n, len(sets), titles) + "\n")
+        if set_lines:
+            out.extend(set_lines)
         for w, lines in zip(ws, extras or []):
             if lines:
                 out.append(f"**{w['name']}**\n")
