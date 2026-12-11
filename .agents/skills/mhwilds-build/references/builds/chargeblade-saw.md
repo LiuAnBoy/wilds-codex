@@ -26,7 +26,7 @@ The commands below pass these with `--artian`, `--restore` and `--surge`; `--wea
 
 弱點特效5, 挑戰者5, 精神抖擻3, 無我境界3, 黑蝕一體Ⅰ, 無窮盡Ⅰ (keeps 精神抖擻 up), 超會心3, 高速變形3, 砲彈裝填2, 匠2, 砲術3. 毅力【果斷】 comes with 霸主之魂 in most sets. Optional on top: 連擊.
 
-Before HR100 drop 砲術3 (it needs an appraised talisman) and 無窮盡Ⅰ (with it the best set falls to 284（402） and loses 超回復力).
+Before HR100 drop 砲術3 (it needs an appraised talisman) and 無窮盡Ⅰ (with it the best set falls to 284（402）).
 
 ## Talisman
 
@@ -34,7 +34,7 @@ The weapon slots are full, so 砲術3 has to come from an appraised R8 talisman.
 
 - Aim for: R8 砲術3 + 挑戰者1 or 弱點特效1 (combination H, 3.10), any slot version. 高速變形3 + 挑戰者1 works the same way, with 砲術珠Ⅲ moving to the weapon.
 - The versions with one or two extra level-1 armor slots also fit 連擊3 on top; the weapon-slot-only version does not.
-- Before HR100: 痛擊護石Ⅱ. It needs 歷戰狩獵之證Ⅲ, which quests give only at ★9 HR100 and online; whether field tempered monsters drop it earlier is not in the data (`references/progression.md`). 痛擊護石Ⅲ needs 鎖刃龍狩獵證γ, from the 歷戰王鎖刃龍 quests.
+- Before HR100: 挑戰護石Ⅱ or 痛擊護石Ⅱ. Both need 歷戰狩獵之證Ⅲ, which quests give only at ★9 HR100 and online; whether field tempered monsters drop it earlier is not in the data (`references/progression.md`). 痛擊護石Ⅲ needs 鎖刃龍狩獵證γ, from the 歷戰王鎖刃龍 quests.
 
 ## Solve
 
@@ -51,13 +51,13 @@ python3 -I <skill-dir>/scripts/solve.py \
   --fill '超會心:5,耐力急速回復:3,精靈加護:3,回復速度:2,體力回復量上升:3,快吃:3'
 ```
 
-Best set (game data 2026-12-11): 鎖刃龍頭盔γ+ / 護雷顎龍鎧甲β+ / 巨戟龍腕甲α+ / 凍峰龍腰甲γ+ / 女王靴α+, defense 318（464）, with 無窮盡Ⅰ, 黑蝕一體Ⅰ and 毅力【果斷】. Its 11 free slot levels take the fill to 超會心4, 耐力急速回復3, 精靈加護3 and 回復速度2, which uses them all.
+Best set (game data 2026-12-11, ranked first by fill score 10): 鎖刃龍頭盔γ+ / 護雷顎龍鎧甲β+ / 巨戟龍腕甲α+ / 凍峰龍腰甲γ+ / 黑蝕龍護腿β+, defense 312（462）, with 無窮盡Ⅰ, 黑蝕一體Ⅰ and 毅力【果斷】. Its 12 free slot levels take the fill to 超會心4, 耐力急速回復3, 精靈加護3, 回復速度2 and 體力回復量上升1, which uses them all. The next sets are 312（462） and 294（460） at score 9.
 
 ### Without 女王: the 加速再生 variant
 
-When 女王靴α is out of reach, add `--exclude 女王` to the command above. Alone, that swaps 女王靴α+ for 黑蝕龍護腿β+ at 312（462）. Adding `加速再生Ⅰ` to the targets keeps 312（462） and gives a fourth set bonus: 鎖刃龍頭盔γ+ / 黑蝕龍鎧甲α+ / 巨戟龍腕甲α+ / 護雷顎龍腰甲β+ / 鎖刃龍護腿γ+, with 無窮盡Ⅰ, 黑蝕一體Ⅰ, 加速再生Ⅰ (heals while hits keep landing, which the saw does) and 毅力【果斷】. Its 4 free slot levels go to 超會心, 耐力急速回復 and 精靈加護, so no 回復速度 or 體力回復量上升.
+The best set above holds no 女王 piece, so `--exclude 女王` leaves it unchanged. Adding `加速再生Ⅰ` to the targets (with `--exclude 女王`) gives 308（458）: 護雷顎龍頭盔β+ / 鎖刃龍鎧甲β+ / 巨戟龍腕甲α+ / 鎖刃龍腰甲β+ / 黑蝕龍護腿β+, with 無窮盡Ⅰ, 黑蝕一體Ⅰ and 加速再生Ⅰ (heals while hits keep landing, which the saw does), and no 毅力【果斷】. Its 8 free slot levels go to 超會心, 耐力急速回復, 精靈加護, 回復速度 and 體力回復量上升.
 
-The other extra bonuses at the same defense: 超回復力Ⅰ ＋ 龍都的庇護 (純潔龍冠β+ / 純潔龍鎧β+ / 巨戟龍腕甲α+ / 護雷顎龍腰甲β+ / 黑蝕龍護腿β+) costs 毅力【果斷】, and 守護的液膜Ⅰ only works while a specialized tool (mantle) is in use.
+The other extra bonuses that keep 312（462）: 超回復力Ⅰ ＋ 龍都的庇護 (純潔龍冠β+ / 純潔龍鎧β+ / 巨戟龍腕甲α+ / 護雷顎龍腰甲β+ / 黑蝕龍護腿β+) costs 毅力【果斷】, and 守護的液膜Ⅰ costs it too and only works while a specialized tool (mantle) is in use.
 
 ### Before HR100
 
@@ -73,7 +73,7 @@ python3 -I <skill-dir>/scripts/solve.py \
   --fill '耐力急速回復:3,精靈加護:3,回復速度:2,體力回復量上升:3' --top 3
 ```
 
-Best set (game data 2026-12-11): 純潔龍冠β / 純潔龍鎧β / 黑蝕龍腕甲β / 純潔龍腰帶β / 黑蝕龍護腿β + 痛擊護石Ⅱ, defense 324（418）, with 超回復力Ⅰ, 龍都的庇護 and 黑蝕一體Ⅰ; the fill adds 耐力急速回復 and 精靈加護.
+Best set (game data 2026-12-11, ranked first by fill score 6): 海龍頭盔β / 純潔龍鎧β / 護鎖刃龍腕甲β / 黑蝕龍腰甲α / 黑蝕龍護腿β + 挑戰護石Ⅱ, defense 318（414）, with 黑蝕一體Ⅰ as its only set bonus; its 6 free slot levels take the fill to 回復速度2, 精靈加護3 and 體力回復量上升1.
 
 Without the talismans that need 歷戰狩獵之證Ⅲ (add `--exclude '^(挑戰|無傷|暴怒|痛擊|全開|連擊|反攻|鎖刃|渾身)護石Ⅱ$|^(愛菇|潛力|逆襲|反攻|整備)護石Ⅲ$|^(潛力|迴避)護石Ⅳ$|^體術護石Ⅴ$|^屬(吸|變)護石Ⅰ$'`) the best set is 分析眼鏡α / 純潔龍鎧β / 護鎖刃龍腕甲β / 黑蝕龍腰甲β / 黑蝕龍護腿β + 挑戰護石Ⅰ at 320（414）, with 黑蝕一體Ⅰ only; 分析眼鏡α needs 祝謠目錄, a festival item.
 
