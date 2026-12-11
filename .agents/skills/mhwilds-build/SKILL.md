@@ -78,7 +78,7 @@ Everything the user reads, the questions, the sets and the 評語, is in plain w
 
    Decorations:
    - Each armor decoration goes in the smallest free slot it fits, largest decoration first, so the free slot levels count every level left.
-   - `--fill` puts recommended decorations in the free slots, marked （補）, in priority order: exact-size slots first, then any slot that fits; the skills it raises are marked （補珠）. A series or group bonus name in the list places no decoration and has no cap: it only scores, so a set that activates a bonus the targets do not require ranks above one that does not.
+   - `--fill` puts recommended decorations in the free slots, marked （補）, in priority order: exact-size slots first, then any slot that fits; the skills it raises are marked （補珠）. A series or group bonus name in the list places no decoration: it only adds to the score the pieces of its highest active tier up to the tier listed, minus what the targets require, so it is weighed against the fill skills rather than always ranking a set first.
    - Every weapon slot ends with a decoration of its own level: a smaller decoration in a larger slot is swapped for a slot-sized one that keeps its skills, preferring one that adds a skill (增彈珠Ⅱ【2】 in a level-3 slot becomes 增彈・匠珠【3】), and an empty weapon slot gets the largest decoration that fits. The extra skill follows the fill list, then 匠, 攻擊, 看破, skipping skills already at their maximum. A swap can still push a skill past its maximum; `sets.py check` shows it once the set is recorded.
 
    Options:
