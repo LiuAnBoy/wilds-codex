@@ -132,8 +132,8 @@ def parse_charm(line: str, data: Data) -> Piece:
     return charm_piece(skills, [int(x) for x in c[6:9]], [int(x) for x in c[9:12]], data)
 
 
-def read_owned(path: Path, data: Data) -> list[Piece]:
-    """Limit the search to what a player owns, read from a JSON file.
+def read_owned(path: Path, data: Data) -> tuple[list[Piece], set[str]]:
+    """Read what a player owns from a JSON file and limit the decorations to it.
 
     The file is ``{"decorations": {decoration id: ...}, "talismans": {"fixed": {talisman id: count},
     "appraised": [{"skills": {skill id: level}, "armor_slots": [..], "weapon_slots": [..]}]}}``.
@@ -145,7 +145,9 @@ def read_owned(path: Path, data: Data) -> list[Piece]:
         data: Loaded data; its decoration lists are filtered in place.
 
     Returns:
-        The owned talismans as pieces; the fixed talisman table is then left out of the search.
+        The owned talismans as pieces, and their keys: a fixed talisman by its game id, an appraised
+        one by its piece name (which encodes its skills and slots). The table of fixed talismans still
+        takes part in the search; the keys tell the solver which talismans need no crafting.
 
     Raises:
         ValueError: On a file that is not that shape or names an unknown id.
@@ -196,7 +198,7 @@ def read_owned(path: Path, data: Data) -> list[Piece]:
         seen.add(key)
         pieces.append(charm_piece({t.skill_names[s]: lv for s, lv in c["skills"].items()},
                                   c.get("armor_slots", []), c.get("weapon_slots", []), data))
-    return pieces
+    return pieces, {p.id or p.name for p in pieces}
 
 
 def charm_piece(skills: dict[str, int], armor_slots: list[int], weapon_slots: list[int], data: Data) -> Piece:
@@ -265,15 +267,19 @@ def parse_request(text: str, data: Data) -> tuple[dict[str, int], dict[str, int]
 class Solver:
     """Depth-first search over parts with pruning and a decoration check."""
 
-    def __init__(self, data: Data, prob: Problem, extra_charms: list[Piece], use_fixed_charms: bool,
-                 exclude: list[re.Pattern] | None = None, only: set[tuple[str, bool]] | None = None) -> None:
+    def __init__(self, data: Data, prob: Problem, extra_charms: list[Piece],
+                 owned: set[str] | None = None, exclude: list[re.Pattern] | None = None,
+                 only: set[tuple[str, bool]] | None = None) -> None:
         """Prepare the candidates.
 
         Args:
             data: Loaded data.
             prob: The request.
-            extra_charms: Talismans to add: appraised ones, and owned fixed ones (these obey ``exclude``).
-            use_fixed_charms: Whether the fixed talismans take part.
+            extra_charms: Talismans to add: appraised ones, and owned fixed ones (these obey ``exclude``);
+                an owned fixed talisman whose id the table of fixed talismans already holds adds no second candidate.
+            owned: Keys of the talismans the player owns: a fixed talisman by its game id, an appraised one
+                by its piece name. The table of fixed talismans always takes part; of two talismans equal on
+                every pruning axis the owned one is kept, and ``owned_key`` orders results by it.
             exclude: Name patterns of armor pieces and fixed talismans the
                 player does not have yet (for example ``γ$`` or ``\\+$``);
                 appraised talismans from ``extra_charms`` are never excluded.
@@ -281,6 +287,7 @@ class Solver:
                 None keeps all. Appraised talismans are never filtered.
         """
         self.data, self.prob = data, prob
+        self.owned = owned or set()
         self.targets = list(prob.skills)
         # Resistance skills a --min-resist floor may need on top of the targets.
         self.res_skills = [data.tables.resist_skills[e] for e in prob.min_resist]
@@ -300,13 +307,18 @@ class Solver:
             return not any(rx.search(n) for rx in exclude or [] for n in data.tables.all_names(p.name))
 
         # Owned fixed talismans (carrying an id) come in through extra_charms and obey --exclude too.
-        pieces = [p for p in data.pieces if (p.part < 5 or use_fixed_charms) and kept(p)]
-        pieces += [c for c in extra_charms if not c.id or kept(c)]
+        pieces = [p for p in data.pieces if kept(p)]
+        table_ids = {p.id for p in data.pieces if p.part == 5 and p.id}
+        pieces += [c for c in extra_charms if (not c.id or (c.id not in table_ids and kept(c)))]
         self.cands = [self._prune([p for p in pieces if p.part == part]) for part in range(6)]
         if not any(p.name == "—" for p in self.cands[5]):
             self.cands[5].append(Piece("—", 5, (), {}, 0))
             self.cands[5] = self._prune(self.cands[5])
         self.weapon_memo: dict[tuple, list | None] = {}
+
+    def owned_key(self, p: Piece) -> bool:
+        """Sort key: False for an owned talisman, so it comes first among equals."""
+        return (p.id or p.name) not in self.owned
 
     def _cheapest(self, decos: list[dict]) -> dict[str, dict]:
         best: dict[str, dict] = {}
@@ -335,7 +347,7 @@ class Solver:
     def _prune(self, pieces: list[Piece]) -> list[Piece]:
         """Drop pieces another piece of the part beats or equals on every axis."""
         vecs = [(p, self._vector(p)) for p in pieces]
-        vecs.sort(key=lambda pv: (-sum(pv[1][0]) - sum(pv[1][1]), -sum(pv[1][2]), -pv[1][4]))
+        vecs.sort(key=lambda pv: (-sum(pv[1][0]) - sum(pv[1][1]), -sum(pv[1][2]), -pv[1][4], self.owned_key(pv[0])))
         kept: list[tuple[Piece, tuple]] = []
         for p, v in vecs:
             dominated = False
@@ -463,7 +475,8 @@ class Solver:
 
         start_sets = {n: prob.weapon_sets.get(n, 0) for n in prob.sets}
         dfs(0, {s: prob.weapon_skills.get(s, 0) for s in self.targets}, start_sets, 0)
-        found.sort(key=lambda r: (-(r["defense"] + r["skill_defense"]), -r["free_slot_levels"]))
+        found.sort(key=lambda r: (-(r["defense"] + r["skill_defense"]), -r["free_slot_levels"],
+                                  self.owned_key(r["pieces"][5])))
         self.timed_out = time.monotonic() > deadline
         return found[:limit]
 
@@ -1277,7 +1290,9 @@ def main(argv: list[str] | None = None) -> int:
     ap.add_argument("--weapon-skills", default="",
                     help="the weapon's series and/or group skill, any order, e.g. '黑蝕龍之力,霸主之魂'")
     ap.add_argument("--charm", action="append", default=[], help="appraised talisman import line; repeatable")
-    ap.add_argument("--owned", help="JSON of the decorations and talismans the player owns; only those are used")
+    ap.add_argument("--owned", help="JSON of the decorations and talismans the player owns; the decorations are limited to the "
+                    "owned kinds, the talismans are the owned ones plus the fixed talismans "
+                    "(an owned talisman wins a tie)")
     ap.add_argument("--fill", default="",
                     help="fill free slots with these skills, priority order, 'name:cap,...' (cap defaults to max)")
     ap.add_argument("--exclude", action="append", default=[],
@@ -1379,8 +1394,10 @@ def main(argv: list[str] | None = None) -> int:
         if bad:
             raise ValueError("bad talisman line(s): " + "; ".join(bad))
         charms = [parse_charm(c, data) for c in args.charm]
+        owned_keys: set[str] = set()
         if args.owned:
-            charms += read_owned(Path(args.owned), data)
+            owned_pieces, owned_keys = read_owned(Path(args.owned), data)
+            charms += owned_pieces
         fill: list[tuple[str, int]] = []
         for item in filter(None, (s.strip() for s in args.fill.split(","))):
             name, sep, cap = item.rpartition(":")
@@ -1409,12 +1426,13 @@ def main(argv: list[str] | None = None) -> int:
     wslots = tuple(sorted((int(x) for x in slot_text.split("-") if x), reverse=True))
     prob = Problem(skills, sets, wslots, {n: 1 for n in (series, group) if n}, min_resist,
                    dict(weapon["skills"]) if weapon else {})
-    solver = Solver(data, prob, charms, not args.owned, exclude, only)
+    solver = Solver(data, prob, charms, owned_keys, exclude, only)
     t0 = time.monotonic()
     raw = solver.solve(limit=5000, time_limit=args.time_limit)
     sets_out = [describe(data, prob, r, weapon_name, fill) for r in pick_distinct(raw, args.top, args.distinct)]
     # Resistance skills at Lv3 add defense once decorations are placed, so re-rank by the final total.
-    sets_out.sort(key=lambda s: (-s["defense"], -s["free_slot_levels"]))
+    sets_out.sort(key=lambda s: (-s["defense"], -s["free_slot_levels"],
+                                 (s["rows"][-1]["id"] or s["rows"][-1]["name"]) not in owned_keys))
     if save is not None and not read_tried:
         snap = read_or_warn(root, save)
     for s in sets_out:
