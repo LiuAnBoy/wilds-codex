@@ -169,7 +169,7 @@ All four top-level keys are required. A record of the wrong shape (a missing key
 
 ## Inventory file (solve.py --owned)
 
-What a player owns, as game ids, to limit a solve to it. `mhwilds-sync` writes it from a PC save as `local/owned.json` (gitignored); it can also be written by hand. `solve.py` reads only the `decorations` and `talismans` keys; the sync adds the others.
+What a player owns, as game ids, to solve on it: decorations are limited to the kinds the file lists, and its talismans compete with the fixed talismans of `data/talismans.json`, which a solve under `--owned` always includes. `mhwilds-sync` writes the file from a PC save as `local/owned.json` (gitignored); it can also be written by hand. `solve.py` reads only the `decorations` and `talismans` keys; the sync adds the others.
 
 ```json
 {
@@ -183,7 +183,8 @@ What a player owns, as game ids, to limit a solve to it. `mhwilds-sync` writes i
 
 - `synced`, `save_time`: when the sync ran and when the game last wrote the save. `hunter`, `hunter_slot`: the hunter the gear belongs to.
 - `decorations`: the decoration kinds owned; the value is free for `solve.py`. The sync gives `box` (loose in the decoration box), `equipped` (set in any piece of the equipment box) and `total`. Decorations can be made again, so the solve limits them by kind, not count.
-- `talismans.fixed`: owned fixed talismans by id, with a count. `talismans.appraised`: owned appraised talismans, each with its rarity, skills (skill id to level) and slot levels; identical ones count once in a solve.
+- `talismans.fixed`: owned fixed talismans by id, with a count. The solve searches every fixed talisman, filtered by `--exclude` and `--reach` like armor, and a fixed talisman listed here is the same piece as the one in the table; it only wins a tie against an equal one it does not own. The count is free for `solve.py`.
+- `talismans.appraised`: owned appraised talismans, each with its rarity, skills (skill id to level) and slot levels; identical ones count once in a solve. They are the only appraised talismans the solve uses besides `--charm` lines, and they win a tie against an equal talisman that is not owned. `--exclude 護石` drops every fixed talisman, listed ones included, and leaves only these.
 
 ## local/settings.json
 

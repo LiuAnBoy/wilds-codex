@@ -20,7 +20,7 @@ python3 -I .agents/skills/mhwilds-build/scripts/solve.py --skills 'Weakness Expl
 - `--skills`：目標スキルとレベル。シリーズスキルは名前で書きます。
 - `--weapon`：ゲーム内の武器名。その武器のスロットとスキルが入ります。独自の名前には `--weapon-slots` も必要です。メイン武器とサブ武器が同じ防具一式を共有するときは 2 回指定し（例：`--weapon 武器A --weapon 武器B`）、1 構成にまとめて出力されます。
 - `--charm`：鑑定護石を 1 つ加えます（インポート行は `charms.py` が表示します）。繰り返し指定できます。
-- `--owned`：所持リストにある護石と装飾品だけを使います。
+- `--owned`：装飾品は所持リストにある種類だけを使い、護石は所持リストにある鑑定護石にすべての固定護石を加えて使います。同じ強さなら持っているほうを使います。リストにある護石だけを使いたいときは `--exclude 護石` を付けます。
 - `--fill`：空きスロットに入れるスキル。優先順に書きます。
 - `--exclude`：名前が一致する防具と固定の護石を除きます。
 - `--reach now|farm`：セーブデータの進行度で今作れる（`now`）、または素材を集めれば作れる（`farm`）防具と固定の護石だけを使います。Steam のみ。
@@ -122,7 +122,7 @@ python3 -I .agents/skills/update/scripts/pull_data.py
 - [`install.md`](install.md)：インストーラー `install.py` の必要条件、質問（プラットフォームと Steam のセーブデータを含む）、範囲、リンクの場所、個人データと `settings.json`、更新、アンインストール、オプション。
 - [`solver.md`](solver.md)：ソルバーのコマンド、出力、オプション。`--reach` と不足素材を含みます。
 - [`monsters.md`](monsters.md)：モンスター検索が表示するもの、装備構成での使い方、出典と制限。
-- [`save-sync.md`](save-sync.md)：自分が持っている護石と装飾品だけで組む方法。所持リスト、プラットフォーム、セーブ同期。
+- [`save-sync.md`](save-sync.md)：自分が持っている護石と装飾品で組む方法。所持リスト、プラットフォーム、セーブ同期。
 - [`build-records.md`](build-records.md)：装備構成の記録 `sets.json` と `sets.py` のコマンド。
 - [`data.md`](data.md)：データの制限とデータの出典。
 - [`ai-tools.md`](ai-tools.md)：対応する AI ツール、各ツールがスキルを読む場所、確認方法、Windows の注意事項。

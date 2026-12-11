@@ -20,7 +20,7 @@ python3 -I .agents/skills/mhwilds-build/scripts/solve.py --skills 'Weakness Expl
 - `--skills`: the target skills and levels; set bonus skills by name.
 - `--weapon`: a weapon's game name, which brings its slots and skills; a custom name also needs `--weapon-slots`. Give it twice for a main and a sub weapon that share one armor set (for example `--weapon WeaponA --weapon WeaponB`), and they print as one set.
 - `--charm`: adds one Appraised Talisman (the import line `charms.py` prints); repeatable.
-- `--owned`: uses only the talismans and decorations in an owned list.
+- `--owned`: decorations only of the kinds in the owned list; talismans are the Appraised Talismans in the list plus every fixed talisman, and when two are equally good the one you have is used; to use only the talismans in the list, add `--exclude 護石`.
 - `--fill`: the skills to fill the free slots with, in priority order.
 - `--exclude`: drops armor and fixed talismans whose name matches.
 - `--reach now|farm`: uses only the armor and fixed talismans the save's progress can make now (`now`) or can farm (`farm`); Steam only.
@@ -122,7 +122,7 @@ Documents:
 - [`install.md`](install.md): the installer `install.py`: requirement, prompts (the platform and the Steam save included), scopes, link locations, personal data and `settings.json`, update, uninstall and flags.
 - [`solver.md`](solver.md): the solver's command, output and options, including `--reach` and the missing materials.
 - [`monsters.md`](monsters.md): what the monster lookup lists, how a build uses it, and its sources and limits.
-- [`save-sync.md`](save-sync.md): building from only the talismans and decorations you own: the owned list, the platform and the save sync.
+- [`save-sync.md`](save-sync.md): building from the talismans and decorations you own: the owned list, the platform and the save sync.
 - [`build-records.md`](build-records.md): the build record `sets.json` and the commands of `sets.py`.
 - [`data.md`](data.md): the limits of the data and its sources.
 - [`ai-tools.md`](ai-tools.md): the supported AI tools, where each reads the skills, how to check, and the Windows note.
