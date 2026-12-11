@@ -27,13 +27,14 @@ from pathlib import Path
 
 LANGS = ["zh-Hant", "ja", "en"]
 FILES = ([f"data/{n}.json" for n in ("armor", "decorations", "skills", "talismans", "weapons", "upgrade",
-                                     "charm_rules", "artian", "recipes", "drops", "quests", "unlocks", "save_ids",
-                                     "hunter_rank")]
+                                     "charm_rules", "artian", "recipes", "drops", "monsters", "quests", "unlocks",
+                                     "save_ids", "hunter_rank")]
          + [f"i18n/{lang}/{n}.json" for lang in LANGS for n in ("names", "effects")])
 # Every name kind of i18n/<lang>/names.json (references/data-format.md); the scripts index them directly.
 NAME_KINDS = {"skills", "bonuses", "series", "armor", "decorations", "talismans", "weapons", "weapon_types", "elements",
               "surges", "items", "artian_parts", "artian_performances", "artian_bonuses", "quests", "quest_categories",
-              "enemies", "melodies", "horn_echoes", "horn_waves", "terms", "enemy_parts"}
+              "enemies", "melodies", "horn_echoes", "horn_waves", "terms", "enemy_parts", "special_attacks",
+              "weapon_attributes"}
 GITHUB = re.compile(r"github\.com[:/]([\w.-]+)/([\w.-]+?)(?:\.git)?/?$")
 
 
@@ -129,6 +130,11 @@ def check(path: str, value: object) -> None:
                                               and isinstance(e["method"], str)
                                               and re.fullmatch(r"RW[0-9]{3}", e["method"])
                                               for e in entries) for entries in value.values())
+    elif name == "monsters.json":
+        ok = isinstance(value, dict) and len(value) > 0 and all(
+            isinstance(m, dict) and all(isinstance(m.get(k), list) for k in ("parts", "weak_points", "inflicts",
+                                                                              "recommended"))
+            for m in value.values())
     elif name == "charm_rules.json":
         ok = isinstance(value, dict) and {"items", "default_item", "pools", "templates"} <= value.keys()
     elif name == "upgrade.json":
