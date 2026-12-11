@@ -17,7 +17,7 @@ python3 -I .agents/skills/mhwilds-build/scripts/solve.py --skills 'Weakness Expl
 ```
 
 - `--skills`：目標技能與等級，套裝技能直接寫名稱。
-- `--weapon`：遊戲裡的武器名稱，帶入它的孔位與技能；自訂名稱要另外給 `--weapon-slots`。
+- `--weapon`：遊戲裡的武器名稱，帶入它的孔位與技能；自訂名稱要另外給 `--weapon-slots`。主武器與副武器共用一套防具時重複給（例如 `--weapon 武器甲 --weapon 武器乙`），合成一套印出。
 - `--charm`：加入一顆鑑定護石（匯入行由 `charms.py` 印出），可重複。
 - `--owned`：只用持有清單裡的護石與裝飾品。
 - `--fill`：空孔要補的技能，依優先順序。
