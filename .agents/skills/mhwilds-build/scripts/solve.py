@@ -681,6 +681,103 @@ def describe(data: Data, prob: Problem, r: dict, weapon_name: str, fill: list[tu
             "set_bonuses": [{"name": b, "set": s, "pieces": n, "count": set_count[s]} for b, s, n in bonuses]}
 
 
+def place_weapon_decos(data: Data, need: dict[str, int], slots: list[int]) -> list[str | None]:
+    """Choose one weapon decoration (or none) per slot to cover as many of ``need`` levels as possible.
+
+    The search is exhaustive over the decorations that give a needed skill; ties go to the choice that
+    spends the smaller slots.
+
+    Args:
+        data: Loaded data (its weapon decorations are already limited to the owned ones).
+        need: Skill -> levels still missing.
+        slots: The weapon's slot levels.
+
+    Returns:
+        A decoration name or None per slot, in the order of ``slots``.
+    """
+    cands = [d for d in data.weapon_decos if any(need.get(k, 0) > 0 for k in d["skills"])]
+    best, best_key = [None] * len(slots), (0, 0)
+    if not cands or not slots:
+        return best
+    options = [[None] + [d for d in cands if d["slot"] <= size] for size in slots]
+    for combo in itertools.product(*options):
+        got: dict[str, int] = {}
+        for d in combo:
+            for k, v in (d["skills"].items() if d else ()):
+                got[k] = got.get(k, 0) + v
+        met = sum(min(got.get(k, 0), n) for k, n in need.items() if n > 0)
+        key = (-met, sum(d["slot"] for d in combo if d))
+        if key < best_key:
+            best, best_key = [d["name"] if d else None for d in combo], key
+    return best
+
+
+def describe_extra(data: Data, prob: Problem, first: dict, weapon: dict, weapon_name: str,
+                   fill: list[tuple[str, int]]) -> dict:
+    """Place a later weapon on the armor and talisman of ``first`` and describe it.
+
+    The armor pieces, their decorations (fill marks included), the talisman and its weapon-slot
+    decorations stay as ``first`` has them; only the weapon's own slots get decorations, chosen to
+    reach the target skills the rest leaves unmet, then the ``fill`` and the weapon-slot upgrade as
+    ``describe`` does for the first weapon.
+
+    Args:
+        data: Loaded data.
+        prob: The request (the first weapon's problem; its targets are the targets).
+        first: The first weapon's set from ``describe``.
+        weapon: The later weapon's game row.
+        weapon_name: Its display name.
+        fill: (skill, level cap) in priority order.
+
+    Returns:
+        ``name``, ``rows`` (the weapon row), ``skills``, ``set_bonuses``, ``filled_skills``, and ``unmet``
+        (target skill -> [have, want]) for each target the weapon leaves short.
+    """
+    mark = data.ui["fill_mark"]
+    deco_lookup = {d["name"]: d for d in data.armor_decos + data.weapon_decos}
+    slots = sorted((x for x in weapon["slots"] if x), reverse=True)
+    own_skills = dict(weapon["skills"])
+    totals: dict[str, int] = dict(own_skills)
+    set_count: dict[str, int] = {}
+    marked: set[str] = set()
+    for r in first["rows"][1:]:
+        for k, v in r["skills"].items():
+            if k in data.set_names:
+                set_count[k] = set_count.get(k, 0) + v
+            else:
+                totals[k] = totals.get(k, 0) + v
+        for n in r["decorations"]:
+            if n == "—":
+                continue
+            for k, v in deco_lookup[n.replace(mark, "")]["skills"].items():
+                totals[k] = totals.get(k, 0) + v
+                if n.endswith(mark):
+                    marked.add(k)
+    need = {k: v - min(totals.get(k, 0), data.max_level.get(k, v)) for k, v in prob.skills.items()}
+    chosen = place_weapon_decos(data, need, slots)
+    w_rows = list(zip(slots, chosen))
+    lookup = {d["name"]: d for d in data.weapon_decos}
+    for n in chosen:
+        for k, v in (lookup[n]["skills"].items() if n else ()):
+            totals[k] = totals.get(k, 0) + v
+    totals = {k: min(v, data.max_level.get(k, v)) for k, v in totals.items()}
+    raised: set[str] = set()
+    if fill:
+        free = [(size, k) for k, (size, n) in enumerate(w_rows) if n is None]
+        raised, _ = fill_free_slots(data, fill, totals, [], free, {}, w_rows)
+    raised |= upgrade_weapon_slots(data, fill, totals, w_rows)
+    row = {"part": "weapon", "name": weapon_name, "slots": slots, "decorations": [n or "—" for _, n in w_rows],
+           "skills": own_skills}
+    bonuses = [{"name": b, "set": g, "pieces": n, "count": set_count[g]}
+               for b, (g, n) in data.bonus.items() if set_count.get(g, 0) >= n]
+    order = list(prob.skills)
+    return {"name": weapon_name, "rows": [row],
+            "skills": dict(sorted(totals.items(), key=lambda kv: (
+                order.index(kv[0]) if kv[0] in order else len(order), kv[0]))),
+            "set_bonuses": bonuses, "filled_skills": sorted(raised | marked),
+            "unmet": {k: [totals.get(k, 0), v] for k, v in prob.skills.items() if totals.get(k, 0) < v}}
+
+
 def pick_distinct(results: list[dict], top: int, distinct: int) -> list[dict]:
     """Take the best sets that differ from every kept set in at least ``distinct`` parts."""
     kept: list[dict] = []
@@ -883,11 +980,14 @@ def read_or_warn(root: Path, save: tuple, ignored: str = "") -> dict | None:
         return None
 
 
-def attach_missing(sets: list[dict], weapon_id: str | None, data: Data, root: Path, snap: dict) -> None:
+def attach_missing(sets: list[dict], weapon_id: str | None, data: Data, root: Path, snap: dict,
+                   later_ids: list[str] | None = None) -> None:
     """Add ``missing`` to each set: the materials the item box lacks, one entry per row that lacks any.
 
     Rows go in the printed order (weapon, head to legs, talisman) and the box is drawn down row by row.
-    A weapon without a game id (a custom name) and an appraised talisman add nothing.
+    A weapon without a game id (a custom name) and an appraised talisman add nothing. With ``later_ids``
+    the later weapons follow the first one in that order, and each gets its own ``missing`` list in its
+    ``weapons`` entry of the set.
 
     Args:
         sets: Sets from ``describe``; ``missing`` is added in place.
@@ -895,17 +995,66 @@ def attach_missing(sets: list[dict], weapon_id: str | None, data: Data, root: Pa
         data: Loaded data, for the item names.
         root: Repository root.
         snap: The ``savefile.snapshot`` of the save.
+        later_ids: The game ids of the later weapons, in order, for a set with several weapons.
     """
+    later_ids = later_ids or []
+    names = data.tables.item_names
     for s in sets:
         rows: list[tuple[str, str] | None] = [("weapons", weapon_id) if weapon_id else None]
+        rows += [("weapons", i) for i in later_ids]
         rows += [(("talismans" if r["part"] == "talisman" else "armor"), r["id"]) if r.get("id") else None
                  for r in s["rows"][1:]]
-        names = data.tables.item_names
-        s["missing"] = [
+        shown = [s["rows"][0]] + [w["rows"][0] for w in s.get("weapons", [])] + s["rows"][1:]
+        entries = [
             {"part": row["part"], "name": row["name"],
              "materials": [{"item": m["item"], "name": names.get(m["item"], m["item"]), "num": m["num"]}
-                           for m in got["missing"]]}
-            for row, got in zip(s["rows"], reach.shortfall(root, snap, rows)) if got["missing"]]
+                           for m in got["missing"]]} if got["missing"] else None
+            for row, got in zip(shown, reach.shortfall(root, snap, rows))]
+        n = len(later_ids)
+        for w, entry in zip(s.get("weapons", []), entries[1:1 + n]):
+            w["missing"] = [entry] if entry else []
+        s["missing"] = [e for e in [entries[0]] + entries[1 + n:] if e]
+
+
+def set_head(ui: dict, s: dict, n: int, total: int, titles: list[str] | None) -> str:
+    """The ``## `` heading text of one set: its defense and free slots, numbered or titled.
+
+    Args:
+        ui: UI strings.
+        s: One set from ``describe``.
+        n: The set's number, from 1.
+        total: How many sets are printed.
+        titles: One title per set for recorded sets, or None.
+    """
+    free = ui["free"].format(n=s["free_slot_levels"])
+    if s["filled_skills"]:
+        free += ui["free_after"].format(n=s["free_after_fill"])
+    stats = {"base": s["defense_base"], "max": s["defense"], "free": free}
+    if titles:
+        return ui["set_named"].format(title=titles[n - 1], **stats)
+    if total == 1:
+        return ui["set_one"].format(**stats)
+    return ui["set"].format(n=n, **stats)
+
+
+def part_row(ui: dict, r: dict, label: str, weapon_note: str = "") -> str:
+    """One Markdown row of the part table.
+
+    Args:
+        ui: UI strings.
+        r: A row from ``describe``.
+        label: The part cell.
+        weapon_note: Text added to a weapon row's skill cell.
+    """
+    slots = "-".join(str(x) for x in r["slots"]) or "—"
+    if r.get("weapon_slots"):
+        slots = "-".join(f"W{x}" for x in r["weapon_slots"]) + (f" / {slots}" if r["slots"] else "")
+    skills = ui["sep"].join(f"{k}{v}" for k, v in r["skills"].items())
+    if r["part"] == "weapon":
+        skills = ui["sep"].join(x for x in (skills, weapon_note) if x)
+    defense = ui["paren"].format(r["defense_base"], r["defense"]) if r.get("defense") else "—"
+    decos = ui["sep"].join(r["decorations"]) or "—"
+    return f"| {label} | {r['name']} | {defense} | {slots} | {decos} | {skills or '—'} |"
 
 
 def render(sets: list[dict], data: Data, prob: Problem,
@@ -935,30 +1084,12 @@ def render(sets: list[dict], data: Data, prob: Problem,
     floor = {data.tables.resist_skills[e] for e in prob.min_resist}
     out = []
     for n, s in enumerate(sets, 1):
-        free = ui["free"].format(n=s["free_slot_levels"])
-        if s["filled_skills"]:
-            free += ui["free_after"].format(n=s["free_after_fill"])
-        stats = {"base": s["defense_base"], "max": s["defense"], "free": free}
-        if titles:
-            head = ui["set_named"].format(title=titles[n - 1], **stats)
-        elif len(sets) == 1:
-            head = ui["set_one"].format(**stats)
-        else:
-            head = ui["set"].format(n=n, **stats)
-        out.append("## " + head + "\n")
+        out.append("## " + set_head(ui, s, n, len(sets), titles) + "\n")
         out.append(ui["resist_line"].format(values=ui["sep"].join(f"{k} {v}" for k, v in s["resist"].items())) + "\n")
         out.append(ui["table"])
         out.append("|---|---|---|---|---|---|")
         for r in s["rows"]:
-            slots = "-".join(str(x) for x in r["slots"]) or "—"
-            if r.get("weapon_slots"):
-                slots = "-".join(f"W{x}" for x in r["weapon_slots"]) + (f" / {slots}" if r["slots"] else "")
-            skills = ui["sep"].join(f"{k}{v}" for k, v in r["skills"].items())
-            if r["part"] == "weapon":
-                skills = ui["sep"].join(x for x in (skills, weapon_note) if x)
-            defense = ui["paren"].format(r["defense_base"], r["defense"]) if r.get("defense") else "—"
-            decos = ui["sep"].join(r["decorations"]) or "—"
-            out.append(f"| {ui['parts'][r['part']]} | {r['name']} | {defense} | {slots} | {decos} | {skills or '—'} |")
+            out.append(part_row(ui, r, ui["parts"][r["part"]], weapon_note))
         if weapon_detail:
             out.append(f"\n**{ui['crafting']}**\n")
             out.append(f"| {ui['item']} | {ui['value']} |")
@@ -992,12 +1123,128 @@ def render(sets: list[dict], data: Data, prob: Problem,
     return "\n".join(out)
 
 
+def pairs(rows: list[dict]) -> list[tuple[str, str]]:
+    """``(item, value)`` tuples from the ``{"item", "value"}`` objects of the JSON output."""
+    return [(r["item"], r["value"]) for r in rows]
+
+
+def render_multi(sets: list[dict], data: Data, prob: Problem, weapon_detail: list[tuple[str, str]] | None = None,
+                 weapon_note: str = "", horn_detail: list[tuple[str, str]] | None = None,
+                 titles: list[str] | None = None) -> str:
+    """Render sets whose ``weapons`` list holds later weapons beside the first one, as one set each.
+
+    The layout is ``render``'s, with every weapon in the one part table (主武器 first, 副武器 after), a
+    crafting table under it for each weapon that has one, one melody table with a column per horn, skills
+    and set bonuses printed once when every weapon has the same row and per weapon (named in parentheses)
+    otherwise, the missing materials of the armor once and of each weapon on its own line, and a warning
+    line for each later weapon that misses a target.
+
+    Args:
+        sets: Sets from ``describe``, each with ``weapons`` (``describe_extra`` results with ``horn``,
+            ``weapon_detail`` and, on Steam, ``missing`` added; the last two as ``{"item", "value"}`` lists).
+        data: Loaded data, for the UI strings and effect texts.
+        prob: The request.
+        weapon_detail: ``(item, value)`` crafting rows of the first weapon.
+        weapon_note: Text added to the first weapon row's skill cell.
+        horn_detail: ``(item, value)`` melody rows of the first weapon, empty when it is no horn.
+        titles: One heading per set in place of the numbered one, for recorded sets.
+
+    Returns:
+        Markdown: per set one heading, the part table, then crafting, melody, skill, set bonus and missing
+        material blocks.
+    """
+    ui, effects = data.ui, data.tables.effects
+    floor = {data.tables.resist_skills[e] for e in prob.min_resist}
+    out = []
+    for n, s in enumerate(sets, 1):
+        later = s["weapons"]
+        # One entry per weapon: name, set-shaped fields, crafting and melody rows, note.
+        ws = [{"name": s["rows"][0]["name"], "row": s["rows"][0], "skills": s["skills"],
+               "bonuses": s["set_bonuses"], "filled": s["filled_skills"], "note": weapon_note,
+               "detail": weapon_detail or [], "horn": horn_detail or [],
+               "missing": [m for m in s.get("missing", []) if m["part"] == "weapon"]}]
+        ws += [{"name": w["name"], "row": w["rows"][0], "skills": w["skills"], "bonuses": w["set_bonuses"],
+                "filled": w["filled_skills"], "note": "", "detail": pairs(w.get("weapon_detail", [])),
+                "horn": pairs(w.get("horn", [])), "missing": w.get("missing", [])} for w in later]
+        out.append("## " + set_head(ui, s, n, len(sets), titles) + "\n")
+        out.append(ui["resist_line"].format(values=ui["sep"].join(f"{k} {v}" for k, v in s["resist"].items())) + "\n")
+        out.append(ui["table"])
+        out.append("|---|---|---|---|---|---|")
+        for k, w in enumerate(ws):
+            out.append(part_row(ui, w["row"], ui["weapon_main" if k == 0 else "weapon_sub"], w["note"]))
+        out.extend(part_row(ui, r, ui["parts"][r["part"]]) for r in s["rows"][1:])
+        for w in ws:
+            if w["detail"]:
+                out.append(f"\n**{ui['paren'].format(ui['crafting'], w['name'])}**\n")
+                out.append(f"| {ui['item']} | {ui['value']} |")
+                out.append("|---|---|")
+                out.extend(f"| {k} | {v} |" for k, v in w["detail"])
+        horns = [w for w in ws if w["horn"]]
+        if horns:
+            out.append(f"\n**{ui['horn']}**\n")
+            out.append("| " + " | ".join([ui["item"]] + [w["name"] for w in horns]) + " |")
+            out.append("|---" * (len(horns) + 1) + "|")
+            items = list(dict.fromkeys(k for w in horns for k, _ in w["horn"]))
+            for item in items:
+                cells = [dict(w["horn"]).get(item, "—") for w in horns]
+                out.append("| " + " | ".join([item] + cells) + " |")
+        out.append(f"\n**{ui['skills']}**\n")
+        out.append(f"| {ui['skill']} | {ui['level']} | {ui['effect']} |")
+        out.append("|---|---|---|")
+
+        def mark(k: str, w: dict) -> str:
+            if k in w["filled"]:
+                return ui["filled"]
+            return "" if k in prob.skills or k in w["row"]["skills"] else (ui["floor"] if k in floor else ui["extra"])
+
+        names = list(dict.fromkeys(k for w in ws for k in w["skills"]))
+        for k in names:
+            have = [(w, w["skills"][k]) for w in ws if k in w["skills"]]
+            same = len(have) == len(ws) and len({(v, mark(k, w)) for w, v in have}) == 1
+            for w, v in (have[:1] if same else have):
+                eff = effects["skills"].get(k, {}).get(str(v), ui["no_effect"])
+                label = k if same else ui["paren"].format(k, w["name"])
+                out.append(f"| {label}{mark(k, w)} | Lv{v} | {eff} |")
+        out.append(f"\n**{ui['bonuses']}**\n")
+        out.append(f"| {ui['skill']} | {ui['source']} | {ui['pieces']} | {ui['effect']} |")
+        out.append("|---|---|---|---|")
+        keys = list(dict.fromkeys((b["name"], b["set"], b["count"], b["pieces"]) for w in ws for b in w["bonuses"]))
+        for key in keys:
+            have = [w for w in ws if any((b["name"], b["set"], b["count"], b["pieces"]) == key for b in w["bonuses"])]
+            same = len(have) == len(ws)
+            for w in (have[:1] if same else have):
+                name, group, count, pieces = key
+                label = name if same else ui["paren"].format(name, w["name"])
+                out.append(f"| {label} | {group} | {count}/{pieces} | {effects['bonuses'].get(name, ui['no_effect'])} |")
+        for w in later:
+            if w["unmet"]:
+                items = ui["sep"].join(ui["unmet_item"].format(skill=k, have=h, want=v)
+                                       for k, (h, v) in w["unmet"].items())
+                out.append("\n" + ui["unmet"].format(weapon=w["name"], items=items))
+        lines = []
+        for k, w in enumerate(ws):
+            label = ui["weapon_main" if k == 0 else "weapon_sub"]
+            lines += [ui["missing_row"].format(part=label, name=m["name"], items=ui["sep"].join(
+                ui["missing_item"].format(name=i["name"], num=i["num"]) for i in m["materials"]))
+                for m in w["missing"]]
+        lines += [ui["missing_row"].format(part=ui["parts"][m["part"]], name=m["name"], items=ui["sep"].join(
+            ui["missing_item"].format(name=i["name"], num=i["num"]) for i in m["materials"]))
+            for m in s.get("missing", []) if m["part"] != "weapon"]
+        if lines:
+            out.append(f"\n**{ui['missing']}**\n")
+            out.extend("- " + line for line in lines)
+        out.append("")
+    return "\n".join(out)
+
+
 def main(argv: list[str] | None = None) -> int:
     """Solve and print. Returns 0, 1 on bad input or missing data, 3 when nothing fits."""
     ap = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     ap.add_argument("--skills", required=True, help="'name:level,...' in any shipped language; set bonuses by name")
     ap.add_argument("--lang", choices=gamedata.LANGS, help="output language; default local/settings.json, else zh-Hant")
-    ap.add_argument("--weapon", default="", help="weapon name; a game weapon also gives its slots and skills")
+    ap.add_argument("--weapon", action="append", default=[],
+                    help="weapon name; a game weapon also gives its slots and skills. Repeat it for several game "
+                         "weapons on one armor set: the first drives the search, the others only re-place their own decorations")
     ap.add_argument("--weapon-slots", default="", help="e.g. 3-3-3; overrides the game weapon's slots")
     ap.add_argument("--artian", default="",
                     help="Artian parts in the weapon type's part order, '火:攻擊,攻擊,會心' or '火:攻擊,火:攻擊,龍:會心'")
@@ -1020,7 +1267,9 @@ def main(argv: list[str] | None = None) -> int:
     ap.add_argument("--distinct", type=int, default=2, help="parts each printed set must differ in")
     ap.add_argument("--time-limit", type=float, default=60.0, help="search seconds")
     ap.add_argument("--json", action="store_true")
-    ap.add_argument("--save", metavar="KEY[:N]", help="record printed set N (default 1) in local/sets.json under KEY")
+    ap.add_argument("--save", metavar="KEY[:N]",
+                    help="record printed set N (default 1) in local/sets.json under KEY "
+                         "(later weapons under KEY-2, KEY-3, ...)")
     ap.add_argument("--root")
     args = ap.parse_args(argv)
     if not 1 <= args.top <= MAX_TOP:
@@ -1037,8 +1286,21 @@ def main(argv: list[str] | None = None) -> int:
         print(f"error: {exc}", file=sys.stderr)
         return 1
     t = data.tables
+    weapon_args, args.weapon = args.weapon, (args.weapon[0] if args.weapon else "")
+    later_weapons: list[tuple[str, dict]] = []
     try:
         skills, sets, _ = parse_request(args.skills, data)
+        if len(weapon_args) > 1:
+            for opt, given in (("--weapon-slots", args.weapon_slots), ("--weapon-skills", args.weapon_skills),
+                               ("--artian", args.artian), ("--restore", args.restore), ("--surge", args.surge)):
+                if given:
+                    raise ValueError(f"{opt} describes one weapon and cannot be used with several --weapon")
+            for name in weapon_args[1:]:
+                name = t.name(name)
+                row = t.weapons[t.surge_variants[name]["attack"]] if name in t.surge_variants else t.weapons.get(name)
+                if row is None:
+                    raise ValueError(f"{name!r} is not a game weapon; several --weapon take game weapons only")
+                later_weapons.append((name, row))
         weapon_name = t.name(args.weapon) if args.weapon else data.ui["weapon"]
         surge = t.surges.get(args.surge.strip()) if args.surge else None
         if args.surge and surge is None:
@@ -1055,6 +1317,8 @@ def main(argv: list[str] | None = None) -> int:
                 raise ValueError(f"{weapon_name!r} is not {args.surge!r}")
             surge = weapon["surge"]
         args.surge = t.surge_names[surge] if surge else ""
+        if later_weapons and weapon is None:
+            raise ValueError(f"{args.weapon!r} is not a game weapon; several --weapon take game weapons only")
         if args.weapon and weapon is None and not args.weapon_slots:
             raise ValueError(f"{args.weapon!r} is not a game weapon; pass --weapon-slots for a custom name")
         slot_text = args.weapon_slots or ("-".join(str(x) for x in weapon["slots"] if x) if weapon else "")
@@ -1129,8 +1393,15 @@ def main(argv: list[str] | None = None) -> int:
     sets_out.sort(key=lambda s: (-s["defense"], -s["free_slot_levels"]))
     if save is not None and not read_tried:
         snap = read_or_warn(root, save)
+    for s in sets_out:
+        if later_weapons:
+            s["weapons"] = [describe_extra(data, prob, s, w, name, fill) for name, w in later_weapons]
+            for entry, (_, w) in zip(s["weapons"], later_weapons):
+                entry["weapon_detail"] = []
+                entry["horn"] = [{"item": k, "value": v} for k, v in horn_rows(w, t)]
     if snap is not None:
-        attach_missing(sets_out, weapon["id"] if weapon else None, data, root, snap)
+        attach_missing(sets_out, weapon["id"] if weapon else None, data, root, snap,
+                       [w["id"] for _, w in later_weapons])
     meta = {"lang": data.tables.lang, "found": len(raw), "seconds": round(time.monotonic() - t0, 2),
             "timed_out": solver.timed_out, "candidates": {PARTS[i]: len(solver.cands[i]) for i in range(6)}}
     horn_detail = horn_rows(weapon, t) if weapon else []
@@ -1146,7 +1417,7 @@ def main(argv: list[str] | None = None) -> int:
         note = ui["sep"].join(x for x in (f"{ui['series']}{colon}{series}" if series else "",
                                     f"{ui['group']}{colon}{group}" if group else "",
                                     f"{ui['restore']}{colon}{args.restore}" if args.restore else "") if x)
-        print(render(sets_out, data, prob, weapon_detail, note, horn_detail))
+        print((render_multi if later_weapons else render)(sets_out, data, prob, weapon_detail, note, horn_detail))
     if save_key and sets_out:
         import sets as recorded  # local import: sets imports this module
         if not 1 <= save_pick <= len(sets_out):
@@ -1155,7 +1426,7 @@ def main(argv: list[str] | None = None) -> int:
         try:
             book = recorded.Book(root, t.lang)
             recorded.save_solved(book, save_key, sets_out[save_pick - 1], weapon, picks, series, group,
-                                 charms, time.strftime("%Y-%m-%d"))
+                                 charms, time.strftime("%Y-%m-%d"), [w for _, w in later_weapons])
         except ValueError as exc:
             print(f"error: {exc}", file=sys.stderr)
             return 1

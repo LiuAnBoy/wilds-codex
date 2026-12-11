@@ -483,8 +483,9 @@ def check(book: Book) -> tuple[list[str], list[str]]:
 
 
 def save_solved(book: Book, key: str, s: dict, weapon: dict | None, picks: list[tuple[str, str]],
-                series: str | None, group: str | None, charms: list[solve.Piece], date: str) -> None:
-    """Record one ``solve.describe`` result under ``key`` as an idea, with its weapon and talisman.
+                series: str | None, group: str | None, charms: list[solve.Piece], date: str,
+                later: list[dict] | None = None) -> None:
+    """Record one ``solve.describe`` result under ``key`` as an idea, with its weapon(s) and talisman.
 
     The weapon and an appraised talisman are recorded under the same key, as targets. A
     ``--restore`` target is free text and is not recorded: add its ids by hand. The
@@ -501,20 +502,28 @@ def save_solved(book: Book, key: str, s: dict, weapon: dict | None, picks: list[
         group: The weapon's group skill name, if any.
         charms: The appraised talismans the solve could use.
         date: The record date, ``YYYY-MM-DD``.
+        later: The game rows of the later weapons of a multi-weapon solve, in order; the set's
+            ``weapons`` entries (``solve.describe_extra`` results) hold their decorations. Each is
+            recorded under ``KEY-2``, ``KEY-3`` and so on, and listed in the set's ``weapons``.
 
     Raises:
-        ValueError: When the key is taken, the record has a bad shape, the weapon is not a game
+        ValueError: When a key is taken, the record has a bad shape, a weapon is not a game
             weapon, or its solved slots differ from the game weapon's own.
     """
     rec = book.record
     if book.shape:
         raise ValueError(f"{book.path.name} has a bad shape: {book.shape[0]}")
-    if any(key in rec.get(k, {}) for k in ("sets", "weapons", "talismans")):
-        raise ValueError(f"{key!r} is already in {book.path.name}; pick another key")
+    later = later or []
+    keys = [key] + [f"{key}-{n}" for n in range(2, len(later) + 2)]
+    for k in keys:
+        if any(k in rec.get(kind, {}) for kind in ("sets", "weapons", "talismans")):
+            raise ValueError(f"{k!r} is already in {book.path.name}; pick another key")
     if weapon is None:
         raise ValueError("--save needs a game weapon (--weapon)")
     if tuple(s["rows"][0]["slots"]) != tuple(sorted((x for x in weapon["slots"] if x), reverse=True)):
         raise ValueError("--save cannot record a --weapon-slots override: the decorations would not fit the game weapon")
+    if len(s.get("weapons", [])) != len(later):
+        raise ValueError("--save got a different number of later weapons than the set holds")
     t, mark = book.t, book.data.ui["fill_mark"]
     deco_id = {d["name"]: d["id"] for d in t.decorations}
     armor_by_name = {a["name"]: a for a in t.armor}
@@ -546,7 +555,9 @@ def save_solved(book: Book, key: str, s: dict, weapon: dict | None, picks: list[
             "armor_slots": list(charm.slots), "weapon_slots": list(charm.weapon_slots)}
         talisman["appraised"] = key
     rec.setdefault("weapons", {})[key] = entry
-    rec.setdefault("sets", {})[key] = {"title": key, "status": "idea", "date": date, "weapons": [key],
+    for k, row, w in zip(keys[1:], later, s.get("weapons", [])):
+        rec["weapons"][k] = {"status": "target", "id": row["id"], "decorations": ids(w["rows"][0]["decorations"])}
+    rec.setdefault("sets", {})[key] = {"title": key, "status": "idea", "date": date, "weapons": keys,
                                        "armor": armor, "talisman": talisman, "note": ""}
     book.save()
 
