@@ -101,6 +101,44 @@ def source(root: Path, repo: str | None, branch: str | None) -> tuple[str, str]:
     return repo, branch
 
 
+def numbers(value: object) -> bool:
+    """Tell whether a value is a dict of hitzone numbers keyed by name.
+
+    Args:
+        value: Parsed JSON.
+
+    Returns:
+        True for a dict whose keys are strings and whose values are ints.
+    """
+    return isinstance(value, dict) and all(isinstance(k, str) and type(v) is int for k, v in value.items())
+
+
+def monster_ok(m: object) -> bool:
+    """Tell whether one ``monsters.json`` entry has the shape the monster lookup reads.
+
+    Args:
+        m: One entry of the table.
+
+    Returns:
+        True when every part, state, weak point, inflicted attack and recommended element has its keys and types.
+    """
+    if not isinstance(m, dict):
+        return False
+    parts, weak, inflicts, reco = (m.get(k) for k in ("parts", "weak_points", "inflicts", "recommended"))
+    return (isinstance(parts, list) and all(
+                isinstance(p, dict) and isinstance(p.get("part"), str) and isinstance(p.get("states"), dict)
+                and all(isinstance(s, dict) and numbers(s.get("values")) and numbers(s.get("grades"))
+                        for s in p["states"].values()) for p in parts)
+            and isinstance(weak, list) and all(
+                isinstance(w, dict) and numbers(w.get("values")) and isinstance(w.get("part", ""), str)
+                for w in weak)
+            and isinstance(inflicts, list) and all(
+                isinstance(a, dict) and isinstance(a.get("attack"), str)
+                and all(isinstance(a.get(k), list) and all(isinstance(x, str) for x in a[k])
+                        for k in ("skills", "items")) for a in inflicts)
+            and isinstance(reco, list) and all(isinstance(r, str) for r in reco))
+
+
 def check(path: str, value: object) -> None:
     """Reject a downloaded table whose shape is not what the scripts read.
 
@@ -131,10 +169,7 @@ def check(path: str, value: object) -> None:
                                               and re.fullmatch(r"RW[0-9]{3}", e["method"])
                                               for e in entries) for entries in value.values())
     elif name == "monsters.json":
-        ok = isinstance(value, dict) and len(value) > 0 and all(
-            isinstance(m, dict) and all(isinstance(m.get(k), list) for k in ("parts", "weak_points", "inflicts",
-                                                                              "recommended"))
-            for m in value.values())
+        ok = isinstance(value, dict) and len(value) > 0 and all(monster_ok(m) for m in value.values())
     elif name == "charm_rules.json":
         ok = isinstance(value, dict) and {"items", "default_item", "pools", "templates"} <= value.keys()
     elif name == "upgrade.json":
