@@ -14,7 +14,10 @@ Model:
       group name; the weapon's own series and group each count as one piece.
     * Pieces that cannot matter (not better than another piece of the same part
       on any target skill, needed set, slot or defense) are pruned first.
-    * Sets are ranked by defense (armor plus Lv3 resistance-skill defense), then by free armor slot levels.
+    * The solver finds sets in defense order (armor plus Lv3 resistance-skill defense). The best CANDIDATES
+      of them are filled and scored: each level a --fill skill ends above its target, and the pieces of each
+      --fill bonus beyond what the targets require, is a point. Sets are ranked by score, then free slot
+      levels after the fill, then defense, then an owned talisman.
 
 Usage:
     python3 -I .agents/skills/mhwilds-build/scripts/solve.py \\
@@ -45,6 +48,7 @@ import reach  # noqa: E402
 
 PARTS = ["head", "body", "arms", "waist", "legs", "talisman"]
 MAX_TOP = 5  # the most sets one solve prints
+CANDIDATES = 200  # the best sets by defense that are filled, scored and re-ranked
 REACH_GROUPS = {"now": ("now",), "farm": ("now", "farm")}  # --reach value -> the reach groups it keeps
 CHARM_LINE = re.compile(r"^([^,]*,\d,){3}[0-3],[0-3],[0-3],[0-3],[0-3],[0-3]$")
 
@@ -422,7 +426,17 @@ class Solver:
     # --- search -------------------------------------------------------------
 
     def solve(self, limit: int, time_limit: float) -> list[dict]:
-        """Return up to ``limit`` sets, best defense (armor plus resistance-skill defense) first."""
+        """Search for sets that meet the targets.
+
+        Args:
+            limit: The most sets to return.
+            time_limit: Seconds after which the search stops.
+
+        Returns:
+            Up to ``limit`` raw sets in the search order: best defense (armor plus resistance-skill
+            defense) first, then free slot levels, then an owned talisman. The caller fills, scores and
+            re-ranks them.
+        """
         prob = self.prob
         order = sorted(range(6), key=lambda i: len(self.cands[i]))
         # Optimistic per-part maxima for pruning.
@@ -791,6 +805,28 @@ def describe_extra(data: Data, prob: Problem, first: dict, weapon: dict, weapon_
             "unmet": {k: [totals.get(k, 0), v] for k, v in prob.skills.items() if totals.get(k, 0) < v}}
 
 
+def score_set(s: dict, prob: Problem, fill: list[tuple[str, int]], fill_bonus: dict[str, tuple[str, int]]) -> int:
+    """Score one described set by how far it ends above its targets in the ``--fill`` list.
+
+    Args:
+        s: One set from ``describe``.
+        prob: The problem, for the targets and the pieces each set already requires.
+        fill: (skill, level cap) pairs.
+        fill_bonus: Listed bonus name -> (series or group name, pieces of that tier).
+
+    Returns:
+        One point per fill skill level above its target (up to the cap), plus for each listed bonus the
+        pieces of the highest active tier of its set up to the listed tier, minus the pieces the targets
+        require of that set (never below 0).
+    """
+    points = sum(max(0, min(s["skills"].get(k, 0), cap) - prob.skills.get(k, 0)) for k, cap in dict(fill).items())
+    for set_name, pieces in fill_bonus.values():
+        active = [b["pieces"] for b in s["set_bonuses"] if b["set"] == set_name and b["pieces"] <= pieces]
+        if active:
+            points += max(0, max(active) - prob.sets.get(set_name, 0))
+    return points
+
+
 def pick_distinct(results: list[dict], top: int, distinct: int) -> list[dict]:
     """Take the best sets that differ from every kept set in at least ``distinct`` parts."""
     kept: list[dict] = []
@@ -1029,8 +1065,8 @@ def attach_missing(sets: list[dict], weapon_id: str | None, data: Data, root: Pa
         s["missing"] = [e for e in [entries[0]] + entries[1 + n:] if e]
 
 
-def set_head(ui: dict, s: dict, n: int, total: int, titles: list[str] | None) -> str:
-    """The ``## `` heading text of one set: its defense and free slots, numbered or titled.
+def set_head(ui: dict, s: dict, n: int, total: int, titles: list[str] | None, show_score: bool = False) -> str:
+    """The ``## `` heading text of one set: its defense, free slots and score, numbered or titled.
 
     Args:
         ui: UI strings.
@@ -1038,6 +1074,7 @@ def set_head(ui: dict, s: dict, n: int, total: int, titles: list[str] | None) ->
         n: The set's number, from 1.
         total: How many sets are printed.
         titles: One title per set for recorded sets, or None.
+        show_score: Whether to add the set's score (a solve with a non-empty ``--fill`` list).
 
     Returns:
         The heading text, without the ``## `` prefix.
@@ -1045,6 +1082,8 @@ def set_head(ui: dict, s: dict, n: int, total: int, titles: list[str] | None) ->
     free = ui["free"].format(n=s["free_slot_levels"])
     if s["filled_skills"]:
         free += ui["free_after"].format(n=s["free_after_fill"])
+    if show_score:
+        free += ui["score"].format(n=s["score"])
     stats = {"base": s["defense_base"], "max": s["defense"], "free": free}
     if titles:
         return ui["set_named"].format(title=titles[n - 1], **stats)
@@ -1078,7 +1117,8 @@ def part_row(ui: dict, r: dict, label: str, weapon_note: str = "") -> str:
 
 def render(sets: list[dict], data: Data, prob: Problem,
            weapon_detail: list[tuple[str, str]] | None = None, weapon_note: str = "",
-           horn_detail: list[tuple[str, str]] | None = None, titles: list[str] | None = None) -> str:
+           horn_detail: list[tuple[str, str]] | None = None, titles: list[str] | None = None,
+           show_score: bool = False) -> str:
     """Render the sets as Markdown in the display language.
 
     Args:
@@ -1091,6 +1131,7 @@ def render(sets: list[dict], data: Data, prob: Problem,
         weapon_note: Text added to the weapon row's skill cell: its series and
             group skills and the restoration bonuses to aim for.
         horn_detail: ``(item, value)`` rows of a Hunting Horn's melodies, from ``horn_rows``.
+        show_score: Whether each heading adds the set's score.
         titles: One heading per set in place of the numbered one, for recorded
             sets. Without titles a lone set is headed by its defense and free
             slots alone, and several sets are numbered.
@@ -1103,7 +1144,7 @@ def render(sets: list[dict], data: Data, prob: Problem,
     floor = {data.tables.resist_skills[e] for e in prob.min_resist}
     out = []
     for n, s in enumerate(sets, 1):
-        out.append("## " + set_head(ui, s, n, len(sets), titles) + "\n")
+        out.append("## " + set_head(ui, s, n, len(sets), titles, show_score) + "\n")
         out.append(ui["resist_line"].format(values=ui["sep"].join(f"{k} {v}" for k, v in s["resist"].items())) + "\n")
         out.append(ui["table"])
         out.append("|---|---|---|---|---|---|")
@@ -1157,7 +1198,7 @@ def pairs(rows: list[dict]) -> list[tuple[str, str]]:
 def render_multi(sets: list[dict], data: Data, prob: Problem, weapon_detail: list[tuple[str, str]] | None = None,
                  weapon_note: str = "", horn_detail: list[tuple[str, str]] | None = None,
                  titles: list[str] | None = None, extras: list[list[str]] | None = None,
-                 set_lines: list[str] | None = None) -> str:
+                 set_lines: list[str] | None = None, show_score: bool = False) -> str:
     """Render sets whose ``weapons`` list holds later weapons beside the first one, as one set each.
 
     The layout is ``render``'s, with every weapon in the one part table (主武器 first, 副武器 after), a
@@ -1173,6 +1214,7 @@ def render_multi(sets: list[dict], data: Data, prob: Problem, weapon_detail: lis
         prob: The request.
         weapon_detail: ``(item, value)`` crafting rows of the first weapon.
         weapon_note: Text added to the first weapon row's skill cell.
+        show_score: Whether each heading adds the set's score.
         horn_detail: ``(item, value)`` melody rows of the first weapon, empty when it is no horn.
         titles: One heading per set in place of the numbered one, for recorded sets.
         extras: For recorded sets: per weapon in order (the first, then ``weapons``), the Markdown lines (its
@@ -1197,7 +1239,7 @@ def render_multi(sets: list[dict], data: Data, prob: Problem, weapon_detail: lis
         ws += [{"name": w["name"], "row": w["rows"][0], "skills": w["skills"], "bonuses": w["set_bonuses"],
                 "filled": w["filled_skills"], "note": w.get("note", ""), "detail": pairs(w.get("weapon_detail", [])),
                 "horn": pairs(w.get("horn", [])), "missing": w.get("missing", [])} for w in later]
-        out.append("## " + set_head(ui, s, n, len(sets), titles) + "\n")
+        out.append("## " + set_head(ui, s, n, len(sets), titles, show_score) + "\n")
         if set_lines:
             out.extend(set_lines)
         for w, lines in zip(ws, extras or []):
@@ -1294,7 +1336,8 @@ def main(argv: list[str] | None = None) -> int:
                     "owned kinds, the talismans are the owned ones plus the fixed talismans "
                     "(an owned talisman wins a tie)")
     ap.add_argument("--fill", default="",
-                    help="fill free slots with these skills, priority order, 'name:cap,...' (cap defaults to max)")
+                    help="fill free slots with these skills, priority order, 'name:cap,...' (cap defaults to max); "
+                         "a series or group bonus name only adds to the score")
     ap.add_argument("--exclude", action="append", default=[],
                     help="regex of armor/fixed-talisman names (any language) to leave out, e.g. 'γ$' or '\\+$'; repeatable")
     ap.add_argument("--min-resist", default="",
@@ -1399,9 +1442,13 @@ def main(argv: list[str] | None = None) -> int:
             owned_pieces, owned_keys = read_owned(Path(args.owned), data)
             charms += owned_pieces
         fill: list[tuple[str, int]] = []
+        fill_bonus: dict[str, tuple[str, int]] = {}
         for item in filter(None, (s.strip() for s in args.fill.split(","))):
             name, sep, cap = item.rpartition(":")
             name = t.name(name if sep else item)
+            if name in data.bonus:
+                fill_bonus[name] = data.bonus[name]
+                continue
             if name not in data.max_level:
                 raise ValueError(f"unknown --fill skill {name!r}")
             fill.append((name, int(cap) if sep and cap.isdigit() else data.max_level[name]))
@@ -1429,10 +1476,15 @@ def main(argv: list[str] | None = None) -> int:
     solver = Solver(data, prob, charms, owned_keys, exclude, only)
     t0 = time.monotonic()
     raw = solver.solve(limit=5000, time_limit=args.time_limit)
-    sets_out = [describe(data, prob, r, weapon_name, fill) for r in pick_distinct(raw, args.top, args.distinct)]
-    # Resistance skills at Lv3 add defense once decorations are placed, so re-rank by the final total.
-    sets_out.sort(key=lambda s: (-s["defense"], -s["free_slot_levels"],
-                                 (s["rows"][-1]["id"] or s["rows"][-1]["name"]) not in owned_keys))
+    scored = []
+    for r in raw[:CANDIDATES]:
+        s = describe(data, prob, r, weapon_name, fill)
+        s["score"] = score_set(s, prob, fill, fill_bonus)
+        scored.append((r, s))
+    scored.sort(key=lambda rs: (-rs[1]["score"], -rs[1]["free_after_fill"], -rs[1]["defense"],
+                                (rs[1]["rows"][-1]["id"] or rs[1]["rows"][-1]["name"]) not in owned_keys))
+    described = {id(r): s for r, s in scored}
+    sets_out = [described[id(r)] for r in pick_distinct([r for r, _ in scored], args.top, args.distinct)]
     if save is not None and not read_tried:
         snap = read_or_warn(root, save)
     for s in sets_out:
@@ -1459,7 +1511,8 @@ def main(argv: list[str] | None = None) -> int:
         note = ui["sep"].join(x for x in (f"{ui['series']}{colon}{series}" if series else "",
                                     f"{ui['group']}{colon}{group}" if group else "",
                                     f"{ui['restore']}{colon}{args.restore}" if args.restore else "") if x)
-        print((render_multi if later_weapons else render)(sets_out, data, prob, weapon_detail, note, horn_detail))
+        print((render_multi if later_weapons else render)(sets_out, data, prob, weapon_detail, note, horn_detail,
+                                                                  show_score=bool(fill or fill_bonus)))
     if save_key and sets_out:
         import sets as recorded  # local import: sets imports this module
         if not 1 <= save_pick <= len(sets_out):
