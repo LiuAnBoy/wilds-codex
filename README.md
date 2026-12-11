@@ -2,7 +2,7 @@
 
 繁體中文 | [English](README.en.md) | [日本語](README.ja.md)
 
-魔物獵人荒野（Monster Hunter Wilds）的配裝技能，支援 Claude Code、Codex、Gemini CLI 與 Antigravity。
+魔物獵人荒野（Monster Hunter Wilds）的配裝技能，支援 Claude Code、Codex 與 Antigravity（App、IDE，以及取代 Gemini CLI 的 `agy` CLI）。
 
 - **配裝**：說出想玩的武器或玩法，就從遊戲資料配出整套裝備，附上裝飾品、技能、套裝技能與評語，也能記錄下來。機械武器另附製作與復原加成目標，狩獵笛另附旋律表。
 - **護石**：列出鑑定護石能抽到的最佳組合。

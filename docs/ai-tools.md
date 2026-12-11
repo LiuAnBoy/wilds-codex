@@ -10,8 +10,9 @@
 |---|---|---|---|
 | Claude Code | `~/.claude/skills/` | `.claude/skills/`：每個技能一個指向 `.agents/skills/<名稱>` 的相對符號連結 | `CLAUDE.md`，內容是匯入 `AGENTS.md` 的一行 `@AGENTS.md` |
 | Codex | `~/.agents/skills/` | `.agents/skills/` | `AGENTS.md` |
-| Gemini CLI | `~/.gemini/skills/` | `.agents/skills/`（`.gemini/skills/` 的別名），可用 `/skills enable`、`/skills disable` 開關技能 | `GEMINI.md`，內容是匯入 `AGENTS.md` 的一行 `@AGENTS.md` |
-| Antigravity | `~/.gemini/config/skills/` | `.agents/skills/` | `AGENTS.md` |
+| Antigravity（App、IDE、`agy` CLI） | `~/.gemini/config/skills/` | `.agents/skills/` | `AGENTS.md` |
+
+Antigravity 的三種介面都讀 `~/.gemini/config/skills/`，所以一次安裝就涵蓋 App、IDE 與 CLI。`agy` CLI 取代了 Gemini CLI：Gemini CLI 從 2026 年 6 月 18 日起不再服務個人帳號，`install.py` 也不再為它建立連結，`--tools gemini` 會當成 `antigravity` 安裝。
 
 全域位置的連結指向 `~/.wilds-codex/.agents/skills/<名稱>`，專案安裝的連結指向專案裡 `.wilds-codex/` 的同名資料夾。Linux 與 macOS 是符號連結，Windows 是目錄連接點。
 
@@ -19,8 +20,8 @@
 
 ## 確認工具有讀到技能
 
-在這個 repo 的根目錄（或安裝過的專案）開啟工具，請它列出可用的技能，清單裡應該有 `mhwilds-build`、`mhwilds-sync` 與 `update`。Gemini CLI 也可以用 `/skills` 管理技能：被停用的技能要先用 `/skills enable` 開啟。
+在這個 repo 的根目錄（或安裝過的專案）開啟工具，請它列出可用的技能，清單裡應該有 `mhwilds-build`、`mhwilds-sync` 與 `update`。安裝或重新安裝之後，要先重新開啟工具才會讀到。
 
 ## Windows
 
-Claude Code 透過符號連結讀取技能，所以 clone 之前要先讓 git 支援符號連結：開啟 Windows 的開發人員模式，並執行 `git config --global core.symlinks true`。沒有設定就 clone 的話，`.claude/skills/` 裡的連結會變成一般文字檔，Claude Code 看不到任何公開技能。其他三個工具直接讀 `.agents/skills/`，不受影響。用 `install.py` 安裝則不受這個限制：Windows 上它建立的是目錄連接點，不需要系統管理員權限。
+Claude Code 透過符號連結讀取技能，所以 clone 之前要先讓 git 支援符號連結：開啟 Windows 的開發人員模式，並執行 `git config --global core.symlinks true`。沒有設定就 clone 的話，`.claude/skills/` 裡的連結會變成一般文字檔，Claude Code 看不到任何公開技能。Codex 與 Antigravity 直接讀 `.agents/skills/`，不受影響。用 `install.py` 安裝則不受這個限制：Windows 上它建立的是目錄連接點，不需要系統管理員權限。
