@@ -422,17 +422,38 @@ def show(book: Book, keys: list[str], snap: dict | None = None) -> str:
                    else f"# {rec.get('title', key)} ({status}, {rec.get('date', '')})\n")
         if rec.get("note"):
             out.append(f"{sui['note']}{'：' if book.t.lang != 'en' else ': '}{rec['note']}\n")
-        for weapon_key in rec["weapons"]:
-            desc, prob, wb, warnings = evaluate(book, key, weapon_key)
+        colon = "：" if book.t.lang != "en" else ": "
+
+        def extra_lines(weapon_key: str, warnings: list[str]) -> list[str]:
+            weapon_note = book.record["weapons"][weapon_key].get("note")
+            return ([f"{sui['note']}{colon}{weapon_note}\n"] if weapon_note else []) + \
+                [f"> ⚠ {w}" for w in warnings] + ([""] if warnings else [])
+
+        got = [evaluate(book, key, weapon_key) for weapon_key in rec["weapons"]]
+        if len(got) == 1:
+            desc, prob, wb, warnings = got[0]
             if snap is not None:
                 solve.attach_missing([desc], wb["weapon"]["id"], book.data, book.root, snap)
             block = solve.render([desc], book.data, prob, wb["detail"], wb["note"], wb["horn"], titles=[wb["name"]])
             heading, _, rest = block.partition("\n")
-            colon = "：" if book.t.lang != "en" else ": "
-            weapon_note = book.record["weapons"][weapon_key].get("note")
-            extra = ([f"{sui['note']}{colon}{weapon_note}\n"] if weapon_note else []) + \
-                [f"> ⚠ {w}" for w in warnings] + ([""] if warnings else [])
-            out.append("\n".join([heading, ""] + extra) + rest)
+            out.append("\n".join([heading, ""] + extra_lines(rec["weapons"][0], warnings)) + rest)
+            continue
+        # Several weapons print once: the armor and talisman are the set's, each weapon keeps its own decorations.
+        desc, prob, wb = got[0][0], got[0][1], got[0][2]
+        desc["weapons"] = []
+        for (d, _, w, _) in got[1:]:
+            desc["weapons"].append({
+                "name": w["name"], "rows": [d["rows"][0]], "skills": d["skills"], "set_bonuses": d["set_bonuses"],
+                "filled_skills": d["filled_skills"], "unmet": {}, "note": w["note"],
+                "weapon_detail": [{"item": k, "value": v} for k, v in w["detail"]],
+                "horn": [{"item": k, "value": v} for k, v in w["horn"]]})
+        if snap is not None:
+            solve.attach_missing([desc], wb["weapon"]["id"], book.data, book.root, snap,
+                                 [g[2]["weapon"]["id"] for g in got[1:]])
+        prob.skills = {k: v for g in got for k, v in g[0]["skills"].items()}
+        titles = [ui["sep"].join(g[2]["name"] for g in got)]
+        out.append(solve.render_multi([desc], book.data, prob, wb["detail"], wb["note"], wb["horn"], titles=titles,
+                                      extras=[extra_lines(k, g[3]) for k, g in zip(rec["weapons"], got)]))
     return "\n".join(out)
 
 

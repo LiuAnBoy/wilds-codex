@@ -1130,7 +1130,7 @@ def pairs(rows: list[dict]) -> list[tuple[str, str]]:
 
 def render_multi(sets: list[dict], data: Data, prob: Problem, weapon_detail: list[tuple[str, str]] | None = None,
                  weapon_note: str = "", horn_detail: list[tuple[str, str]] | None = None,
-                 titles: list[str] | None = None) -> str:
+                 titles: list[str] | None = None, extras: list[list[str]] | None = None) -> str:
     """Render sets whose ``weapons`` list holds later weapons beside the first one, as one set each.
 
     The layout is ``render``'s, with every weapon in the one part table (主武器 first, 副武器 after), a
@@ -1148,6 +1148,8 @@ def render_multi(sets: list[dict], data: Data, prob: Problem, weapon_detail: lis
         weapon_note: Text added to the first weapon row's skill cell.
         horn_detail: ``(item, value)`` melody rows of the first weapon, empty when it is no horn.
         titles: One heading per set in place of the numbered one, for recorded sets.
+        extras: For recorded sets: per weapon in order (the first, then ``weapons``), the Markdown lines (its
+            note and warnings) printed under the weapon's name before the resistance line.
 
     Returns:
         Markdown: per set one heading, the part table, then crafting, melody, skill, set bonus and missing
@@ -1164,9 +1166,13 @@ def render_multi(sets: list[dict], data: Data, prob: Problem, weapon_detail: lis
                "detail": weapon_detail or [], "horn": horn_detail or [],
                "missing": [m for m in s.get("missing", []) if m["part"] == "weapon"]}]
         ws += [{"name": w["name"], "row": w["rows"][0], "skills": w["skills"], "bonuses": w["set_bonuses"],
-                "filled": w["filled_skills"], "note": "", "detail": pairs(w.get("weapon_detail", [])),
+                "filled": w["filled_skills"], "note": w.get("note", ""), "detail": pairs(w.get("weapon_detail", [])),
                 "horn": pairs(w.get("horn", [])), "missing": w.get("missing", [])} for w in later]
         out.append("## " + set_head(ui, s, n, len(sets), titles) + "\n")
+        for w, lines in zip(ws, extras or []):
+            if lines:
+                out.append(f"**{w['name']}**\n")
+                out.extend(lines)
         out.append(ui["resist_line"].format(values=ui["sep"].join(f"{k} {v}" for k, v in s["resist"].items())) + "\n")
         out.append(ui["table"])
         out.append("|---|---|---|---|---|---|")
