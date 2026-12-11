@@ -21,7 +21,7 @@ python3 -I .agents/skills/mhwilds-build/scripts/solve.py --skills 'Weakness Expl
 - `--weapon`: a weapon's game name, which brings its slots and skills; a custom name also needs `--weapon-slots`. Give it twice for a main and a sub weapon that share one armor set (for example `--weapon WeaponA --weapon WeaponB`), and they print as one set.
 - `--charm`: adds one Appraised Talisman (the import line `charms.py` prints); repeatable.
 - `--owned`: decorations only of the kinds in the owned list; talismans are the Appraised Talismans in the list plus every fixed talisman, and when two are equally good the one you have is used; to use only the talismans in the list, add `--exclude 護石`.
-- `--fill`: the skills to fill the free slots with, in priority order.
+- `--fill`: the skills to fill the free slots with, in priority order; a set bonus skill or group skill name also works, and it places no decoration and only adds to the score. Sets rank by score, then the free slots left after the fill, then defense.
 - `--exclude`: drops armor and fixed talismans whose name matches.
 - `--reach now|farm`: uses only the armor and fixed talismans the save's progress can make now (`now`) or can farm (`farm`); Steam only.
 - `--top N`: prints N sets (1 to 5).
