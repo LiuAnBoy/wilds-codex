@@ -126,7 +126,7 @@ python3 -I .agents/skills/update/scripts/pull_data.py
 - [`build-records.md`](build-records.md)：装備構成の記録 `sets.json` と `sets.py` のコマンド。
 - [`data.md`](data.md)：データの制限とデータの出典。
 - [`ai-tools.md`](ai-tools.md)：対応する AI ツール、各ツールがスキルを読む場所、確認方法、Windows の注意事項。
-- [`AGENTS.md`](../../AGENTS.md)：エージェント向けのプロジェクトルール（ディレクトリ、プライバシー、作業ルール、チェック、ドキュメント）。[`CLAUDE.md`](../../CLAUDE.md)、[`GEMINI.md`](../../GEMINI.md) はそれぞれ Claude Code と Gemini CLI 向けで、`AGENTS.md` を取り込みます。
+- [`AGENTS.md`](../../AGENTS.md)：エージェント向けのプロジェクトルール（ディレクトリ、プライバシー、作業ルール、チェック、ドキュメント）。Codex と Antigravity はこれを直接読みます。[`CLAUDE.md`](../../CLAUDE.md) は Claude Code 向けで、`AGENTS.md` を取り込みます。
 
 スキルと参考資料：
 

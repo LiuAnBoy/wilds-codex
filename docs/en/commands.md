@@ -126,7 +126,7 @@ Documents:
 - [`build-records.md`](build-records.md): the build record `sets.json` and the commands of `sets.py`.
 - [`data.md`](data.md): the limits of the data and its sources.
 - [`ai-tools.md`](ai-tools.md): the supported AI tools, where each reads the skills, how to check, and the Windows note.
-- [`AGENTS.md`](../../AGENTS.md): the project rules for agents (layout, privacy, working rules, checks, documents); [`CLAUDE.md`](../../CLAUDE.md) and [`GEMINI.md`](../../GEMINI.md) import it for Claude Code and Gemini CLI.
+- [`AGENTS.md`](../../AGENTS.md): the project rules for agents (layout, privacy, working rules, checks, documents), which Codex and Antigravity read directly; [`CLAUDE.md`](../../CLAUDE.md) imports it for Claude Code.
 
 Skills and references:
 

@@ -3,7 +3,7 @@
 [繁體中文](README.md) | [English](README.en.md) | 日本語
 繁體中文版（[README.md](README.md)）が正本です。このページはその翻訳です。
 
-モンスターハンターワイルズ（Monster Hunter Wilds）の装備構成スキルで、Claude Code、Codex、Gemini CLI、Antigravity に対応しています。
+モンスターハンターワイルズ（Monster Hunter Wilds）の装備構成スキルで、Claude Code、Codex、Antigravity（App、IDE、そして Gemini CLI の後継である `agy` CLI）に対応しています。
 
 - **装備構成**：使いたい武器やプレイスタイルを伝えると、ゲームのデータから装備一式を組み、装飾品、スキル、シリーズスキル、講評を付けます。記録もできます。アーティア武器には生産と復元ボーナスの目標、狩猟笛には旋律表も付けます。
 - **護石**：鑑定護石で出せる最良の組み合わせを挙げます。
