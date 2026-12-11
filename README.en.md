@@ -8,7 +8,7 @@ Armor-build skills for Monster Hunter Wilds, for Claude Code, Codex and Antigrav
 - **Builds**: name the weapon or playstyle you want, and it builds the whole set from the game data, with decorations, skills, set bonus skills and a commentary, and can record it. Artian weapons also get crafting and Reinforcement Bonus targets, and the Hunting Horn gets a melody table.
 - **Talismans**: lists the best combinations an Appraised Talisman can roll.
 - **Lookups**: gear unlock conditions and crafting materials, which monster or quest gives a material, a quest's targets and rewards, and a monster's weak points, hitzones and the blights it inflicts.
-- **Reading the save (Steam only)**: builds from only the talismans and decorations you own, picks only the gear your current progress can make, and lists the materials still missing.
+- **Reading the save (Steam only)**: builds from the Appraised Talismans and decorations you own, and also compares the fixed talismans you can craft, using the one you already have when both are equally good; picks only the gear your current progress can make, and lists the materials still missing, including those to farm for a fixed talisman you do not have yet.
 
 Output is in Traditional Chinese (default), Japanese or English. Everything runs on your own computer with the Python 3 standard library alone, and the programs contact no outside website (only installing and updating the data download from GitHub). Your save and personal data stay on this machine and are never uploaded.
 

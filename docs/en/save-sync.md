@@ -1,11 +1,19 @@
-# Building from only the talismans and decorations you own
+# Building from the talismans and decorations you own
 
 [繁體中文](../save-sync.md) | English | [日本語](../ja/save-sync.md)
 The Traditional Chinese version ([save-sync.md](../save-sync.md)) is authoritative; this page is a translation of it.
 
 ## Owned list
 
-By default the solver uses every decoration and fixed talisman in the game, plus Appraised Talismans ranked by the draw rules. `--owned <owned list>` uses only the decoration kinds and talismans (fixed and appraised) in the list, and the fixed talisman table and the Appraised Talisman ranking are no longer used. Decorations can be crafted repeatedly, so only the kind is limited, not the count. The format of the owned list is in [`data-format.md`](../../.agents/skills/mhwilds-build/references/data-format.md); you can write it by hand or generate it from a save.
+By default the solver uses every decoration and fixed talisman in the game, plus Appraised Talismans ranked by the draw rules. `--owned <owned list>` builds around what you own:
+
+- Decorations: only the kinds in the list. Decorations can be crafted repeatedly, so only the kind is limited, not the count.
+- Talismans: the Appraised Talismans in the list, plus every fixed talisman. A fixed talisman is crafted like armor, so it is filtered by `--exclude` and `--reach`; a fixed talisman in the list is the same piece as the matching one among all the fixed talismans and counts once. The Appraised Talisman ranking is no longer used, and a talisman added with `--charm` counts as usual but is treated as not owned.
+- The search picks the better set; when two talismans are equally good, it uses the one in the list, so you do not have to farm for another.
+- When a build uses a fixed talisman you do not have yet, its materials to farm are listed under the missing materials, like armor.
+- To use only the talismans you hold, add `--exclude 護石`: it drops every fixed talisman (the ones in the list included) and leaves only the Appraised Talismans in the list.
+
+The format of the owned list is in [`data-format.md`](../../.agents/skills/mhwilds-build/references/data-format.md); you can write it by hand or generate it from a save.
 
 ## Save sync
 
