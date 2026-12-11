@@ -1,6 +1,6 @@
 ---
 name: update
-description: Update this repository's Monster Hunter Wilds tables (data/*.json - armor, upgrade rules, decorations, talismans, skills, weapons, appraised talisman rules, Artian rules, quests, gear unlocks, the hunter rank table and the save number map - and the names and effect texts in i18n/<lang>/) to the latest version published in the repository on GitHub. Use when the user says 更新, 更新資料, update the data, or when mhwilds-build or mhwilds-sync reports data/ or i18n/ missing or old.
+description: Update this repository's Monster Hunter Wilds tables (data/*.json - armor, upgrade rules, decorations, talismans, skills, weapons, appraised talisman rules, Artian rules, quests, gear unlocks, monsters' hitzones and field guide rows, the hunter rank table and the save number map - and the names and effect texts in i18n/<lang>/) to the latest version published in the repository on GitHub. Use when the user says 更新, 更新資料, update the data, or when mhwilds-build or mhwilds-sync reports data/ or i18n/ missing or old.
 ---
 
 # Update the data
@@ -28,6 +28,6 @@ Exit codes: 0 done, 1 no GitHub source found (pass `--repo`), 2 a download, a ch
 
 ## What it changes
 
-Only the fourteen `data/*.json` files (the hunter rank table and the save number map among them) and `i18n/{zh-Hant,ja,en}/{names,effects}.json`. Every file is downloaded and checked first (each `names.json` must hold every name kind `data-format.md` lists, `terms` included; `save_ids.json` must hold all seven of its maps and `hunter_rank.json` a rank list whose points do not fall); nothing is replaced unless all of them pass. Every new file is then written to a temporary file beside its target before any is moved into place, and a write error removes all the temporary files, so a failed download, check or write leaves the old tables in place. Only an error while moving the written files into place can leave some of them replaced; rerun the update then. The summary prints each file as `same`, `updated` or `added`.
+Only the fifteen `data/*.json` files (the monster table, the hunter rank table and the save number map among them) and `i18n/{zh-Hant,ja,en}/{names,effects}.json`. Every file is downloaded and checked first (each `names.json` must hold every name kind `data-format.md` lists, `terms` included; `save_ids.json` must hold all seven of its maps, `hunter_rank.json` a rank list whose points do not fall and `monsters.json` a table whose rows hold `parts`, `weak_points`, `inflicts` and `recommended`); nothing is replaced unless all of them pass. Every new file is then written to a temporary file beside its target before any is moved into place, and a write error removes all the temporary files, so a failed download, check or write leaves the old tables in place. Only an error while moving the written files into place can leave some of them replaced; rerun the update then. The summary prints each file as `same`, `updated` or `added`.
 
 In a clone, `git pull` brings the same files; this skill is for copies with local changes or without git.

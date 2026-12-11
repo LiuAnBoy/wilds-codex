@@ -1,6 +1,6 @@
 # 盾斧 電鋸流 (Charge Blade, saw style)
 
-Endgame template plus a pre-HR100 variant, checked against Game8 (updated 2026-12-09: its ★5 "巨戟アーティア＋鑑定護石" build and its ★3 "超回復力採用型" build) and chasgamers (updated 2026-09-10). Refresh it from current sources before each build (step 3 of the skill).
+Endgame template plus a pre-HR100 variant, checked against Game8 (updated 2026-12-09: its ★5 "巨戟アーティア＋鑑定護石" build and its ★3 "超回復力採用型" build) and chasgamers (updated 2026-09-10). Refresh it from the local tables before each build, and for a target monster from the monster lookup (step 3 of the skill).
 
 ## Weapon
 
